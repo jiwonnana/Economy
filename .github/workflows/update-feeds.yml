@@ -1,0 +1,45 @@
+name: Update episodes
+
+on:
+  schedule:
+    # KST 08:40 / 12:30 / 18:30 / 21:30 (UTC 23:40 / 03:30 / 09:30 / 12:30)
+    - cron: "40 23 * * *"
+    - cron: "30 3 * * *"
+    - cron: "30 9 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-episodes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch episodes
+        run: python3 scripts/fetch_episodes.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- data/episodes.json; then
+            echo "episodes.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/episodes.json
+          git commit -m "chore: update episodes ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
+          git push
