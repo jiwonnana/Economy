@@ -608,7 +608,7 @@
     </div>
     <div class="foot-right">
       <div id="updatedAt">불러오는 중…</div>
-      <div>하루 4회 자동 갱신 · 08:40 / 12:30 / 18:30 / 21:30 KST</div>
+      <div id="freshness">자동 갱신 08:40 / 12:30 / 18:30 / 21:30 KST</div>
     </div>
   </footer>
 </div>
@@ -978,9 +978,22 @@
 
   function setUpdatedText() {
     var el = document.getElementById("updatedAt");
+    var fresh = document.getElementById("freshness");
     if (DATA && DATA.generated_at_kst) el.textContent = "피드 갱신 " + DATA.generated_at_kst;
     else if (DATA && DATA.generated_at) el.textContent = "피드 갱신 " + kstLabelOf(DATA.generated_at) + " KST";
     else el.textContent = "피드 갱신 정보 없음";
+
+    // 수집이 멈추면 숨기지 않고 알린다 (자동 갱신이 도는지 한눈에)
+    var hours = NaN;
+    if (DATA && DATA.generated_at) hours = (Date.now() - new Date(DATA.generated_at).getTime()) / 3600000;
+    if (!fresh) return;
+    if (isFinite(hours) && hours >= 30) {
+      fresh.textContent = "자동 갱신 멈춤 — 마지막 수집 " + Math.floor(hours / 24) + "일 전";
+      fresh.style.color = "var(--coral)";
+    } else if (isFinite(hours)) {
+      fresh.textContent = "자동 갱신 08:40 / 12:30 / 18:30 / 21:30 KST";
+      fresh.style.color = "";
+    }
   }
 
   function showBanner(msg) {
@@ -1010,8 +1023,7 @@
         setUpdatedText();
         if (force) {
           var now = kstParts(new Date());
-          var foot = document.getElementById("updatedAt");
-          foot.textContent = "피드 갱신 " + (DATA.generated_at_kst || "") + " · 확인 " + now.hour + ":" + now.minute + " KST";
+          document.getElementById("updatedAt").textContent += " · " + now.hour + ":" + now.minute + " 확인";
         }
       })
       .catch(function (err) {
