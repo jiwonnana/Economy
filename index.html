@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>오늘의 경제 공부 · 손에 잡히는 경제 · 삼프로TV · 슈카월드</title>
-<meta name="description" content="하루 네 편으로 끝내는 경제 루틴. 손에 잡히는 경제 오늘·전일자 방송, 삼프로TV, 슈카월드 최신 영상을 한 페이지에서 확인하고 체크하세요.">
+<title>오늘의 경제 공부 · 손에 잡히는 경제 · 삼프로TV · 슈카월드 · 한경 코리아마켓</title>
+<meta name="description" content="하루 다섯 편으로 끝내는 경제 루틴. 손에 잡히는 경제 오늘·전일자 방송, 삼프로TV, 슈카월드, 한경 코리아마켓 '한국경제신문 30분 만에 읽기'를 한 페이지에서 확인하고 체크하세요.">
 <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e1117" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="오늘의 경제 공부">
-<meta property="og:description" content="손에 잡히는 경제 · 삼프로TV · 슈카월드 — 하루 네 편 경제 루틴">
+<meta property="og:description" content="손에 잡히는 경제 · 삼프로TV · 슈카월드 · 한경 코리아마켓 — 하루 다섯 편 경제 루틴">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +28,7 @@
     --teal: #14606c;
     --coral: #b4472c;
     --amber: #9c5f0d;
+    --plum: #7a3b62;
     --done: #17795a;
     --done-bg: #eaf4ee;
     --shadow: 0 1px 2px rgba(20, 24, 31, .05), 0 14px 34px -22px rgba(20, 24, 31, .45);
@@ -50,6 +51,7 @@
     --teal: #6cc0cc;
     --coral: #f08a68;
     --amber: #e8ab54;
+    --plum: #d79ec6;
     --done: #4ecfa0;
     --done-bg: rgba(78, 207, 160, .1);
     --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 18px 44px -24px rgba(0, 0, 0, .9);
@@ -270,6 +272,25 @@
   }
   @media (min-width: 720px) {
     .cards { grid-template-columns: 1fr 1fr; }
+    .card.card-wide {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      grid-template-areas:
+        "thumb head"
+        "thumb meta"
+        "thumb title"
+        "thumb foot";
+      grid-template-rows: auto auto minmax(0, 1fr) auto;
+      column-gap: 18px;
+      row-gap: 5px;
+      align-items: start;
+    }
+    .card.card-wide .card-head { grid-area: head; }
+    .card.card-wide .thumb { grid-area: thumb; }
+    .card.card-wide .ep-meta { grid-area: meta; }
+    .card.card-wide .ep-title { grid-area: title; }
+    .card.card-wide .card-foot { grid-area: foot; margin-top: 2px; }
   }
   .card {
     --accent: var(--navy);
@@ -472,6 +493,7 @@
   }
   @media (min-width: 720px) {
     .recent-grid { grid-template-columns: repeat(3, 1fr); }
+    .recent-grid.four { grid-template-columns: repeat(2, 1fr); }
   }
   .rgroup { min-width: 0; }
   .rgroup h3 {
@@ -538,9 +560,9 @@
     </div>
     <div class="mast-main">
       <div>
-        <p class="eyebrow" id="mastEyebrow">DAILY ROUTINE · 4 EPISODES</p>
+        <p class="eyebrow" id="mastEyebrow">DAILY ROUTINE · 5 EPISODES</p>
         <h1>오늘의 경제 공부</h1>
-        <p class="deck">손에 잡히는 경제 · 삼프로TV · 슈카월드 — 하루 네 편이면 충분한 경제 루틴</p>
+        <p class="deck">손에 잡히는 경제 · 삼프로TV · 슈카월드 · 한경 코리아마켓 — 하루 다섯 편이면 충분한 경제 루틴</p>
       </div>
       <div class="mast-tools">
         <button class="tool-btn" id="themeBtn" type="button" aria-label="테마 전환" title="라이트/다크 모드">
@@ -562,9 +584,9 @@
   <section class="progress" aria-label="오늘의 루틴 진행률">
     <div class="progress-head">
       <h2 class="section-label">TODAY&rsquo;S ROUTINE</h2>
-      <span class="count" id="progressCount">0<span class="total"> / 4</span></span>
+      <span class="count" id="progressCount">0<span class="total"> / 5</span></span>
     </div>
-    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-label="완료한 편 수"><div class="bar-fill" id="barFill"></div></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="완료한 편 수"><div class="bar-fill" id="barFill"></div></div>
     <p class="progress-note" id="progressNote" aria-live="polite">아직 시작 전 — 오늘 볼 한 편을 골라봐.</p>
     <div class="week" id="weekStrip" aria-label="최근 7일 기록"></div>
   </section>
@@ -581,7 +603,7 @@
 
   <footer>
     <div>
-      <strong style="color:var(--ink-soft)">오늘의 경제 공부</strong> · MBC 〈손에 잡히는 경제〉 팟캐스트 · 삼프로TV · 슈카월드 공개 RSS 기반<br>
+      <strong style="color:var(--ink-soft)">오늘의 경제 공부</strong> · MBC 〈손에 잡히는 경제〉 팟캐스트 · 삼프로TV · 슈카월드 · 한경 코리아마켓 공개 RSS 기반<br>
       체크 기록은 이 브라우저에만 저장됩니다.
     </div>
     <div class="foot-right">
@@ -595,12 +617,13 @@
 (function () {
   "use strict";
 
-  var SLOT_ORDER = ["hand_today", "hand_prev", "3protv", "syuka"];
+  var SLOT_ORDER = ["hand_today", "hand_prev", "3protv", "syuka", "hankyung"];
   var META = {
     hand_today: { accent: "navy",  channel: "손에 잡히는 경제", badge: "오늘 방송",   media: "audio", action: "바로 듣기", home: "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html" },
     hand_prev:  { accent: "teal",  channel: "손에 잡히는 경제", badge: "전일자 방송", media: "audio", action: "바로 듣기", home: "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html" },
     "3protv":   { accent: "coral", channel: "삼프로TV",        badge: "오늘 1편",    media: "video", action: "바로 보기", home: "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA" },
-    syuka:      { accent: "amber", channel: "슈카월드",        badge: "오늘 1편",    media: "video", action: "바로 보기", home: "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg" }
+    syuka:      { accent: "amber", channel: "슈카월드",        badge: "오늘 1편",    media: "video", action: "바로 보기", home: "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg" },
+    hankyung:   { accent: "plum",  channel: "한경 코리아마켓", badge: "30분 읽기",  media: "video", action: "바로 보기", home: "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow", wide: true }
   };
   var WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
   var DATA = null;
@@ -724,7 +747,7 @@
     var html = SLOT_ORDER.map(function (id) {
       var m = META[id];
       return '' +
-        '<article class="card" id="card-' + id + '" data-slot="' + id + '" style="--accent:var(--' + m.accent + ')">' +
+        '<article class="card' + (m.wide ? " card-wide" : "") + '" id="card-' + id + '" data-slot="' + id + '" style="--accent:var(--' + m.accent + ')">' +
           '<div class="card-head">' +
             '<div class="chips">' +
               '<span class="chip">' + escapeHtml(m.channel) + '</span>' +
@@ -792,8 +815,8 @@
         badgeText = "최신 방송";
       } else if (id === "hand_prev" && ep.date && ep.date !== yesterday) {
         badgeText = "직전 방송";
-      } else if ((id === "3protv" || id === "syuka") && ep.date && ep.date !== today) {
-        badgeText = "최신 1편";
+      } else if (m.media === "video" && ep.date && ep.date !== today) {
+        badgeText = id === "hankyung" ? "30분 읽기 · 최신" : "최신 1편";
       }
       badgeEl.textContent = badgeText;
 
@@ -861,9 +884,11 @@
     var groups = [
       { key: "hand", label: "손에 잡히는 경제", home: META.hand_today.home },
       { key: "3protv", label: "삼프로TV", home: META["3protv"].home },
-      { key: "syuka", label: "슈카월드", home: META.syuka.home }
+      { key: "syuka", label: "슈카월드", home: META.syuka.home },
+      { key: "hankyung", label: "한경 코리아마켓", home: META.hankyung.home }
     ];
     var recent = (DATA && DATA.recent) || {};
+    document.getElementById("recentGrid").className = "recent-grid" + (groups.length > 3 ? " four" : "");
     document.getElementById("recentGrid").innerHTML = groups.map(function (g) {
       var list = recent[g.key] || [];
       var items = list.length
@@ -896,15 +921,19 @@
     countEl.className = "count" + (n === total ? " all-done" : "");
     document.getElementById("barFill").style.width = (n / total * 100) + "%";
     var bar = document.querySelector(".bar");
-    if (bar) bar.setAttribute("aria-valuenow", String(n));
+    if (bar) {
+      bar.setAttribute("aria-valuenow", String(n));
+      bar.setAttribute("aria-valuemax", String(total));
+    }
 
     var note = document.getElementById("progressNote");
     var notes = [
       "아직 시작 전 — 오늘 볼 한 편을 골라봐.",
       "1편 완료. 페이스 좋아.",
-      "2편 완료 — 절반 왔어.",
-      "3편 완료 — 한 편만 남았어.",
-      "오늘 4편 모두 완료! 루틴 성공 🎉"
+      "2편 완료 — 절반 가까이 왔어.",
+      "3편 완료 — 남은 건 두 편.",
+      "4편 완료 — 한 편만 남았어.",
+      "오늘 5편 모두 완료! 루틴 성공 🎉"
     ];
     note.textContent = notes[n] || notes[0];
     note.className = "progress-note" + (n === total ? " celebrate" : "");

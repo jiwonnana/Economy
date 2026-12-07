@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T13:49:38+00:00",
-  "generated_at_kst": "2026-12-07 22:49 KST",
+  "generated_at": "2026-12-07T13:57:49+00:00",
+  "generated_at_kst": "2026-12-07 22:57 KST",
   "today_kst": "2026-12-07",
   "slots": [
     {
@@ -91,6 +91,29 @@
         "time": "12:38",
         "published_iso": "2026-12-07T12:38:19+09:00",
         "time_label": "오늘 12:38"
+      }
+    },
+    {
+      "id": "hankyung",
+      "channel": "한경 코리아마켓",
+      "badge": "30분 읽기",
+      "tag": "유튜브",
+      "accent": "plum",
+      "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+      "media": "video",
+      "episode": {
+        "title": "한국경제신문 30분 만에 읽기 | 20261208🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=bRYy7ZTt9Zs",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "bRYy7ZTt9Zs",
+        "thumb": "https://i.ytimg.com/vi/bRYy7ZTt9Zs/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-07",
+        "time": "20:17",
+        "published_iso": "2026-12-07T20:17:53+09:00",
+        "time_label": "오늘 20:17"
       }
     }
   ],
@@ -346,6 +369,92 @@
         "published_iso": "2026-12-03T21:14:44+09:00",
         "time_label": "12/3(목) 21:14"
       }
+    ],
+    "hankyung": [
+      {
+        "title": "한국경제신문 30분 만에 읽기 | 20261208🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=bRYy7ZTt9Zs",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "bRYy7ZTt9Zs",
+        "thumb": "https://i.ytimg.com/vi/bRYy7ZTt9Zs/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-07",
+        "time": "20:17",
+        "published_iso": "2026-12-07T20:17:53+09:00",
+        "time_label": "오늘 20:17"
+      },
+      {
+        "title": "코스피 5,200선 지켰지만 ‘찜찜’…FOMC 앞두고 호재가 안 보인다｜김종학의 증시 종이학",
+        "url": "https://www.youtube.com/watch?v=We0RvKKVfdA",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "We0RvKKVfdA",
+        "thumb": "https://i.ytimg.com/vi/We0RvKKVfdA/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-07",
+        "time": "17:56",
+        "published_iso": "2026-12-07T17:56:21+09:00",
+        "time_label": "오늘 17:56"
+      },
+      {
+        "title": "한국경제신문 30분 만에 읽기 | 20261207🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=Ro5bAjJdYdI",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "Ro5bAjJdYdI",
+        "thumb": "https://i.ytimg.com/vi/Ro5bAjJdYdI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-07",
+        "time": "08:39",
+        "published_iso": "2026-12-07T08:39:52+09:00",
+        "time_label": "오늘 08:39"
+      },
+      {
+        "title": "5,700 못 넘고 또 ‘매도 사이드카’…오픈AI 쇼크에 젠슨 황 재사임 우려까지｜김종학의 증시 종이학",
+        "url": "https://www.youtube.com/watch?v=BkeJ1Hs3Arw",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "BkeJ1Hs3Arw",
+        "thumb": "https://i.ytimg.com/vi/BkeJ1Hs3Arw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-04",
+        "time": "17:56",
+        "published_iso": "2026-12-04T17:56:51+09:00",
+        "time_label": "12/4(금) 17:56"
+      },
+      {
+        "title": "일주일 만에 7조원 쏟아부은 외국인…반등 완성의 조건 아직 남았다｜김종학의 증시 종이학",
+        "url": "https://www.youtube.com/watch?v=lczHrkz1qB0",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "lczHrkz1qB0",
+        "thumb": "https://i.ytimg.com/vi/lczHrkz1qB0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-04",
+        "time": "06:00",
+        "published_iso": "2026-12-04T06:00:37+09:00",
+        "time_label": "12/4(금) 06:00"
+      },
+      {
+        "title": "AI로 돈 버는 곳, 병목이 번지는 곳 | 다음 주도섹터 후보 5개 대해부 | 빈난새의 빈틈없이마켓",
+        "url": "https://www.youtube.com/watch?v=FSBzgjwv8x0",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "FSBzgjwv8x0",
+        "thumb": "https://i.ytimg.com/vi/FSBzgjwv8x0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-03",
+        "time": "19:36",
+        "published_iso": "2026-12-03T19:36:20+09:00",
+        "time_label": "12/3(목) 19:36"
+      }
     ]
   },
   "channels": {
@@ -363,12 +472,18 @@
       "name": "슈카월드",
       "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg",
       "home": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg"
+    },
+    "hankyung": {
+      "name": "한경 코리아마켓",
+      "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow",
+      "home": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow"
     }
   },
   "status": {
     "hand": "ok",
     "3protv": "ok",
-    "syuka": "ok"
+    "syuka": "ok",
+    "hankyung": "ok"
   },
   "errors": {}
 }

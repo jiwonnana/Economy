@@ -54,6 +54,16 @@ CHANNELS = {
         "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg",
         "home": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
     },
+    "hankyung": {
+        "name": "한경 코리아마켓",
+        "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow",
+        "home": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+    },
+}
+
+# 채널별로 "이런 제목의 영상"을 우선 고르는 규칙 (없으면 /shorts/ 제외 최신)
+TITLE_FILTERS = {
+    "hankyung": ("30분", "한국경제신문"),
 }
 
 
@@ -194,7 +204,13 @@ def parse_youtube(key: str, now_kst: datetime, limit: int = 8) -> list[dict]:
 
 
 def pick_youtube(items: list[dict], key: str, now_kst: datetime) -> dict:
-    """최신 본편(/shorts/ 제외) 우선, 없으면 최신 항목."""
+    """제목 규칙 → 최신 본편(/shorts/ 제외) → 최신 항목 순으로 고른다."""
+    keywords = TITLE_FILTERS.get(key)
+    if keywords:
+        matched = [x for x in items if any(k in (x.get("title") or "") for k in keywords)]
+        if matched:
+            full_matched = [x for x in matched if not x.get("is_short")]
+            return (full_matched or matched)[0]
     full = [x for x in items if not x.get("is_short")]
     if full:
         return full[0]
@@ -253,7 +269,7 @@ def build_payload(now_kst: datetime, previous: dict) -> tuple[dict, dict]:
     errors: dict[str, str] = {}
 
     hand_items: list[dict] = []
-    yt_items: dict[str, list[dict]] = {"3protv": [], "syuka": []}
+    yt_items: dict[str, list[dict]] = {"3protv": [], "syuka": [], "hankyung": []}
 
     try:
         hand_items = parse_hand(now_kst)
@@ -262,7 +278,7 @@ def build_payload(now_kst: datetime, previous: dict) -> tuple[dict, dict]:
         status["hand"] = "failed"
         errors["hand"] = str(exc)
 
-    for key in ("3protv", "syuka"):
+    for key in ("3protv", "syuka", "hankyung"):
         try:
             yt_items[key] = parse_youtube(key, now_kst)
             status[key] = "ok"
@@ -306,7 +322,7 @@ def build_payload(now_kst: datetime, previous: dict) -> tuple[dict, dict]:
         hand_prev = fallback_episode("hand_prev", "hand")
 
     yt_slots = {}
-    for key in ("3protv", "syuka"):
+    for key in ("3protv", "syuka", "hankyung"):
         if yt_items[key]:
             yt_slots[key] = pick_youtube(yt_items[key], key, now_kst)
         else:
@@ -353,6 +369,16 @@ def build_payload(now_kst: datetime, previous: dict) -> tuple[dict, dict]:
             "media": "video",
             "episode": yt_slots["syuka"],
         },
+        {
+            "id": "hankyung",
+            "channel": "한경 코리아마켓",
+            "badge": "30분 읽기",
+            "tag": "유튜브",
+            "accent": "plum",
+            "home_url": CHANNELS["hankyung"]["home"],
+            "media": "video",
+            "episode": yt_slots["hankyung"],
+        },
     ]
 
     def recent_for(channel: str) -> list[dict]:
@@ -378,6 +404,7 @@ def build_payload(now_kst: datetime, previous: dict) -> tuple[dict, dict]:
             "hand": recent_for("hand"),
             "3protv": recent_for("3protv"),
             "syuka": recent_for("syuka"),
+            "hankyung": recent_for("hankyung"),
         },
         "channels": CHANNELS,
         "status": status,
