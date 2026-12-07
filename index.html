@@ -538,7 +538,7 @@
     </div>
     <div class="mast-main">
       <div>
-        <p class="eyebrow" id="mastEyebrow">MORNING BRIEFING</p>
+        <p class="eyebrow" id="mastEyebrow">DAILY ROUTINE · 4 EPISODES</p>
         <h1>오늘의 경제 공부</h1>
         <p class="deck">손에 잡히는 경제 · 삼프로TV · 슈카월드 — 하루 네 편이면 충분한 경제 루틴</p>
       </div>
@@ -641,18 +641,6 @@
     if (dateStr === today) return "오늘 " + hm;
     if (dateStr === yesterday) return "어제 " + hm;
     return Number(p.month) + "/" + Number(p.day) + "(" + WEEKDAYS[weekdayOf(dateStr)] + ") " + hm;
-  }
-
-  function awaitLabelOf(label) {
-    if (!label) return "";
-    var m = label.split(" ");
-    var last = m.pop();
-    var head = m.join(" ");
-    var names = { 월: "Monday", 화: "Tuesday", 수: "Wednesday", 목: "Thursday", 금: "Friday", 토: "Saturday", 일: "Sunday" };
-    if (head === "오늘") return "Today";
-    if (head === "어제") return "Yesterday";
-    head = head.replace(/\(([월화수목금토일])\)/, function (_, w) { return " " + names[w]; });
-    return head + " · " + last;
   }
 
   function fmtDateKorean(dateStr) {
@@ -795,14 +783,17 @@
 
       var label = ep.published_iso ? kstLabelOf(ep.published_iso) : (ep.time_label || "");
       timeEl.textContent = label || "시간 정보 없음";
-      if (label) timeEl.title = awaitLabelOf(label) + " (KST)";
+      if (label) timeEl.title = label + " (KST)";
 
       // 배지: 실제 날짜에 맞춰 정직하게
+      var yesterday = kstDateStr(-1);
       var badgeText = m.badge;
-      if (ep.date && ep.date !== today) {
-        if (id === "hand_today") badgeText = "최신 방송";
-        else if (id === "hand_prev") badgeText = "직전 방송";
-        else badgeText = "최신 1편";
+      if (id === "hand_today" && ep.date && ep.date !== today) {
+        badgeText = "최신 방송";
+      } else if (id === "hand_prev" && ep.date && ep.date !== yesterday) {
+        badgeText = "직전 방송";
+      } else if ((id === "3protv" || id === "syuka") && ep.date && ep.date !== today) {
+        badgeText = "최신 1편";
       }
       badgeEl.textContent = badgeText;
 
@@ -1048,7 +1039,6 @@
 
   initTheme();
   document.getElementById("kstDate").textContent = fmtDateKorean(kstDateStr(0));
-  document.getElementById("mastEyebrow").textContent = editionOf(new Date());
   skeletonCards();
   renderDoneStates();
   renderProgress();
