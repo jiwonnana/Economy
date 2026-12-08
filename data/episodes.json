@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:31:23+00:00",
-  "generated_at_kst": "2026-12-08 09:31 KST",
+  "generated_at": "2026-12-08T04:33:35+00:00",
+  "generated_at_kst": "2026-12-08 13:33 KST",
   "today_kst": "2026-12-08",
   "slots": [
     {
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[손경제] 12/8(화) 환율 1310원대｜해외주식 손실 이월공제｜일자리 양극화",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:47",
+        "date": "2026-12-08",
+        "time": "08:30",
+        "published_iso": "2026-12-08T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -26,28 +48,6 @@
       }
     },
     {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/6(일) K-반도체 다음은 K-전기- 권효재 대표 (코르 산업전략연구원)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261206.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261206.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:53",
-        "date": "2026-12-06",
-        "time": "22:00",
-        "published_iso": "2026-12-06T22:00:00+09:00",
-        "time_label": "12/6(일) 22:00"
-      }
-    },
-    {
       "id": "3protv",
       "channel": "삼프로TV",
       "badge": "오늘 1편",
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "버블 붕괴가 아니라 바람이 빠지는 과정…시장이 다시 살아날 조건은? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-        "url": "https://www.youtube.com/watch?v=3pub_s23gYk",
+        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 하창완, 이화진 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=_FLzqhRJBhU",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "3pub_s23gYk",
-        "thumb": "https://i.ytimg.com/vi/3pub_s23gYk/mqdefault.jpg",
+        "video_id": "_FLzqhRJBhU",
+        "thumb": "https://i.ytimg.com/vi/_FLzqhRJBhU/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-08",
-        "time": "09:19",
-        "published_iso": "2026-12-08T09:19:14+09:00",
-        "time_label": "오늘 09:19"
+        "time": "13:07",
+        "published_iso": "2026-12-08T13:07:18+09:00",
+        "time_label": "오늘 13:07"
       }
     },
     {
@@ -119,6 +119,19 @@
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[손경제] 12/8(화) 환율 1310원대｜해외주식 손실 이월공제｜일자리 양극화",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261208.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:47",
+        "date": "2026-12-08",
+        "time": "08:30",
+        "published_iso": "2026-12-08T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
       {
         "title": "[플러스] 12/7(월) AI 비서 막는 쿠팡 (김덕진 소장) | 중국 관료 숙청 | 넷플릭스 BBC 수신료 | 프랑스 독일 균열 (이혜인 기자)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261207.mp3",
@@ -183,80 +196,25 @@
         "time": "22:00",
         "published_iso": "2026-12-04T22:00:00+09:00",
         "time_label": "12/4(금) 22:00"
-      },
-      {
-        "title": "커피타임 - 전국 매출 3등인데 직원이 더 잘 법니다",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1205.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1205.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "01:22:34",
-        "date": "2026-12-04",
-        "time": "22:00",
-        "published_iso": "2026-12-04T22:00:00+09:00",
-        "time_label": "12/4(금) 22:00"
       }
     ],
     "3protv": [
       {
-        "title": "버블 붕괴가 아니라 바람이 빠지는 과정…시장이 다시 살아날 조건은? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-        "url": "https://www.youtube.com/watch?v=3pub_s23gYk",
+        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 하창완, 이화진 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=_FLzqhRJBhU",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "3pub_s23gYk",
-        "thumb": "https://i.ytimg.com/vi/3pub_s23gYk/mqdefault.jpg",
+        "video_id": "_FLzqhRJBhU",
+        "thumb": "https://i.ytimg.com/vi/_FLzqhRJBhU/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-08",
-        "time": "09:19",
-        "published_iso": "2026-12-08T09:19:14+09:00",
-        "time_label": "오늘 09:19"
+        "time": "13:07",
+        "published_iso": "2026-12-08T13:07:18+09:00",
+        "time_label": "오늘 13:07"
       },
       {
-        "title": "테슬라-스페이스X 합병 무산…4700조 ‘머스크 제국’ 제동 | LG엔솔 하루 매출 1100억 날아가…사이버 공격에 초유의 셧다운 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=V_ycHq2rTF8",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "V_ycHq2rTF8",
-        "thumb": "https://i.ytimg.com/vi/V_ycHq2rTF8/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-08",
-        "time": "08:12",
-        "published_iso": "2026-12-08T08:12:23+09:00",
-        "time_label": "오늘 08:12"
-      },
-      {
-        "title": "차라리 매를 먼저 맞는 게 낫다? 폭풍 같은 이번 주, 연준의 선택은… | 여도은, 한상희 한화투자증권 리서치센터 센터장 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=I8tu_hU-Mqk",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "I8tu_hU-Mqk",
-        "thumb": "https://i.ytimg.com/vi/I8tu_hU-Mqk/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-08",
-        "time": "07:49",
-        "published_iso": "2026-12-08T07:49:38+09:00",
-        "time_label": "오늘 07:49"
-      },
-      {
-        "title": "엔비디아, AI 개발 중단 논란 속 4일 연속 하락…테슬라, 스페이스X 합병 논의 중단 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=5nZsa8SPjpg",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "5nZsa8SPjpg",
-        "thumb": "https://i.ytimg.com/vi/5nZsa8SPjpg/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-08",
-        "time": "07:08",
-        "published_iso": "2026-12-08T07:08:15+09:00",
-        "time_label": "오늘 07:08"
-      },
-      {
-        "title": "[12월 8일 개장시황] 빈센트, 정프로, 문서진, 편다송, 이영주 [더블 밸류업]",
+        "title": "[26.12.08 오전 방송 전체보기] 엔비디아·테슬라 악재 속 뉴욕증시 이틀째 약세...삼성 인수설 모덱서스 폭등",
         "url": "https://www.youtube.com/watch?v=Hm9i8lo28y4",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "Hm9i8lo28y4",
@@ -265,23 +223,65 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-08",
-        "time": "05:29",
-        "published_iso": "2026-12-08T05:29:39+09:00",
-        "time_label": "오늘 05:29"
+        "time": "12:20",
+        "published_iso": "2026-12-08T12:20:06+09:00",
+        "time_label": "오늘 12:20"
       },
       {
-        "title": "FOMC 앞두고 현금 투입을 고민할 시점…지난 6거래일의 반등에서 확인한 주도주 변화ㅣ서수진, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=WfpkYbFKcx8",
+        "title": "양자컴퓨터가 비트코인을 무너뜨리나...지금 알아야 할 핵심 쟁점은? | 서동주, 김동환, 백훈종 스매시파이 대표 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=CDkpTh7lPtE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "WfpkYbFKcx8",
-        "thumb": "https://i.ytimg.com/vi/WfpkYbFKcx8/mqdefault.jpg",
+        "video_id": "CDkpTh7lPtE",
+        "thumb": "https://i.ytimg.com/vi/CDkpTh7lPtE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-07",
-        "time": "22:04",
-        "published_iso": "2026-12-07T22:04:41+09:00",
-        "time_label": "어제 22:04"
+        "date": "2026-12-08",
+        "time": "12:18",
+        "published_iso": "2026-12-08T12:18:11+09:00",
+        "time_label": "오늘 12:18"
+      },
+      {
+        "title": "실패할 줄 알면서도 해야 하는 일이 있다? 감동의 출사표 [이성원의 삼국지]",
+        "url": "https://www.youtube.com/shorts/AOiYMjh806M",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "AOiYMjh806M",
+        "thumb": "https://i.ytimg.com/vi/AOiYMjh806M/mqdefault.jpg",
+        "is_short": true,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-08",
+        "time": "12:00",
+        "published_iso": "2026-12-08T12:00:01+09:00",
+        "time_label": "오늘 12:00"
+      },
+      {
+        "title": "양자컴퓨터가 비트코인 위협한다? 가상자산 보안 대전환 시동 | 서동주, 김동환, 함지현 블록미디어 기자 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=ngJDfRL-Qo4",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "ngJDfRL-Qo4",
+        "thumb": "https://i.ytimg.com/vi/ngJDfRL-Qo4/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-08",
+        "time": "11:52",
+        "published_iso": "2026-12-08T11:52:26+09:00",
+        "time_label": "오늘 11:52"
+      },
+      {
+        "title": "미국 정부가 직접 투자한다…AI 패권 경쟁의 다음 승자는? | 최홍석 우리자산운용 ETF솔루션본부 본부장 [아침N투자]",
+        "url": "https://www.youtube.com/watch?v=1xIWsyhIecw",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "1xIWsyhIecw",
+        "thumb": "https://i.ytimg.com/vi/1xIWsyhIecw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-08",
+        "time": "11:20",
+        "published_iso": "2026-12-08T11:20:03+09:00",
+        "time_label": "오늘 11:20"
       }
     ],
     "syuka": [
