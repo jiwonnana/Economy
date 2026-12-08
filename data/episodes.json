@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T10:29:41+00:00",
-  "generated_at_kst": "2026-12-08 19:29 KST",
+  "generated_at": "2026-12-08T13:50:03+00:00",
+  "generated_at_kst": "2026-12-08 22:50 KST",
   "today_kst": "2026-12-08",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "[26.12.08 오후 방송 전체보기] 미국 반도체 흔들림에도 되살아난 반도체 투톱...FOMC 앞두고 점검할 국내증시 투자 전략은",
-        "url": "https://www.youtube.com/watch?v=_FLzqhRJBhU",
+        "title": "코스피 대차잔고 수직 낙하! FOMC 앞두고 포착된 수급 변화, 현금 투입은 딱 '이때'ㅣ명민준, 서수진, 이지환 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=y6fby8zk-CI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "_FLzqhRJBhU",
-        "thumb": "https://i.ytimg.com/vi/_FLzqhRJBhU/mqdefault.jpg",
+        "video_id": "y6fby8zk-CI",
+        "thumb": "https://i.ytimg.com/vi/y6fby8zk-CI/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-08",
-        "time": "19:13",
-        "published_iso": "2026-12-08T19:13:36+09:00",
-        "time_label": "오늘 19:13"
+        "time": "21:00",
+        "published_iso": "2026-12-08T21:00:37+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
-        "url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
+        "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
+        "url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "6aMlCrVpMMQ",
-        "thumb": "https://i.ytimg.com/vi/6aMlCrVpMMQ/mqdefault.jpg",
+        "video_id": "gu9ISODbmKc",
+        "thumb": "https://i.ytimg.com/vi/gu9ISODbmKc/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-07",
-        "time": "12:38",
-        "published_iso": "2026-12-07T12:38:19+09:00",
-        "time_label": "어제 12:38"
+        "date": "2026-12-08",
+        "time": "20:13",
+        "published_iso": "2026-12-08T20:13:54+09:00",
+        "time_label": "오늘 20:13"
       }
     },
     {
@@ -102,18 +102,18 @@
       "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
       "media": "video",
       "episode": {
-        "title": "한국경제신문 30분 만에 읽기 | 20261208🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=bRYy7ZTt9Zs",
+        "title": "한국경제신문 30분 만에 읽기 | 20261209🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=4sQxWGp2zj0",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "bRYy7ZTt9Zs",
-        "thumb": "https://i.ytimg.com/vi/bRYy7ZTt9Zs/mqdefault.jpg",
+        "video_id": "4sQxWGp2zj0",
+        "thumb": "https://i.ytimg.com/vi/4sQxWGp2zj0/mqdefault.jpg",
         "is_short": false,
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
         "date": "2026-12-08",
-        "time": "08:38",
-        "published_iso": "2026-12-08T08:38:58+09:00",
-        "time_label": "오늘 08:38"
+        "time": "20:39",
+        "published_iso": "2026-12-08T20:39:50+09:00",
+        "time_label": "오늘 20:39"
       }
     }
   ],
@@ -200,6 +200,34 @@
     ],
     "3protv": [
       {
+        "title": "코스피 대차잔고 수직 낙하! FOMC 앞두고 포착된 수급 변화, 현금 투입은 딱 '이때'ㅣ명민준, 서수진, 이지환 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=y6fby8zk-CI",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "y6fby8zk-CI",
+        "thumb": "https://i.ytimg.com/vi/y6fby8zk-CI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-08",
+        "time": "21:00",
+        "published_iso": "2026-12-08T21:00:37+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "\"잔인하지만 결국 옮겨갑니다\"...삼전닉스 버티는 개미들이 꼭 봐야 할 차기 주도주ㅣ명민준, 서수진, 황유현 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=s8Loj2nWyQA",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "s8Loj2nWyQA",
+        "thumb": "https://i.ytimg.com/vi/s8Loj2nWyQA/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-08",
+        "time": "20:00",
+        "published_iso": "2026-12-08T20:00:39+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
         "title": "[26.12.08 오후 방송 전체보기] 미국 반도체 흔들림에도 되살아난 반도체 투톱...FOMC 앞두고 점검할 국내증시 투자 전략은",
         "url": "https://www.youtube.com/watch?v=_FLzqhRJBhU",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -254,37 +282,37 @@
         "time": "17:00",
         "published_iso": "2026-12-08T17:00:16+09:00",
         "time_label": "오늘 17:00"
-      },
-      {
-        "title": "양자·보안 테마주 끝? 이제 '실체'가 간다! 기관 수급 주목할 삼성 SDS·LG CNSㅣ권다영, 이화진 메리츠증권 광화문프리미어센터 차장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=DVEqdAtt5y4",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "DVEqdAtt5y4",
-        "thumb": "https://i.ytimg.com/vi/DVEqdAtt5y4/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-08",
-        "time": "15:55",
-        "published_iso": "2026-12-08T15:55:11+09:00",
-        "time_label": "오늘 15:55"
-      },
-      {
-        "title": "엔비디아 보고서·FOMC·옵션만기일 총집합! 목요일 전까지 절대 움직이지 마세요ㅣ권다영, 하창완 하보노의 주식이야기 대표 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=lXI2LbYqpKc",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "lXI2LbYqpKc",
-        "thumb": "https://i.ytimg.com/vi/lXI2LbYqpKc/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-08",
-        "time": "15:03",
-        "published_iso": "2026-12-08T15:03:12+09:00",
-        "time_label": "오늘 15:03"
       }
     ],
     "syuka": [
+      {
+        "title": "금이라면 사족을 못쓰는 럼프형",
+        "url": "https://www.youtube.com/shorts/3bq2MlrBKCM",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "3bq2MlrBKCM",
+        "thumb": "https://i.ytimg.com/vi/3bq2MlrBKCM/mqdefault.jpg",
+        "is_short": true,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-08",
+        "time": "22:37",
+        "published_iso": "2026-12-08T22:37:42+09:00",
+        "time_label": "오늘 22:37"
+      },
+      {
+        "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
+        "url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "gu9ISODbmKc",
+        "thumb": "https://i.ytimg.com/vi/gu9ISODbmKc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-08",
+        "time": "20:13",
+        "published_iso": "2026-12-08T20:13:54+09:00",
+        "time_label": "오늘 20:13"
+      },
       {
         "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
         "url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
@@ -340,37 +368,23 @@
         "time": "19:33",
         "published_iso": "2026-12-05T19:33:10+09:00",
         "time_label": "12/5(토) 19:33"
-      },
-      {
-        "title": "기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생각",
-        "url": "https://www.youtube.com/watch?v=AHBvh11v4-o",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "AHBvh11v4-o",
-        "thumb": "https://i.ytimg.com/vi/AHBvh11v4-o/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-04",
-        "time": "20:16",
-        "published_iso": "2026-12-04T20:16:39+09:00",
-        "time_label": "12/4(금) 20:16"
-      },
-      {
-        "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-        "url": "https://www.youtube.com/shorts/ggKCEx-cOrA",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "ggKCEx-cOrA",
-        "thumb": "https://i.ytimg.com/vi/ggKCEx-cOrA/mqdefault.jpg",
-        "is_short": true,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-03",
-        "time": "21:14",
-        "published_iso": "2026-12-03T21:14:44+09:00",
-        "time_label": "12/3(목) 21:14"
       }
     ],
     "hankyung": [
+      {
+        "title": "한국경제신문 30분 만에 읽기 | 20261209🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=4sQxWGp2zj0",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "4sQxWGp2zj0",
+        "thumb": "https://i.ytimg.com/vi/4sQxWGp2zj0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-08",
+        "time": "20:39",
+        "published_iso": "2026-12-08T20:39:50+09:00",
+        "time_label": "오늘 20:39"
+      },
       {
         "title": "갈피 못잡는 시장, 운명의 18시간 | 엔비디아, Fed, 물가, 그리고...오픈AI | 빈난새의 빈틈없이마켓",
         "url": "https://www.youtube.com/watch?v=V_yppzmgWqU",
@@ -440,20 +454,6 @@
         "time": "08:39",
         "published_iso": "2026-12-07T08:39:52+09:00",
         "time_label": "어제 08:39"
-      },
-      {
-        "title": "5,700 못 넘고 또 ‘매도 사이드카’…오픈AI 쇼크에 젠슨 황 재사임 우려까지｜김종학의 증시 종이학",
-        "url": "https://www.youtube.com/watch?v=BkeJ1Hs3Arw",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "BkeJ1Hs3Arw",
-        "thumb": "https://i.ytimg.com/vi/BkeJ1Hs3Arw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-04",
-        "time": "17:56",
-        "published_iso": "2026-12-04T17:56:51+09:00",
-        "time_label": "12/4(금) 17:56"
       }
     ]
   },
