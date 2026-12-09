@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T11:10:58+00:00",
-  "generated_at_kst": "2026-12-09 20:10 KST",
+  "generated_at": "2026-12-09T14:22:37+00:00",
+  "generated_at_kst": "2026-12-09 23:22 KST",
   "today_kst": "2026-12-09",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "금리 인상이 반드시 경기침체로 끝나는 것은 아니다…월가의 엇갈린 전망과 FOMC 이후 반등의 조건ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=SbznOj2NQUs",
+        "title": "진짜 변수는 따로 있다! 내일 '이것'만 무사히 넘기면 연말 5,850 간다ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=GqdAbqB_HvM",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "SbznOj2NQUs",
-        "thumb": "https://i.ytimg.com/vi/SbznOj2NQUs/mqdefault.jpg",
+        "video_id": "GqdAbqB_HvM",
+        "thumb": "https://i.ytimg.com/vi/GqdAbqB_HvM/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-09",
-        "time": "20:00",
-        "published_iso": "2026-12-09T20:00:02+09:00",
-        "time_label": "오늘 20:00"
+        "time": "21:00",
+        "published_iso": "2026-12-09T21:00:12+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
-        "url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
+        "title": "가치투자의 대가 워런 버핏 96세로 별세",
+        "url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "gu9ISODbmKc",
-        "thumb": "https://i.ytimg.com/vi/gu9ISODbmKc/mqdefault.jpg",
+        "video_id": "-2CmSWwXTGY",
+        "thumb": "https://i.ytimg.com/vi/-2CmSWwXTGY/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-08",
-        "time": "20:13",
-        "published_iso": "2026-12-08T20:13:54+09:00",
-        "time_label": "어제 20:13"
+        "date": "2026-12-09",
+        "time": "20:29",
+        "published_iso": "2026-12-09T20:29:38+09:00",
+        "time_label": "오늘 20:29"
       }
     },
     {
@@ -102,18 +102,18 @@
       "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
       "media": "video",
       "episode": {
-        "title": "한국경제신문 30분 만에 읽기 | 20261209🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=4sQxWGp2zj0",
+        "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=006_peB1m_A",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "4sQxWGp2zj0",
-        "thumb": "https://i.ytimg.com/vi/4sQxWGp2zj0/mqdefault.jpg",
+        "video_id": "006_peB1m_A",
+        "thumb": "https://i.ytimg.com/vi/006_peB1m_A/mqdefault.jpg",
         "is_short": false,
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
         "date": "2026-12-09",
-        "time": "08:39",
-        "published_iso": "2026-12-09T08:39:22+09:00",
-        "time_label": "오늘 08:39"
+        "time": "21:55",
+        "published_iso": "2026-12-09T21:55:47+09:00",
+        "time_label": "오늘 21:55"
       }
     }
   ],
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "진짜 변수는 따로 있다! 내일 '이것'만 무사히 넘기면 연말 5,850 간다ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=GqdAbqB_HvM",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "GqdAbqB_HvM",
+        "thumb": "https://i.ytimg.com/vi/GqdAbqB_HvM/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-09",
+        "time": "21:00",
+        "published_iso": "2026-12-09T21:00:12+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
         "title": "금리 인상이 반드시 경기침체로 끝나는 것은 아니다…월가의 엇갈린 전망과 FOMC 이후 반등의 조건ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
         "url": "https://www.youtube.com/watch?v=SbznOj2NQUs",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -268,23 +282,23 @@
         "time": "17:14",
         "published_iso": "2026-12-09T17:14:22+09:00",
         "time_label": "오늘 17:14"
-      },
-      {
-        "title": "AI 인프라·로봇·냉각, 지금 돈이 옮겨가고 있는 자리ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=iZjPJlXTQYE",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "iZjPJlXTQYE",
-        "thumb": "https://i.ytimg.com/vi/iZjPJlXTQYE/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-09",
-        "time": "16:15",
-        "published_iso": "2026-12-09T16:15:55+09:00",
-        "time_label": "오늘 16:15"
       }
     ],
     "syuka": [
+      {
+        "title": "가치투자의 대가 워런 버핏 96세로 별세",
+        "url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "-2CmSWwXTGY",
+        "thumb": "https://i.ytimg.com/vi/-2CmSWwXTGY/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-09",
+        "time": "20:29",
+        "published_iso": "2026-12-09T20:29:38+09:00",
+        "time_label": "오늘 20:29"
+      },
       {
         "title": "금이라면 사족을 못쓰는 럼프형",
         "url": "https://www.youtube.com/shorts/3bq2MlrBKCM",
@@ -354,23 +368,23 @@
         "time": "21:17",
         "published_iso": "2026-12-05T21:17:50+09:00",
         "time_label": "12/5(토) 21:17"
-      },
-      {
-        "title": "모히또 한잔, 젓지 말고 흔들어서.",
-        "url": "https://www.youtube.com/watch?v=CVTaooXMMjo",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "CVTaooXMMjo",
-        "thumb": "https://i.ytimg.com/vi/CVTaooXMMjo/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-05",
-        "time": "19:33",
-        "published_iso": "2026-12-05T19:33:10+09:00",
-        "time_label": "12/5(토) 19:33"
       }
     ],
     "hankyung": [
+      {
+        "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=006_peB1m_A",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "006_peB1m_A",
+        "thumb": "https://i.ytimg.com/vi/006_peB1m_A/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-09",
+        "time": "21:55",
+        "published_iso": "2026-12-09T21:55:47+09:00",
+        "time_label": "오늘 21:55"
+      },
       {
         "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
         "url": "https://www.youtube.com/watch?v=-64TfX-HtT0",
@@ -440,20 +454,6 @@
         "time": "17:53",
         "published_iso": "2026-12-08T17:53:11+09:00",
         "time_label": "어제 17:53"
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261208🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=bRYy7ZTt9Zs",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "bRYy7ZTt9Zs",
-        "thumb": "https://i.ytimg.com/vi/bRYy7ZTt9Zs/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-08",
-        "time": "08:38",
-        "published_iso": "2026-12-08T08:38:58+09:00",
-        "time_label": "어제 08:38"
       }
     ]
   },
