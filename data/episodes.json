@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T04:58:02+00:00",
-  "generated_at_kst": "2026-12-09 13:58 KST",
+  "generated_at": "2026-12-09T11:10:58+00:00",
+  "generated_at_kst": "2026-12-09 20:10 KST",
   "today_kst": "2026-12-09",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 이지환, 김태성 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=mvfWdZ4E-xE",
+        "title": "금리 인상이 반드시 경기침체로 끝나는 것은 아니다…월가의 엇갈린 전망과 FOMC 이후 반등의 조건ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=SbznOj2NQUs",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "mvfWdZ4E-xE",
-        "thumb": "https://i.ytimg.com/vi/mvfWdZ4E-xE/mqdefault.jpg",
+        "video_id": "SbznOj2NQUs",
+        "thumb": "https://i.ytimg.com/vi/SbznOj2NQUs/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-09",
-        "time": "13:03",
-        "published_iso": "2026-12-09T13:03:11+09:00",
-        "time_label": "오늘 13:03"
+        "time": "20:00",
+        "published_iso": "2026-12-09T20:00:02+09:00",
+        "time_label": "오늘 20:00"
       }
     },
     {
@@ -200,7 +200,21 @@
     ],
     "3protv": [
       {
-        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 이지환, 김태성 [2시 마켓워치]",
+        "title": "금리 인상이 반드시 경기침체로 끝나는 것은 아니다…월가의 엇갈린 전망과 FOMC 이후 반등의 조건ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=SbznOj2NQUs",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "SbznOj2NQUs",
+        "thumb": "https://i.ytimg.com/vi/SbznOj2NQUs/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-09",
+        "time": "20:00",
+        "published_iso": "2026-12-09T20:00:02+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
+        "title": "[26.12.09 오후 방송 전체보기] 미국 금리 결정부터 엔비디아 보고서까지…하루에 몰린 대형 이벤트, 내일장 대응 전략은?",
         "url": "https://www.youtube.com/watch?v=mvfWdZ4E-xE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "mvfWdZ4E-xE",
@@ -209,79 +223,65 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-09",
-        "time": "13:03",
-        "published_iso": "2026-12-09T13:03:11+09:00",
-        "time_label": "오늘 13:03"
+        "time": "19:09",
+        "published_iso": "2026-12-09T19:09:58+09:00",
+        "time_label": "오늘 19:09"
       },
       {
-        "title": "AI가 비트코인을 무너뜨릴까? 양자컴퓨터 공포의 실체 | 서동주, 김동환, 최윤영 한화투자증권 팀장 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=kZSJznMNPJ8",
+        "title": "FOMC 이후 외국인 복귀에 한 표…돌아온 외국인의 선택은 과거와 다를 수 있다?ㅣ홍선애, 박현상 주머니투자자문 이사 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=zajWwA4OMQQ",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "kZSJznMNPJ8",
-        "thumb": "https://i.ytimg.com/vi/kZSJznMNPJ8/mqdefault.jpg",
+        "video_id": "zajWwA4OMQQ",
+        "thumb": "https://i.ytimg.com/vi/zajWwA4OMQQ/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-09",
-        "time": "12:46",
-        "published_iso": "2026-12-09T12:46:29+09:00",
-        "time_label": "오늘 12:46"
+        "time": "18:16",
+        "published_iso": "2026-12-09T18:16:19+09:00",
+        "time_label": "오늘 18:16"
       },
       {
-        "title": "비트코인 양자 보안 우려, 아직 끝나지 않았다 | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=8qRWlRDjRg0",
+        "title": "FOMC·브로드컴·동시만기까지… ‘슈퍼 목요일’ 증시 상방 가능성 주목하는 이유ㅣ홍선애, 이권희, 장우진 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=OS3fWSXFf74",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "8qRWlRDjRg0",
-        "thumb": "https://i.ytimg.com/vi/8qRWlRDjRg0/mqdefault.jpg",
+        "video_id": "OS3fWSXFf74",
+        "thumb": "https://i.ytimg.com/vi/OS3fWSXFf74/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-09",
-        "time": "12:24",
-        "published_iso": "2026-12-09T12:24:22+09:00",
-        "time_label": "오늘 12:24"
+        "time": "17:32",
+        "published_iso": "2026-12-09T17:32:30+09:00",
+        "time_label": "오늘 17:32"
       },
       {
-        "title": "[26.12.09 오전 방송 전체보기] FOMC 금리결정 앞두고 뉴욕증시 3대 지수 반등...보안주 재차 동반 '급등'",
-        "url": "https://www.youtube.com/watch?v=p2Q1IvYy8JQ",
+        "title": "창의력 끝판왕 개미 투자법 | 문서진 시너지인사이트랩 대표 [더블 체크]",
+        "url": "https://www.youtube.com/shorts/uIyD3x31Dgo",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "p2Q1IvYy8JQ",
-        "thumb": "https://i.ytimg.com/vi/p2Q1IvYy8JQ/mqdefault.jpg",
+        "video_id": "uIyD3x31Dgo",
+        "thumb": "https://i.ytimg.com/vi/uIyD3x31Dgo/mqdefault.jpg",
+        "is_short": true,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-09",
+        "time": "17:14",
+        "published_iso": "2026-12-09T17:14:22+09:00",
+        "time_label": "오늘 17:14"
+      },
+      {
+        "title": "AI 인프라·로봇·냉각, 지금 돈이 옮겨가고 있는 자리ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=iZjPJlXTQYE",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "iZjPJlXTQYE",
+        "thumb": "https://i.ytimg.com/vi/iZjPJlXTQYE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-09",
-        "time": "12:13",
-        "published_iso": "2026-12-09T12:13:53+09:00",
-        "time_label": "오늘 12:13"
-      },
-      {
-        "title": "반도체 악재는 주가에 다 반영됐나…삼성전자·SK하이닉스 반등할까? | 박지훈 NH투자증권 자산관리컨설팅부 부장 [아침N투자]",
-        "url": "https://www.youtube.com/watch?v=gqes7DbnsAE",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "gqes7DbnsAE",
-        "thumb": "https://i.ytimg.com/vi/gqes7DbnsAE/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-09",
-        "time": "11:37",
-        "published_iso": "2026-12-09T11:37:36+09:00",
-        "time_label": "오늘 11:37"
-      },
-      {
-        "title": "월가 헤지펀드 분석해 봤다…큰손들이 새롭게 담은 유망 업종은? | 장재영 NH투자증권 자산관리컨설팅부 차장 [아침N투자]",
-        "url": "https://www.youtube.com/watch?v=A5nG6oK2PCA",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "A5nG6oK2PCA",
-        "thumb": "https://i.ytimg.com/vi/A5nG6oK2PCA/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-09",
-        "time": "11:20",
-        "published_iso": "2026-12-09T11:20:36+09:00",
-        "time_label": "오늘 11:20"
+        "time": "16:15",
+        "published_iso": "2026-12-09T16:15:55+09:00",
+        "time_label": "오늘 16:15"
       }
     ],
     "syuka": [
@@ -372,6 +372,34 @@
     ],
     "hankyung": [
       {
+        "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
+        "url": "https://www.youtube.com/watch?v=-64TfX-HtT0",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "-64TfX-HtT0",
+        "thumb": "https://i.ytimg.com/vi/-64TfX-HtT0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-09",
+        "time": "17:56",
+        "published_iso": "2026-12-09T17:56:49+09:00",
+        "time_label": "오늘 17:56"
+      },
+      {
+        "title": "혼돈의 연말 증시, 산타가 올까?",
+        "url": "https://www.youtube.com/shorts/iM-OVO6aTkw",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "iM-OVO6aTkw",
+        "thumb": "https://i.ytimg.com/vi/iM-OVO6aTkw/mqdefault.jpg",
+        "is_short": true,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-09",
+        "time": "16:56",
+        "published_iso": "2026-12-09T16:56:24+09:00",
+        "time_label": "오늘 16:56"
+      },
+      {
         "title": "한국경제신문 30분 만에 읽기 | 20261209🌞#모닝루틴",
         "url": "https://www.youtube.com/watch?v=4sQxWGp2zj0",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
@@ -426,34 +454,6 @@
         "time": "08:38",
         "published_iso": "2026-12-08T08:38:58+09:00",
         "time_label": "어제 08:38"
-      },
-      {
-        "title": "코스피 5,200선 지켰지만 ‘찜찜’…FOMC 앞두고 호재가 안 보인다｜김종학의 증시 종이학",
-        "url": "https://www.youtube.com/watch?v=We0RvKKVfdA",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "We0RvKKVfdA",
-        "thumb": "https://i.ytimg.com/vi/We0RvKKVfdA/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-07",
-        "time": "17:56",
-        "published_iso": "2026-12-07T17:56:21+09:00",
-        "time_label": "12/7(월) 17:56"
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261207🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=Ro5bAjJdYdI",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "Ro5bAjJdYdI",
-        "thumb": "https://i.ytimg.com/vi/Ro5bAjJdYdI/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-07",
-        "time": "08:39",
-        "published_iso": "2026-12-07T08:39:52+09:00",
-        "time_label": "12/7(월) 08:39"
       }
     ]
   },
