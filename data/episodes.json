@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T05:12:28+00:00",
-  "generated_at_kst": "2026-12-10 14:12 KST",
+  "generated_at": "2026-12-10T11:04:40+00:00",
+  "generated_at_kst": "2026-12-10 20:04 KST",
   "today_kst": "2026-12-10",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "⏱️삼전닉스 급등에도 엇갈린 체감 장세…대형주로 쏠리는 수급과 오후장 대응 전략ㅣ권다영, 민재기, 김태성 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=pru_-0FW1T4",
+        "title": "사이버 보안 다음 타자는? 미국에서 이미 신고가 내는 차기 주도주 'AI 신약 개발'ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=Xj8meWNl7bI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "pru_-0FW1T4",
-        "thumb": "https://i.ytimg.com/vi/pru_-0FW1T4/mqdefault.jpg",
+        "video_id": "Xj8meWNl7bI",
+        "thumb": "https://i.ytimg.com/vi/Xj8meWNl7bI/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-10",
-        "time": "13:07",
-        "published_iso": "2026-12-10T13:07:18+09:00",
-        "time_label": "오늘 13:07"
+        "time": "20:00",
+        "published_iso": "2026-12-10T20:00:29+09:00",
+        "time_label": "오늘 20:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "가치투자의 대가 워런 버핏 96세로 별세",
-        "url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
+        "title": "'생존매수' 열풍의 결과 급등한 지역들",
+        "url": "https://www.youtube.com/watch?v=VSQ0z7HI9cs",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "-2CmSWwXTGY",
-        "thumb": "https://i.ytimg.com/vi/-2CmSWwXTGY/mqdefault.jpg",
+        "video_id": "VSQ0z7HI9cs",
+        "thumb": "https://i.ytimg.com/vi/VSQ0z7HI9cs/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-09",
-        "time": "20:29",
-        "published_iso": "2026-12-09T20:29:38+09:00",
-        "time_label": "어제 20:29"
+        "date": "2026-12-10",
+        "time": "19:02",
+        "published_iso": "2026-12-10T19:02:10+09:00",
+        "time_label": "오늘 19:02"
       }
     },
     {
@@ -200,7 +200,21 @@
     ],
     "3protv": [
       {
-        "title": "⏱️삼전닉스 급등에도 엇갈린 체감 장세…대형주로 쏠리는 수급과 오후장 대응 전략ㅣ권다영, 민재기, 김태성 [2시 마켓워치]",
+        "title": "사이버 보안 다음 타자는? 미국에서 이미 신고가 내는 차기 주도주 'AI 신약 개발'ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=Xj8meWNl7bI",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "Xj8meWNl7bI",
+        "thumb": "https://i.ytimg.com/vi/Xj8meWNl7bI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-10",
+        "time": "20:00",
+        "published_iso": "2026-12-10T20:00:29+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
+        "title": "[26.12.10 오후 방송 전체보기] 네 마녀의 날, 저주는 끝났다? 코스피 다시 '빨간불'…산타랠리 기대해도 될까요?",
         "url": "https://www.youtube.com/watch?v=pru_-0FW1T4",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "pru_-0FW1T4",
@@ -209,82 +223,96 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-10",
-        "time": "13:07",
-        "published_iso": "2026-12-10T13:07:18+09:00",
-        "time_label": "오늘 13:07"
+        "time": "19:33",
+        "published_iso": "2026-12-10T19:33:39+09:00",
+        "time_label": "오늘 19:33"
       },
       {
-        "title": "시장금리는 왜 먼저 꺾일까? | 박준우 하나증권 리서치센터 연구위원 [더블업]",
-        "url": "https://www.youtube.com/shorts/SZUL8QRN6Hk",
+        "title": "내년 금리 인상은 많아야 한 번…1분기부터 달라질 투자 환경을 기대하는 이유ㅣ홍선애, 강승원 NH투자증권 차장 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=x3R7CwJK0CQ",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "SZUL8QRN6Hk",
-        "thumb": "https://i.ytimg.com/vi/SZUL8QRN6Hk/mqdefault.jpg",
+        "video_id": "x3R7CwJK0CQ",
+        "thumb": "https://i.ytimg.com/vi/x3R7CwJK0CQ/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-10",
+        "time": "18:22",
+        "published_iso": "2026-12-10T18:22:32+09:00",
+        "time_label": "오늘 18:22"
+      },
+      {
+        "title": "[12월 10일 마감시황] 우려했던 악재에도 무너지지 않은 증시…그런데 외국인은 왜 돌아오지 않았을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=k9soFiQvjJw",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "k9soFiQvjJw",
+        "thumb": "https://i.ytimg.com/vi/k9soFiQvjJw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-10",
+        "time": "17:30",
+        "published_iso": "2026-12-10T17:30:08+09:00",
+        "time_label": "오늘 17:30"
+      },
+      {
+        "title": "SK하이닉스, 자사주 매입이 끝나면 또 빠질까? | 이주연 M인베스트먼트 대표 [더블 체크]",
+        "url": "https://www.youtube.com/shorts/ll-XbcAvws4",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "ll-XbcAvws4",
+        "thumb": "https://i.ytimg.com/vi/ll-XbcAvws4/mqdefault.jpg",
         "is_short": true,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-10",
-        "time": "13:45",
-        "published_iso": "2026-12-10T13:45:54+09:00",
-        "time_label": "오늘 13:45"
+        "time": "16:24",
+        "published_iso": "2026-12-10T16:24:56+09:00",
+        "time_label": "오늘 16:24"
       },
       {
-        "title": "비트코인 최악의 공포 지나갔나...연말 상승장 가능성은? | 서동주, 김동환, 윤수목 위스퍼드리서치 대표 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=KsK4O-wU0-w",
+        "title": "AI 거품론 정면 돌파한 브로드컴! 기판·소켓주 옥석 가리기ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=aUjuddXAR14",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "KsK4O-wU0-w",
-        "thumb": "https://i.ytimg.com/vi/KsK4O-wU0-w/mqdefault.jpg",
+        "video_id": "aUjuddXAR14",
+        "thumb": "https://i.ytimg.com/vi/aUjuddXAR14/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-10",
-        "time": "12:52",
-        "published_iso": "2026-12-10T12:52:29+09:00",
-        "time_label": "오늘 12:52"
-      },
-      {
-        "title": "비트코인 급락 이후 달라진 시장 분위기... 기업마다 대응 전략이 다른 이유는? | 서동주, 김동환, 박현영 뉴스1 기자 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=T50Fi4r_zNo",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "T50Fi4r_zNo",
-        "thumb": "https://i.ytimg.com/vi/T50Fi4r_zNo/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "12:46",
-        "published_iso": "2026-12-10T12:46:58+09:00",
-        "time_label": "오늘 12:46"
-      },
-      {
-        "title": "[26.12.10 오전 방송 전체보기] 연준의 추가 긴축 예고 속 뉴욕증시 일제히 하락 전환...마이크론·모덱서스 급등",
-        "url": "https://www.youtube.com/watch?v=OvUe9bgAU0g",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "OvUe9bgAU0g",
-        "thumb": "https://i.ytimg.com/vi/OvUe9bgAU0g/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "12:27",
-        "published_iso": "2026-12-10T12:27:11+09:00",
-        "time_label": "오늘 12:27"
-      },
-      {
-        "title": "미국 투자 이제는 분산이 답이다...장기투자 최적의 조합은? | 김상율 미래에셋자산운용 글로벌ETF운용본부 본부장  [아침N투자]",
-        "url": "https://www.youtube.com/watch?v=IYz2tpO1_5w",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "IYz2tpO1_5w",
-        "thumb": "https://i.ytimg.com/vi/IYz2tpO1_5w/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "11:28",
-        "published_iso": "2026-12-10T11:28:13+09:00",
-        "time_label": "오늘 11:28"
+        "time": "16:15",
+        "published_iso": "2026-12-10T16:15:38+09:00",
+        "time_label": "오늘 16:15"
       }
     ],
     "syuka": [
+      {
+        "title": "'생존매수' 열풍의 결과 급등한 지역들",
+        "url": "https://www.youtube.com/watch?v=VSQ0z7HI9cs",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "VSQ0z7HI9cs",
+        "thumb": "https://i.ytimg.com/vi/VSQ0z7HI9cs/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-10",
+        "time": "19:02",
+        "published_iso": "2026-12-10T19:02:10+09:00",
+        "time_label": "오늘 19:02"
+      },
+      {
+        "title": "이삭토스트 화제로 인해 관련주 등장?",
+        "url": "https://www.youtube.com/shorts/cTzSq-nwixM",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "cTzSq-nwixM",
+        "thumb": "https://i.ytimg.com/vi/cTzSq-nwixM/mqdefault.jpg",
+        "is_short": true,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-10",
+        "time": "18:52",
+        "published_iso": "2026-12-10T18:52:56+09:00",
+        "time_label": "오늘 18:52"
+      },
       {
         "title": "가치투자의 대가 워런 버핏 96세로 별세",
         "url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
@@ -340,37 +368,37 @@
         "time": "12:38",
         "published_iso": "2026-12-07T12:38:19+09:00",
         "time_label": "12/7(월) 12:38"
-      },
-      {
-        "title": "워렌 버핏 최고의 딜",
-        "url": "https://www.youtube.com/shorts/5Jpsg45Yquw",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "5Jpsg45Yquw",
-        "thumb": "https://i.ytimg.com/vi/5Jpsg45Yquw/mqdefault.jpg",
-        "is_short": true,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-05",
-        "time": "21:18",
-        "published_iso": "2026-12-05T21:18:04+09:00",
-        "time_label": "12/5(토) 21:18"
-      },
-      {
-        "title": "청약통장 해지 안하는 법",
-        "url": "https://www.youtube.com/shorts/zFt1RrtuShI",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "zFt1RrtuShI",
-        "thumb": "https://i.ytimg.com/vi/zFt1RrtuShI/mqdefault.jpg",
-        "is_short": true,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-05",
-        "time": "21:17",
-        "published_iso": "2026-12-05T21:17:50+09:00",
-        "time_label": "12/5(토) 21:17"
       }
     ],
     "hankyung": [
+      {
+        "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
+        "url": "https://www.youtube.com/watch?v=B48mWJhnd-w",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "B48mWJhnd-w",
+        "thumb": "https://i.ytimg.com/vi/B48mWJhnd-w/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-10",
+        "time": "19:04",
+        "published_iso": "2026-12-10T19:04:27+09:00",
+        "time_label": "오늘 19:04"
+      },
+      {
+        "title": "반도체, 불확실성 털고 일제히 반등…CPI 앞두고 외국인은 5일 연속 순매도｜김종학의 증시 종이학",
+        "url": "https://www.youtube.com/watch?v=KevYDDrJIuY",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "KevYDDrJIuY",
+        "thumb": "https://i.ytimg.com/vi/KevYDDrJIuY/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-10",
+        "time": "17:57",
+        "published_iso": "2026-12-10T17:57:59+09:00",
+        "time_label": "오늘 17:57"
+      },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
         "url": "https://www.youtube.com/watch?v=006_peB1m_A",
@@ -426,34 +454,6 @@
         "time": "08:39",
         "published_iso": "2026-12-09T08:39:22+09:00",
         "time_label": "어제 08:39"
-      },
-      {
-        "title": "갈피 못잡는 시장, 운명의 18시간 | 엔비디아, Fed, 물가, 그리고...오픈AI | 빈난새의 빈틈없이마켓",
-        "url": "https://www.youtube.com/watch?v=V_yppzmgWqU",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "V_yppzmgWqU",
-        "thumb": "https://i.ytimg.com/vi/V_yppzmgWqU/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-08",
-        "time": "19:14",
-        "published_iso": "2026-12-08T19:14:45+09:00",
-        "time_label": "12/8(화) 19:14"
-      },
-      {
-        "title": "반등했지만 위태로운 수급…외국인 빈자리 메운 자사주｜김종학의 증시 종이학",
-        "url": "https://www.youtube.com/watch?v=AOEzWZOEFnQ",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "AOEzWZOEFnQ",
-        "thumb": "https://i.ytimg.com/vi/AOEzWZOEFnQ/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-08",
-        "time": "17:53",
-        "published_iso": "2026-12-08T17:53:11+09:00",
-        "time_label": "12/8(화) 17:53"
       }
     ]
   },
