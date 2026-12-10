@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T11:04:40+00:00",
-  "generated_at_kst": "2026-12-10 20:04 KST",
+  "generated_at": "2026-12-10T14:28:08+00:00",
+  "generated_at_kst": "2026-12-10 23:28 KST",
   "today_kst": "2026-12-10",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "사이버 보안 다음 타자는? 미국에서 이미 신고가 내는 차기 주도주 'AI 신약 개발'ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=Xj8meWNl7bI",
+        "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Xj8meWNl7bI",
-        "thumb": "https://i.ytimg.com/vi/Xj8meWNl7bI/mqdefault.jpg",
+        "video_id": "GiJl8Ks4hMA",
+        "thumb": "https://i.ytimg.com/vi/GiJl8Ks4hMA/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-10",
-        "time": "20:00",
-        "published_iso": "2026-12-10T20:00:29+09:00",
-        "time_label": "오늘 20:00"
+        "time": "21:00",
+        "published_iso": "2026-12-10T21:00:36+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "GiJl8Ks4hMA",
+        "thumb": "https://i.ytimg.com/vi/GiJl8Ks4hMA/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-10",
+        "time": "21:00",
+        "published_iso": "2026-12-10T21:00:36+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
         "title": "사이버 보안 다음 타자는? 미국에서 이미 신고가 내는 차기 주도주 'AI 신약 개발'ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
         "url": "https://www.youtube.com/watch?v=Xj8meWNl7bI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -268,23 +282,23 @@
         "time": "16:24",
         "published_iso": "2026-12-10T16:24:56+09:00",
         "time_label": "오늘 16:24"
-      },
-      {
-        "title": "AI 거품론 정면 돌파한 브로드컴! 기판·소켓주 옥석 가리기ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=aUjuddXAR14",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "aUjuddXAR14",
-        "thumb": "https://i.ytimg.com/vi/aUjuddXAR14/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "16:15",
-        "published_iso": "2026-12-10T16:15:38+09:00",
-        "time_label": "오늘 16:15"
       }
     ],
     "syuka": [
+      {
+        "title": "삼성전자 248만주 발견",
+        "url": "https://www.youtube.com/shorts/tX2guu7odzA",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "tX2guu7odzA",
+        "thumb": "https://i.ytimg.com/vi/tX2guu7odzA/mqdefault.jpg",
+        "is_short": true,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-10",
+        "time": "21:56",
+        "published_iso": "2026-12-10T21:56:53+09:00",
+        "time_label": "오늘 21:56"
+      },
       {
         "title": "'생존매수' 열풍의 결과 급등한 지역들",
         "url": "https://www.youtube.com/watch?v=VSQ0z7HI9cs",
@@ -354,20 +368,6 @@
         "time": "20:13",
         "published_iso": "2026-12-08T20:13:54+09:00",
         "time_label": "12/8(화) 20:13"
-      },
-      {
-        "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
-        "url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "6aMlCrVpMMQ",
-        "thumb": "https://i.ytimg.com/vi/6aMlCrVpMMQ/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-07",
-        "time": "12:38",
-        "published_iso": "2026-12-07T12:38:19+09:00",
-        "time_label": "12/7(월) 12:38"
       }
     ],
     "hankyung": [
