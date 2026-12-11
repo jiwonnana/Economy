@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T11:04:00+00:00",
-  "generated_at_kst": "2026-12-11 20:04 KST",
+  "generated_at": "2026-12-11T14:15:59+00:00",
+  "generated_at_kst": "2026-12-11 23:15 KST",
   "today_kst": "2026-12-11",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "[26.12.11 오후 방송 전체보기] 다시 찾아온 코스피 매도 사이드카, AI 자금난 우려 영향…다음주 고비 넘길 전략은?",
-        "url": "https://www.youtube.com/watch?v=1m0oC7Qaf0Y",
+        "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
+        "url": "https://www.youtube.com/watch?v=TWy3SxDgcRE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "1m0oC7Qaf0Y",
-        "thumb": "https://i.ytimg.com/vi/1m0oC7Qaf0Y/mqdefault.jpg",
+        "video_id": "TWy3SxDgcRE",
+        "thumb": "https://i.ytimg.com/vi/TWy3SxDgcRE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-11",
-        "time": "19:14",
-        "published_iso": "2026-12-11T19:14:01+09:00",
-        "time_label": "오늘 19:14"
+        "time": "21:00",
+        "published_iso": "2026-12-11T21:00:28+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "'생존매수' 열풍의 결과 급등한 지역들",
-        "url": "https://www.youtube.com/watch?v=VSQ0z7HI9cs",
+        "title": "나도 65세까지 다닐 수 있을까?",
+        "url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "VSQ0z7HI9cs",
-        "thumb": "https://i.ytimg.com/vi/VSQ0z7HI9cs/mqdefault.jpg",
+        "video_id": "Q1WH_V74n24",
+        "thumb": "https://i.ytimg.com/vi/Q1WH_V74n24/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-10",
-        "time": "19:02",
-        "published_iso": "2026-12-10T19:02:10+09:00",
-        "time_label": "어제 19:02"
+        "date": "2026-12-11",
+        "time": "22:10",
+        "published_iso": "2026-12-11T22:10:04+09:00",
+        "time_label": "오늘 22:10"
       }
     },
     {
@@ -200,6 +200,34 @@
     ],
     "3protv": [
       {
+        "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
+        "url": "https://www.youtube.com/watch?v=TWy3SxDgcRE",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "TWy3SxDgcRE",
+        "thumb": "https://i.ytimg.com/vi/TWy3SxDgcRE/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "21:00",
+        "published_iso": "2026-12-11T21:00:28+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "생존이 먼저다! 살아남으면 주도주는 무조건 온다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=JaHmetAGiVU",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "JaHmetAGiVU",
+        "thumb": "https://i.ytimg.com/vi/JaHmetAGiVU/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "20:00",
+        "published_iso": "2026-12-11T20:00:24+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
         "title": "[26.12.11 오후 방송 전체보기] 다시 찾아온 코스피 매도 사이드카, AI 자금난 우려 영향…다음주 고비 넘길 전략은?",
         "url": "https://www.youtube.com/watch?v=1m0oC7Qaf0Y",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -254,37 +282,23 @@
         "time": "16:05",
         "published_iso": "2026-12-11T16:05:44+09:00",
         "time_label": "오늘 16:05"
-      },
-      {
-        "title": "대차잔고 줄어드는데 왜 밀릴까? 시장 분위기 뒤집을 반등 트리거 공개ㅣ권다영, 이지환 오로라투자자문 대표 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=6QFusVjQD_I",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "6QFusVjQD_I",
-        "thumb": "https://i.ytimg.com/vi/6QFusVjQD_I/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "15:14",
-        "published_iso": "2026-12-11T15:14:49+09:00",
-        "time_label": "오늘 15:14"
-      },
-      {
-        "title": "지금 오르는 것은 유혹이다. | 장우진 작가 [더블 체크]",
-        "url": "https://www.youtube.com/shorts/-QOwIbruUtY",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "-QOwIbruUtY",
-        "thumb": "https://i.ytimg.com/vi/-QOwIbruUtY/mqdefault.jpg",
-        "is_short": true,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "14:25",
-        "published_iso": "2026-12-11T14:25:06+09:00",
-        "time_label": "오늘 14:25"
       }
     ],
     "syuka": [
+      {
+        "title": "나도 65세까지 다닐 수 있을까?",
+        "url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "Q1WH_V74n24",
+        "thumb": "https://i.ytimg.com/vi/Q1WH_V74n24/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-11",
+        "time": "22:10",
+        "published_iso": "2026-12-11T22:10:04+09:00",
+        "time_label": "오늘 22:10"
+      },
       {
         "title": "삼성전자 248만주 발견",
         "url": "https://www.youtube.com/shorts/tX2guu7odzA",
@@ -354,20 +368,6 @@
         "time": "22:37",
         "published_iso": "2026-12-08T22:37:42+09:00",
         "time_label": "12/8(화) 22:37"
-      },
-      {
-        "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
-        "url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "gu9ISODbmKc",
-        "thumb": "https://i.ytimg.com/vi/gu9ISODbmKc/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-08",
-        "time": "20:13",
-        "published_iso": "2026-12-08T20:13:54+09:00",
-        "time_label": "12/8(화) 20:13"
       }
     ],
     "hankyung": [
