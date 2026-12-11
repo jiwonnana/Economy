@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T14:28:08+00:00",
-  "generated_at_kst": "2026-12-10 23:28 KST",
-  "today_kst": "2026-12-10",
+  "generated_at": "2026-12-11T00:44:39+00:00",
+  "generated_at_kst": "2026-12-11 09:44 KST",
+  "today_kst": "2026-12-11",
   "slots": [
     {
       "id": "hand_today",
@@ -12,17 +12,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[손경제] 12/10(목) 美 기준금리 0.25%p 인상｜2차 차이나 쇼크 우려｜앤트로픽 AI 암호 해독 금지",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261210.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261210.mp3",
+        "title": "[플러스] 12/10(목) 미국 증시 100년사 지금은 어느 구간일까? - 김학균 신영증권 리서치센터장",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261210.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261210.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:40",
+        "duration": "00:47:31",
         "date": "2026-12-10",
-        "time": "08:30",
-        "published_iso": "2026-12-10T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time": "22:00",
+        "published_iso": "2026-12-10T22:00:00+09:00",
+        "time_label": "어제 22:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-09",
         "time": "22:00",
         "published_iso": "2026-12-09T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/9(수) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
+        "title": "금리도 성장도 진퇴양난…지금은 과도기일 뿐 내년 1분기, 달라질까? | 박병창 MP파트너스 대표 [마켓 인사이드]",
+        "url": "https://www.youtube.com/watch?v=JrEFYhOyiHo",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "GiJl8Ks4hMA",
-        "thumb": "https://i.ytimg.com/vi/GiJl8Ks4hMA/mqdefault.jpg",
+        "video_id": "JrEFYhOyiHo",
+        "thumb": "https://i.ytimg.com/vi/JrEFYhOyiHo/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "21:00",
-        "published_iso": "2026-12-10T21:00:36+09:00",
-        "time_label": "오늘 21:00"
+        "date": "2026-12-11",
+        "time": "09:18",
+        "published_iso": "2026-12-11T09:18:04+09:00",
+        "time_label": "오늘 09:18"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-10",
         "time": "19:02",
         "published_iso": "2026-12-10T19:02:10+09:00",
-        "time_label": "오늘 19:02"
+        "time_label": "어제 19:02"
       }
     },
     {
@@ -102,23 +102,36 @@
       "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
       "media": "video",
       "episode": {
-        "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=006_peB1m_A",
+        "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=FTrJ-Yqk9Uc",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "006_peB1m_A",
-        "thumb": "https://i.ytimg.com/vi/006_peB1m_A/mqdefault.jpg",
+        "video_id": "FTrJ-Yqk9Uc",
+        "thumb": "https://i.ytimg.com/vi/FTrJ-Yqk9Uc/mqdefault.jpg",
         "is_short": false,
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
-        "date": "2026-12-10",
-        "time": "08:45",
-        "published_iso": "2026-12-10T08:45:06+09:00",
-        "time_label": "오늘 08:45"
+        "date": "2026-12-11",
+        "time": "08:38",
+        "published_iso": "2026-12-11T08:38:58+09:00",
+        "time_label": "오늘 08:38"
       }
     }
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[플러스] 12/10(목) 미국 증시 100년사 지금은 어느 구간일까? - 김학균 신영증권 리서치센터장",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261210.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261210.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:47:31",
+        "date": "2026-12-10",
+        "time": "22:00",
+        "published_iso": "2026-12-10T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
       {
         "title": "[손경제] 12/10(목) 美 기준금리 0.25%p 인상｜2차 차이나 쇼크 우려｜앤트로픽 AI 암호 해독 금지",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261210.mp3",
@@ -130,7 +143,7 @@
         "date": "2026-12-10",
         "time": "08:30",
         "published_iso": "2026-12-10T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/9(수) 솔리다임 美 60조 투자 멈춘 이유 (하수정 기자)｜아우디의 추락 (권용주 교수)",
@@ -143,7 +156,7 @@
         "date": "2026-12-09",
         "time": "22:00",
         "published_iso": "2026-12-09T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/9(수) 22:00"
       },
       {
         "title": "[손경제] 12/9(수) 중국 무역흑자｜中 엔비디아 칩 우회 수입｜소고기 가격 급등",
@@ -156,7 +169,7 @@
         "date": "2026-12-09",
         "time": "08:30",
         "published_iso": "2026-12-09T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/9(수) 08:30"
       },
       {
         "title": "[플러스] 12/8(화) 암 치료의 새로운 공식 - 박현우 교수 (연세대 생화학과)",
@@ -183,22 +196,79 @@
         "time": "08:30",
         "published_iso": "2026-12-08T08:30:00+09:00",
         "time_label": "12/8(화) 08:30"
-      },
-      {
-        "title": "[플러스] 12/7(월) AI 비서 막는 쿠팡 (김덕진 소장) | 중국 관료 숙청 | 넷플릭스 BBC 수신료 | 프랑스 독일 균열 (이혜인 기자)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261207.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261207.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:57",
-        "date": "2026-12-07",
-        "time": "22:00",
-        "published_iso": "2026-12-07T22:00:00+09:00",
-        "time_label": "12/7(월) 22:00"
       }
     ],
     "3protv": [
+      {
+        "title": "금리도 성장도 진퇴양난…지금은 과도기일 뿐 내년 1분기, 달라질까? | 박병창 MP파트너스 대표 [마켓 인사이드]",
+        "url": "https://www.youtube.com/watch?v=JrEFYhOyiHo",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "JrEFYhOyiHo",
+        "thumb": "https://i.ytimg.com/vi/JrEFYhOyiHo/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "09:18",
+        "published_iso": "2026-12-11T09:18:04+09:00",
+        "time_label": "오늘 09:18"
+      },
+      {
+        "title": "메타 ‘뮤즈’ 상륙…‘모두의 AI’ 출시 앞두고 AI 에이전트 공세 | 이스라엘 네타냐후 실각…‘참모총장 출신’ 아이젠코트 연정 통과 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=riCiqgDuBWI",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "riCiqgDuBWI",
+        "thumb": "https://i.ytimg.com/vi/riCiqgDuBWI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "08:27",
+        "published_iso": "2026-12-11T08:27:32+09:00",
+        "time_label": "오늘 08:27"
+      },
+      {
+        "title": "연준의 추가 금리 인상, 아직 확정된 것은 아니다...시장이 반전할 조건은?  | 여도은, 이선엽 AFW파트너스 대표 [글로벌 인터뷰]",
+        "url": "https://www.youtube.com/watch?v=R9bdX4mKDCU",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "R9bdX4mKDCU",
+        "thumb": "https://i.ytimg.com/vi/R9bdX4mKDCU/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "07:59",
+        "published_iso": "2026-12-11T07:59:17+09:00",
+        "time_label": "오늘 07:59"
+      },
+      {
+        "title": "뉴욕증시, CPI 예상치 부합에도 급락…모건스탠리 \"내년 3연속 금리인상 전망\" | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+        "url": "https://www.youtube.com/watch?v=DqMNB6fNKkI",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "DqMNB6fNKkI",
+        "thumb": "https://i.ytimg.com/vi/DqMNB6fNKkI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "07:23",
+        "published_iso": "2026-12-11T07:23:53+09:00",
+        "time_label": "오늘 07:23"
+      },
+      {
+        "title": "[12월 11일 개장시황] 빈센트, 정프로, 장우진, 윤재성, 편다송, 김응수 [더블 밸류업]",
+        "url": "https://www.youtube.com/watch?v=Q0nkeKC8zi4",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "Q0nkeKC8zi4",
+        "thumb": "https://i.ytimg.com/vi/Q0nkeKC8zi4/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-11",
+        "time": "05:30",
+        "published_iso": "2026-12-11T05:30:01+09:00",
+        "time_label": "오늘 05:30"
+      },
       {
         "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
         "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
@@ -211,77 +281,7 @@
         "date": "2026-12-10",
         "time": "21:00",
         "published_iso": "2026-12-10T21:00:36+09:00",
-        "time_label": "오늘 21:00"
-      },
-      {
-        "title": "사이버 보안 다음 타자는? 미국에서 이미 신고가 내는 차기 주도주 'AI 신약 개발'ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=Xj8meWNl7bI",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Xj8meWNl7bI",
-        "thumb": "https://i.ytimg.com/vi/Xj8meWNl7bI/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "20:00",
-        "published_iso": "2026-12-10T20:00:29+09:00",
-        "time_label": "오늘 20:00"
-      },
-      {
-        "title": "[26.12.10 오후 방송 전체보기] 네 마녀의 날, 저주는 끝났다? 코스피 다시 '빨간불'…산타랠리 기대해도 될까요?",
-        "url": "https://www.youtube.com/watch?v=pru_-0FW1T4",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "pru_-0FW1T4",
-        "thumb": "https://i.ytimg.com/vi/pru_-0FW1T4/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "19:33",
-        "published_iso": "2026-12-10T19:33:39+09:00",
-        "time_label": "오늘 19:33"
-      },
-      {
-        "title": "내년 금리 인상은 많아야 한 번…1분기부터 달라질 투자 환경을 기대하는 이유ㅣ홍선애, 강승원 NH투자증권 차장 [여의도 인사이트]",
-        "url": "https://www.youtube.com/watch?v=x3R7CwJK0CQ",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "x3R7CwJK0CQ",
-        "thumb": "https://i.ytimg.com/vi/x3R7CwJK0CQ/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "18:22",
-        "published_iso": "2026-12-10T18:22:32+09:00",
-        "time_label": "오늘 18:22"
-      },
-      {
-        "title": "[12월 10일 마감시황] 우려했던 악재에도 무너지지 않은 증시…그런데 외국인은 왜 돌아오지 않았을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-        "url": "https://www.youtube.com/watch?v=k9soFiQvjJw",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "k9soFiQvjJw",
-        "thumb": "https://i.ytimg.com/vi/k9soFiQvjJw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "17:30",
-        "published_iso": "2026-12-10T17:30:08+09:00",
-        "time_label": "오늘 17:30"
-      },
-      {
-        "title": "SK하이닉스, 자사주 매입이 끝나면 또 빠질까? | 이주연 M인베스트먼트 대표 [더블 체크]",
-        "url": "https://www.youtube.com/shorts/ll-XbcAvws4",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "ll-XbcAvws4",
-        "thumb": "https://i.ytimg.com/vi/ll-XbcAvws4/mqdefault.jpg",
-        "is_short": true,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-10",
-        "time": "16:24",
-        "published_iso": "2026-12-10T16:24:56+09:00",
-        "time_label": "오늘 16:24"
+        "time_label": "어제 21:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-10",
         "time": "21:56",
         "published_iso": "2026-12-10T21:56:53+09:00",
-        "time_label": "오늘 21:56"
+        "time_label": "어제 21:56"
       },
       {
         "title": "'생존매수' 열풍의 결과 급등한 지역들",
@@ -311,7 +311,7 @@
         "date": "2026-12-10",
         "time": "19:02",
         "published_iso": "2026-12-10T19:02:10+09:00",
-        "time_label": "오늘 19:02"
+        "time_label": "어제 19:02"
       },
       {
         "title": "이삭토스트 화제로 인해 관련주 등장?",
@@ -325,7 +325,7 @@
         "date": "2026-12-10",
         "time": "18:52",
         "published_iso": "2026-12-10T18:52:56+09:00",
-        "time_label": "오늘 18:52"
+        "time_label": "어제 18:52"
       },
       {
         "title": "가치투자의 대가 워런 버핏 96세로 별세",
@@ -339,7 +339,7 @@
         "date": "2026-12-09",
         "time": "20:29",
         "published_iso": "2026-12-09T20:29:38+09:00",
-        "time_label": "어제 20:29"
+        "time_label": "12/9(수) 20:29"
       },
       {
         "title": "금이라면 사족을 못쓰는 럼프형",
@@ -372,6 +372,20 @@
     ],
     "hankyung": [
       {
+        "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=FTrJ-Yqk9Uc",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "FTrJ-Yqk9Uc",
+        "thumb": "https://i.ytimg.com/vi/FTrJ-Yqk9Uc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-11",
+        "time": "08:38",
+        "published_iso": "2026-12-11T08:38:58+09:00",
+        "time_label": "오늘 08:38"
+      },
+      {
         "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
         "url": "https://www.youtube.com/watch?v=B48mWJhnd-w",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
@@ -383,7 +397,7 @@
         "date": "2026-12-10",
         "time": "19:04",
         "published_iso": "2026-12-10T19:04:27+09:00",
-        "time_label": "오늘 19:04"
+        "time_label": "어제 19:04"
       },
       {
         "title": "반도체, 불확실성 털고 일제히 반등…CPI 앞두고 외국인은 5일 연속 순매도｜김종학의 증시 종이학",
@@ -397,7 +411,7 @@
         "date": "2026-12-10",
         "time": "17:57",
         "published_iso": "2026-12-10T17:57:59+09:00",
-        "time_label": "오늘 17:57"
+        "time_label": "어제 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
@@ -411,7 +425,7 @@
         "date": "2026-12-10",
         "time": "08:45",
         "published_iso": "2026-12-10T08:45:06+09:00",
-        "time_label": "오늘 08:45"
+        "time_label": "어제 08:45"
       },
       {
         "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
@@ -425,7 +439,7 @@
         "date": "2026-12-09",
         "time": "17:56",
         "published_iso": "2026-12-09T17:56:49+09:00",
-        "time_label": "어제 17:56"
+        "time_label": "12/9(수) 17:56"
       },
       {
         "title": "혼돈의 연말 증시, 산타가 올까?",
@@ -439,21 +453,7 @@
         "date": "2026-12-09",
         "time": "16:56",
         "published_iso": "2026-12-09T16:56:24+09:00",
-        "time_label": "어제 16:56"
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261209🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=4sQxWGp2zj0",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "4sQxWGp2zj0",
-        "thumb": "https://i.ytimg.com/vi/4sQxWGp2zj0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-09",
-        "time": "08:39",
-        "published_iso": "2026-12-09T08:39:22+09:00",
-        "time_label": "어제 08:39"
+        "time_label": "12/9(수) 16:56"
       }
     ]
   },
