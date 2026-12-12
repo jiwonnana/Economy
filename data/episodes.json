@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T10:40:58+00:00",
-  "generated_at_kst": "2026-12-12 19:40 KST",
+  "generated_at": "2026-12-12T13:53:26+00:00",
+  "generated_at_kst": "2026-12-12 22:53 KST",
   "today_kst": "2026-12-12",
   "slots": [
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "나도 65세까지 다닐 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
+        "title": "확실하게 망한 것 같은 글로벌 조별과제",
+        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "Q1WH_V74n24",
-        "thumb": "https://i.ytimg.com/vi/Q1WH_V74n24/mqdefault.jpg",
+        "video_id": "rf4jGjNm0H8",
+        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-11",
-        "time": "22:10",
-        "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "어제 22:10"
+        "date": "2026-12-12",
+        "time": "20:38",
+        "published_iso": "2026-12-12T20:38:50+09:00",
+        "time_label": "오늘 20:38"
       }
     },
     {
@@ -286,6 +286,20 @@
     ],
     "syuka": [
       {
+        "title": "확실하게 망한 것 같은 글로벌 조별과제",
+        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "rf4jGjNm0H8",
+        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-12",
+        "time": "20:38",
+        "published_iso": "2026-12-12T20:38:50+09:00",
+        "time_label": "오늘 20:38"
+      },
+      {
         "title": "나도 65세까지 다닐 수 있을까?",
         "url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
@@ -354,20 +368,6 @@
         "time": "20:29",
         "published_iso": "2026-12-09T20:29:38+09:00",
         "time_label": "12/9(수) 20:29"
-      },
-      {
-        "title": "금이라면 사족을 못쓰는 럼프형",
-        "url": "https://www.youtube.com/shorts/3bq2MlrBKCM",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "3bq2MlrBKCM",
-        "thumb": "https://i.ytimg.com/vi/3bq2MlrBKCM/mqdefault.jpg",
-        "is_short": true,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-08",
-        "time": "22:37",
-        "published_iso": "2026-12-08T22:37:42+09:00",
-        "time_label": "12/8(화) 22:37"
       }
     ],
     "hankyung": [
