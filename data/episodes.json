@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:35:42+00:00",
-  "generated_at_kst": "2026-12-12 09:35 KST",
+  "generated_at": "2026-12-12T04:54:40+00:00",
+  "generated_at_kst": "2026-12-12 13:54 KST",
   "today_kst": "2026-12-12",
   "slots": [
     {
@@ -67,7 +67,8 @@
         "date": "2026-12-12",
         "time": "08:00",
         "published_iso": "2026-12-12T08:00:03+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "오늘 08:00",
+        "stale": true
       }
     },
     {
@@ -113,7 +114,8 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "어제 08:38"
+        "time_label": "어제 08:38",
+        "stale": true
       }
     }
   ],
@@ -211,7 +213,8 @@
         "date": "2026-12-12",
         "time": "08:00",
         "published_iso": "2026-12-12T08:00:03+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "오늘 08:00",
+        "stale": true
       },
       {
         "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
@@ -225,7 +228,8 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:28+09:00",
-        "time_label": "어제 21:00"
+        "time_label": "어제 21:00",
+        "stale": true
       },
       {
         "title": "생존이 먼저다! 살아남으면 주도주는 무조건 온다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
@@ -239,7 +243,8 @@
         "date": "2026-12-11",
         "time": "20:00",
         "published_iso": "2026-12-11T20:00:24+09:00",
-        "time_label": "어제 20:00"
+        "time_label": "어제 20:00",
+        "stale": true
       },
       {
         "title": "[26.12.11 오후 방송 전체보기] 다시 찾아온 코스피 매도 사이드카, AI 자금난 우려 영향…다음주 고비 넘길 전략은?",
@@ -253,7 +258,8 @@
         "date": "2026-12-11",
         "time": "19:14",
         "published_iso": "2026-12-11T19:14:01+09:00",
-        "time_label": "어제 19:14"
+        "time_label": "어제 19:14",
+        "stale": true
       },
       {
         "title": "AI 신용 불안에 무너진 코스피…내년 상반기 7,500선 전망을 유지하는 근거ㅣ홍선애, 이경민 대신증권 FICC 리서치 부장 [여의도 인사이트]",
@@ -267,7 +273,8 @@
         "date": "2026-12-11",
         "time": "18:09",
         "published_iso": "2026-12-11T18:09:14+09:00",
-        "time_label": "어제 18:09"
+        "time_label": "어제 18:09",
+        "stale": true
       },
       {
         "title": "[12월 11일 마감시황] AI 데이터센터발 신용경색 공포…연준을 움직이려면 얼마나 더 큰 충격이 필요할까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
@@ -281,7 +288,8 @@
         "date": "2026-12-11",
         "time": "17:24",
         "published_iso": "2026-12-11T17:24:33+09:00",
-        "time_label": "어제 17:24"
+        "time_label": "어제 17:24",
+        "stale": true
       }
     ],
     "syuka": [
@@ -383,7 +391,8 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "어제 17:57"
+        "time_label": "어제 17:57",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
@@ -397,7 +406,8 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "어제 08:38"
+        "time_label": "어제 08:38",
+        "stale": true
       },
       {
         "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
@@ -411,7 +421,8 @@
         "date": "2026-12-10",
         "time": "19:04",
         "published_iso": "2026-12-10T19:04:27+09:00",
-        "time_label": "12/10(목) 19:04"
+        "time_label": "12/10(목) 19:04",
+        "stale": true
       },
       {
         "title": "반도체, 불확실성 털고 일제히 반등…CPI 앞두고 외국인은 5일 연속 순매도｜김종학의 증시 종이학",
@@ -425,7 +436,8 @@
         "date": "2026-12-10",
         "time": "17:57",
         "published_iso": "2026-12-10T17:57:59+09:00",
-        "time_label": "12/10(목) 17:57"
+        "time_label": "12/10(목) 17:57",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
@@ -439,7 +451,8 @@
         "date": "2026-12-10",
         "time": "08:45",
         "published_iso": "2026-12-10T08:45:06+09:00",
-        "time_label": "12/10(목) 08:45"
+        "time_label": "12/10(목) 08:45",
+        "stale": true
       },
       {
         "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
@@ -453,7 +466,8 @@
         "date": "2026-12-09",
         "time": "17:56",
         "published_iso": "2026-12-09T17:56:49+09:00",
-        "time_label": "12/9(수) 17:56"
+        "time_label": "12/9(수) 17:56",
+        "stale": true
       }
     ]
   },
@@ -481,9 +495,12 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "ok",
+    "3protv": "failed",
     "syuka": "ok",
-    "hankyung": "ok"
+    "hankyung": "failed"
   },
-  "errors": {}
+  "errors": {
+    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
+    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
+  }
 }
