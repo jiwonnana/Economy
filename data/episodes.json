@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T04:54:40+00:00",
-  "generated_at_kst": "2026-12-12 13:54 KST",
+  "generated_at": "2026-12-12T10:40:58+00:00",
+  "generated_at_kst": "2026-12-12 19:40 KST",
   "today_kst": "2026-12-12",
   "slots": [
     {
@@ -12,17 +12,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1212.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1212.mp3",
+        "title": "[플러스] 12/11(금)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "01:56:00",
+        "duration": "00:48:15",
         "date": "2026-12-11",
-        "time": "21:00",
-        "published_iso": "2026-12-11T21:00:00+09:00",
-        "time_label": "어제 21:00"
+        "time": "22:00",
+        "published_iso": "2026-12-11T22:00:00+09:00",
+        "time_label": "어제 22:00"
       }
     },
     {
@@ -56,19 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "Beyond Memory, 한반도의 지형을 바꾸다 | SK하이닉스 다큐멘터리 [The Phoenix of AI]",
-        "url": "https://www.youtube.com/watch?v=glURtZY2r60",
+        "title": "이제 사람의 생각까지 읽는다? 인간을 복제하는 AI의 놀라운 진화 | 최인수 엠브레인 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=wdVTyZHi0Zc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "glURtZY2r60",
-        "thumb": "https://i.ytimg.com/vi/glURtZY2r60/mqdefault.jpg",
+        "video_id": "wdVTyZHi0Zc",
+        "thumb": "https://i.ytimg.com/vi/wdVTyZHi0Zc/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-12",
-        "time": "08:00",
-        "published_iso": "2026-12-12T08:00:03+09:00",
-        "time_label": "오늘 08:00",
-        "stale": true
+        "time": "15:00",
+        "published_iso": "2026-12-12T15:00:21+09:00",
+        "time_label": "오늘 15:00"
       }
     },
     {
@@ -114,13 +113,25 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "어제 08:38",
-        "stale": true
+        "time_label": "어제 08:38"
       }
     }
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[플러스] 12/11(금)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261211.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:48:15",
+        "date": "2026-12-11",
+        "time": "22:00",
+        "published_iso": "2026-12-11T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
       {
         "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1212.mp3",
@@ -185,22 +196,51 @@
         "time": "22:00",
         "published_iso": "2026-12-09T22:00:00+09:00",
         "time_label": "12/9(수) 22:00"
-      },
-      {
-        "title": "[손경제] 12/9(수) 중국 무역흑자｜中 엔비디아 칩 우회 수입｜소고기 가격 급등",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261209.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261209.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:52",
-        "date": "2026-12-09",
-        "time": "08:30",
-        "published_iso": "2026-12-09T08:30:00+09:00",
-        "time_label": "12/9(수) 08:30"
       }
     ],
     "3protv": [
+      {
+        "title": "이제 사람의 생각까지 읽는다? 인간을 복제하는 AI의 놀라운 진화 | 최인수 엠브레인 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=wdVTyZHi0Zc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "wdVTyZHi0Zc",
+        "thumb": "https://i.ytimg.com/vi/wdVTyZHi0Zc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-12",
+        "time": "15:00",
+        "published_iso": "2026-12-12T15:00:21+09:00",
+        "time_label": "오늘 15:00"
+      },
+      {
+        "title": "지금 집 사려고 하는 분들, 이것만 기억하세요 | 김학렬 소장 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=no0mlD-_7oE",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "no0mlD-_7oE",
+        "thumb": "https://i.ytimg.com/vi/no0mlD-_7oE/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-12",
+        "time": "13:00",
+        "published_iso": "2026-12-12T13:00:31+09:00",
+        "time_label": "오늘 13:00"
+      },
+      {
+        "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+        "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "e4nYDMrF8dg",
+        "thumb": "https://i.ytimg.com/vi/e4nYDMrF8dg/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-12",
+        "time": "11:00",
+        "published_iso": "2026-12-12T11:00:24+09:00",
+        "time_label": "오늘 11:00"
+      },
       {
         "title": "Beyond Memory, 한반도의 지형을 바꾸다 | SK하이닉스 다큐멘터리 [The Phoenix of AI]",
         "url": "https://www.youtube.com/watch?v=glURtZY2r60",
@@ -213,8 +253,7 @@
         "date": "2026-12-12",
         "time": "08:00",
         "published_iso": "2026-12-12T08:00:03+09:00",
-        "time_label": "오늘 08:00",
-        "stale": true
+        "time_label": "오늘 08:00"
       },
       {
         "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
@@ -228,8 +267,7 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:28+09:00",
-        "time_label": "어제 21:00",
-        "stale": true
+        "time_label": "어제 21:00"
       },
       {
         "title": "생존이 먼저다! 살아남으면 주도주는 무조건 온다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
@@ -243,53 +281,7 @@
         "date": "2026-12-11",
         "time": "20:00",
         "published_iso": "2026-12-11T20:00:24+09:00",
-        "time_label": "어제 20:00",
-        "stale": true
-      },
-      {
-        "title": "[26.12.11 오후 방송 전체보기] 다시 찾아온 코스피 매도 사이드카, AI 자금난 우려 영향…다음주 고비 넘길 전략은?",
-        "url": "https://www.youtube.com/watch?v=1m0oC7Qaf0Y",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "1m0oC7Qaf0Y",
-        "thumb": "https://i.ytimg.com/vi/1m0oC7Qaf0Y/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "19:14",
-        "published_iso": "2026-12-11T19:14:01+09:00",
-        "time_label": "어제 19:14",
-        "stale": true
-      },
-      {
-        "title": "AI 신용 불안에 무너진 코스피…내년 상반기 7,500선 전망을 유지하는 근거ㅣ홍선애, 이경민 대신증권 FICC 리서치 부장 [여의도 인사이트]",
-        "url": "https://www.youtube.com/watch?v=M1gKVlUqAyY",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "M1gKVlUqAyY",
-        "thumb": "https://i.ytimg.com/vi/M1gKVlUqAyY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "18:09",
-        "published_iso": "2026-12-11T18:09:14+09:00",
-        "time_label": "어제 18:09",
-        "stale": true
-      },
-      {
-        "title": "[12월 11일 마감시황] AI 데이터센터발 신용경색 공포…연준을 움직이려면 얼마나 더 큰 충격이 필요할까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-        "url": "https://www.youtube.com/watch?v=cyBO2tGfU_E",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "cyBO2tGfU_E",
-        "thumb": "https://i.ytimg.com/vi/cyBO2tGfU_E/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "17:24",
-        "published_iso": "2026-12-11T17:24:33+09:00",
-        "time_label": "어제 17:24",
-        "stale": true
+        "time_label": "어제 20:00"
       }
     ],
     "syuka": [
@@ -391,8 +383,7 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "어제 17:57",
-        "stale": true
+        "time_label": "어제 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
@@ -406,8 +397,7 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "어제 08:38",
-        "stale": true
+        "time_label": "어제 08:38"
       },
       {
         "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
@@ -421,8 +411,7 @@
         "date": "2026-12-10",
         "time": "19:04",
         "published_iso": "2026-12-10T19:04:27+09:00",
-        "time_label": "12/10(목) 19:04",
-        "stale": true
+        "time_label": "12/10(목) 19:04"
       },
       {
         "title": "반도체, 불확실성 털고 일제히 반등…CPI 앞두고 외국인은 5일 연속 순매도｜김종학의 증시 종이학",
@@ -436,8 +425,7 @@
         "date": "2026-12-10",
         "time": "17:57",
         "published_iso": "2026-12-10T17:57:59+09:00",
-        "time_label": "12/10(목) 17:57",
-        "stale": true
+        "time_label": "12/10(목) 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
@@ -451,8 +439,7 @@
         "date": "2026-12-10",
         "time": "08:45",
         "published_iso": "2026-12-10T08:45:06+09:00",
-        "time_label": "12/10(목) 08:45",
-        "stale": true
+        "time_label": "12/10(목) 08:45"
       },
       {
         "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
@@ -466,8 +453,7 @@
         "date": "2026-12-09",
         "time": "17:56",
         "published_iso": "2026-12-09T17:56:49+09:00",
-        "time_label": "12/9(수) 17:56",
-        "stale": true
+        "time_label": "12/9(수) 17:56"
       }
     ]
   },
@@ -495,12 +481,9 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "failed",
+    "3protv": "ok",
     "syuka": "ok",
-    "hankyung": "failed"
+    "hankyung": "ok"
   },
-  "errors": {
-    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
-    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
-  }
+  "errors": {}
 }
