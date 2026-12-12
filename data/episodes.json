@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T14:15:59+00:00",
-  "generated_at_kst": "2026-12-11 23:15 KST",
-  "today_kst": "2026-12-11",
+  "generated_at": "2026-12-12T00:35:42+00:00",
+  "generated_at_kst": "2026-12-12 09:35 KST",
+  "today_kst": "2026-12-12",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:00+09:00",
-        "time_label": "오늘 21:00"
+        "time_label": "어제 21:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-10",
         "time": "22:00",
         "published_iso": "2026-12-10T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/10(목) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
-        "url": "https://www.youtube.com/watch?v=TWy3SxDgcRE",
+        "title": "Beyond Memory, 한반도의 지형을 바꾸다 | SK하이닉스 다큐멘터리 [The Phoenix of AI]",
+        "url": "https://www.youtube.com/watch?v=glURtZY2r60",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "TWy3SxDgcRE",
-        "thumb": "https://i.ytimg.com/vi/TWy3SxDgcRE/mqdefault.jpg",
+        "video_id": "glURtZY2r60",
+        "thumb": "https://i.ytimg.com/vi/glURtZY2r60/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "21:00",
-        "published_iso": "2026-12-11T21:00:28+09:00",
-        "time_label": "오늘 21:00"
+        "date": "2026-12-12",
+        "time": "08:00",
+        "published_iso": "2026-12-12T08:00:03+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-11",
         "time": "22:10",
         "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "오늘 22:10"
+        "time_label": "어제 22:10"
       }
     },
     {
@@ -113,7 +113,7 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "오늘 08:38"
+        "time_label": "어제 08:38"
       }
     }
   ],
@@ -130,7 +130,7 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:00+09:00",
-        "time_label": "오늘 21:00"
+        "time_label": "어제 21:00"
       },
       {
         "title": "[손경제] 12/11(금) 반도체발 경상수지 흑자｜LH 미분양 매입 확대｜AI 개발사 매출 성장 둔화",
@@ -143,7 +143,7 @@
         "date": "2026-12-11",
         "time": "08:30",
         "published_iso": "2026-12-11T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/10(목) 미국 증시 100년사 지금은 어느 구간일까? - 김학균 신영증권 리서치센터장",
@@ -156,7 +156,7 @@
         "date": "2026-12-10",
         "time": "22:00",
         "published_iso": "2026-12-10T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/10(목) 22:00"
       },
       {
         "title": "[손경제] 12/10(목) 美 기준금리 0.25%p 인상｜2차 차이나 쇼크 우려｜앤트로픽 AI 암호 해독 금지",
@@ -169,7 +169,7 @@
         "date": "2026-12-10",
         "time": "08:30",
         "published_iso": "2026-12-10T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/10(목) 08:30"
       },
       {
         "title": "[플러스] 12/9(수) 솔리다임 美 60조 투자 멈춘 이유 (하수정 기자)｜아우디의 추락 (권용주 교수)",
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "Beyond Memory, 한반도의 지형을 바꾸다 | SK하이닉스 다큐멘터리 [The Phoenix of AI]",
+        "url": "https://www.youtube.com/watch?v=glURtZY2r60",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "glURtZY2r60",
+        "thumb": "https://i.ytimg.com/vi/glURtZY2r60/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-12",
+        "time": "08:00",
+        "published_iso": "2026-12-12T08:00:03+09:00",
+        "time_label": "오늘 08:00"
+      },
+      {
         "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
         "url": "https://www.youtube.com/watch?v=TWy3SxDgcRE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -211,7 +225,7 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:28+09:00",
-        "time_label": "오늘 21:00"
+        "time_label": "어제 21:00"
       },
       {
         "title": "생존이 먼저다! 살아남으면 주도주는 무조건 온다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
@@ -225,7 +239,7 @@
         "date": "2026-12-11",
         "time": "20:00",
         "published_iso": "2026-12-11T20:00:24+09:00",
-        "time_label": "오늘 20:00"
+        "time_label": "어제 20:00"
       },
       {
         "title": "[26.12.11 오후 방송 전체보기] 다시 찾아온 코스피 매도 사이드카, AI 자금난 우려 영향…다음주 고비 넘길 전략은?",
@@ -239,7 +253,7 @@
         "date": "2026-12-11",
         "time": "19:14",
         "published_iso": "2026-12-11T19:14:01+09:00",
-        "time_label": "오늘 19:14"
+        "time_label": "어제 19:14"
       },
       {
         "title": "AI 신용 불안에 무너진 코스피…내년 상반기 7,500선 전망을 유지하는 근거ㅣ홍선애, 이경민 대신증권 FICC 리서치 부장 [여의도 인사이트]",
@@ -253,7 +267,7 @@
         "date": "2026-12-11",
         "time": "18:09",
         "published_iso": "2026-12-11T18:09:14+09:00",
-        "time_label": "오늘 18:09"
+        "time_label": "어제 18:09"
       },
       {
         "title": "[12월 11일 마감시황] AI 데이터센터발 신용경색 공포…연준을 움직이려면 얼마나 더 큰 충격이 필요할까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
@@ -267,21 +281,7 @@
         "date": "2026-12-11",
         "time": "17:24",
         "published_iso": "2026-12-11T17:24:33+09:00",
-        "time_label": "오늘 17:24"
-      },
-      {
-        "title": "반도체 소부장, 지금 당장 현금 확보해야 할 업종 vs 버틸 업종ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=rV7qgT46IxE",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "rV7qgT46IxE",
-        "thumb": "https://i.ytimg.com/vi/rV7qgT46IxE/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "16:05",
-        "published_iso": "2026-12-11T16:05:44+09:00",
-        "time_label": "오늘 16:05"
+        "time_label": "어제 17:24"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-11",
         "time": "22:10",
         "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "오늘 22:10"
+        "time_label": "어제 22:10"
       },
       {
         "title": "삼성전자 248만주 발견",
@@ -311,7 +311,7 @@
         "date": "2026-12-10",
         "time": "21:56",
         "published_iso": "2026-12-10T21:56:53+09:00",
-        "time_label": "어제 21:56"
+        "time_label": "12/10(목) 21:56"
       },
       {
         "title": "'생존매수' 열풍의 결과 급등한 지역들",
@@ -325,7 +325,7 @@
         "date": "2026-12-10",
         "time": "19:02",
         "published_iso": "2026-12-10T19:02:10+09:00",
-        "time_label": "어제 19:02"
+        "time_label": "12/10(목) 19:02"
       },
       {
         "title": "이삭토스트 화제로 인해 관련주 등장?",
@@ -339,7 +339,7 @@
         "date": "2026-12-10",
         "time": "18:52",
         "published_iso": "2026-12-10T18:52:56+09:00",
-        "time_label": "어제 18:52"
+        "time_label": "12/10(목) 18:52"
       },
       {
         "title": "가치투자의 대가 워런 버핏 96세로 별세",
@@ -383,7 +383,7 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "오늘 17:57"
+        "time_label": "어제 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
@@ -397,7 +397,7 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "오늘 08:38"
+        "time_label": "어제 08:38"
       },
       {
         "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
@@ -411,7 +411,7 @@
         "date": "2026-12-10",
         "time": "19:04",
         "published_iso": "2026-12-10T19:04:27+09:00",
-        "time_label": "어제 19:04"
+        "time_label": "12/10(목) 19:04"
       },
       {
         "title": "반도체, 불확실성 털고 일제히 반등…CPI 앞두고 외국인은 5일 연속 순매도｜김종학의 증시 종이학",
@@ -425,7 +425,7 @@
         "date": "2026-12-10",
         "time": "17:57",
         "published_iso": "2026-12-10T17:57:59+09:00",
-        "time_label": "어제 17:57"
+        "time_label": "12/10(목) 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
@@ -439,7 +439,7 @@
         "date": "2026-12-10",
         "time": "08:45",
         "published_iso": "2026-12-10T08:45:06+09:00",
-        "time_label": "어제 08:45"
+        "time_label": "12/10(목) 08:45"
       },
       {
         "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
