@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T13:53:26+00:00",
-  "generated_at_kst": "2026-12-12 22:53 KST",
-  "today_kst": "2026-12-12",
+  "generated_at": "2026-12-13T00:46:08+00:00",
+  "generated_at_kst": "2026-12-13 09:46 KST",
+  "today_kst": "2026-12-13",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2026-12-11",
         "time": "22:00",
         "published_iso": "2026-12-11T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/11(금) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "이제 사람의 생각까지 읽는다? 인간을 복제하는 AI의 놀라운 진화 | 최인수 엠브레인 대표 [주말인터뷰]",
-        "url": "https://www.youtube.com/watch?v=wdVTyZHi0Zc",
+        "title": "\"이러다 0원 되는 거 아니에요?\" 코인 시장 어떻게 될까 | 김동환 원더프레임 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=SoLrefbdyks",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "wdVTyZHi0Zc",
-        "thumb": "https://i.ytimg.com/vi/wdVTyZHi0Zc/mqdefault.jpg",
+        "video_id": "SoLrefbdyks",
+        "thumb": "https://i.ytimg.com/vi/SoLrefbdyks/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-12",
-        "time": "15:00",
-        "published_iso": "2026-12-12T15:00:21+09:00",
-        "time_label": "오늘 15:00"
+        "date": "2026-12-13",
+        "time": "08:00",
+        "published_iso": "2026-12-13T08:00:36+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-12",
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "오늘 20:38"
+        "time_label": "어제 20:38"
       }
     },
     {
@@ -113,7 +113,7 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "어제 08:38"
+        "time_label": "12/11(금) 08:38"
       }
     }
   ],
@@ -130,7 +130,7 @@
         "date": "2026-12-11",
         "time": "22:00",
         "published_iso": "2026-12-11T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/11(금) 22:00"
       },
       {
         "title": "커피타임 - 생일은 핑계고 feat. 깜짝 게스트",
@@ -143,7 +143,7 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:00+09:00",
-        "time_label": "어제 21:00"
+        "time_label": "12/11(금) 21:00"
       },
       {
         "title": "[손경제] 12/11(금) 반도체발 경상수지 흑자｜LH 미분양 매입 확대｜AI 개발사 매출 성장 둔화",
@@ -156,7 +156,7 @@
         "date": "2026-12-11",
         "time": "08:30",
         "published_iso": "2026-12-11T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/11(금) 08:30"
       },
       {
         "title": "[플러스] 12/10(목) 미국 증시 100년사 지금은 어느 구간일까? - 김학균 신영증권 리서치센터장",
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "\"이러다 0원 되는 거 아니에요?\" 코인 시장 어떻게 될까 | 김동환 원더프레임 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=SoLrefbdyks",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "SoLrefbdyks",
+        "thumb": "https://i.ytimg.com/vi/SoLrefbdyks/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-13",
+        "time": "08:00",
+        "published_iso": "2026-12-13T08:00:36+09:00",
+        "time_label": "오늘 08:00"
+      },
+      {
         "title": "이제 사람의 생각까지 읽는다? 인간을 복제하는 AI의 놀라운 진화 | 최인수 엠브레인 대표 [주말인터뷰]",
         "url": "https://www.youtube.com/watch?v=wdVTyZHi0Zc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -211,7 +225,7 @@
         "date": "2026-12-12",
         "time": "15:00",
         "published_iso": "2026-12-12T15:00:21+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       },
       {
         "title": "지금 집 사려고 하는 분들, 이것만 기억하세요 | 김학렬 소장 [주말인터뷰]",
@@ -225,7 +239,7 @@
         "date": "2026-12-12",
         "time": "13:00",
         "published_iso": "2026-12-12T13:00:31+09:00",
-        "time_label": "오늘 13:00"
+        "time_label": "어제 13:00"
       },
       {
         "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
@@ -239,7 +253,7 @@
         "date": "2026-12-12",
         "time": "11:00",
         "published_iso": "2026-12-12T11:00:24+09:00",
-        "time_label": "오늘 11:00"
+        "time_label": "어제 11:00"
       },
       {
         "title": "Beyond Memory, 한반도의 지형을 바꾸다 | SK하이닉스 다큐멘터리 [The Phoenix of AI]",
@@ -253,7 +267,7 @@
         "date": "2026-12-12",
         "time": "08:00",
         "published_iso": "2026-12-12T08:00:03+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "어제 08:00"
       },
       {
         "title": "AI 유동성 공포에 흔들리는 반도체, SK하이닉스 주주가 지금 봐야 할 숫자 하나ㅣ명민준, 박가영, 김장열 [주린이 구조]",
@@ -267,21 +281,7 @@
         "date": "2026-12-11",
         "time": "21:00",
         "published_iso": "2026-12-11T21:00:28+09:00",
-        "time_label": "어제 21:00"
-      },
-      {
-        "title": "생존이 먼저다! 살아남으면 주도주는 무조건 온다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=JaHmetAGiVU",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "JaHmetAGiVU",
-        "thumb": "https://i.ytimg.com/vi/JaHmetAGiVU/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-11",
-        "time": "20:00",
-        "published_iso": "2026-12-11T20:00:24+09:00",
-        "time_label": "어제 20:00"
+        "time_label": "12/11(금) 21:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-12",
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "오늘 20:38"
+        "time_label": "어제 20:38"
       },
       {
         "title": "나도 65세까지 다닐 수 있을까?",
@@ -311,7 +311,7 @@
         "date": "2026-12-11",
         "time": "22:10",
         "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "어제 22:10"
+        "time_label": "12/11(금) 22:10"
       },
       {
         "title": "삼성전자 248만주 발견",
@@ -383,7 +383,7 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "어제 17:57"
+        "time_label": "12/11(금) 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
@@ -397,7 +397,7 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "어제 08:38"
+        "time_label": "12/11(금) 08:38"
       },
       {
         "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
