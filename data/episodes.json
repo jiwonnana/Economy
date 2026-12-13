@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:33:00+00:00",
-  "generated_at_kst": "2026-12-13 14:33 KST",
+  "generated_at": "2026-12-13T10:51:26+00:00",
+  "generated_at_kst": "2026-12-13 19:51 KST",
   "today_kst": "2026-12-13",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "양자컴퓨터발 보안 위협에도 기관은 들어온다… CFTC 자문위원이 암호화폐를 낙관하는 이유｜크리스 퍼킨스, 프랭클린템플턴 디지털자산 부문 책임자 [Global Money Talk]",
-        "url": "https://www.youtube.com/watch?v=7zgiajgJbNw",
+        "title": "인비보 CAR-T가 뭐길래?  글로벌 제약사들의 조 단위 인수 경쟁 | 큐로셀 김건수 대표, GC녹십자 손지연 유닛장 [더바이오]",
+        "url": "https://www.youtube.com/watch?v=08904PDcnMc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "7zgiajgJbNw",
-        "thumb": "https://i.ytimg.com/vi/7zgiajgJbNw/mqdefault.jpg",
+        "video_id": "08904PDcnMc",
+        "thumb": "https://i.ytimg.com/vi/08904PDcnMc/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-13",
-        "time": "13:00",
-        "published_iso": "2026-12-13T13:00:06+09:00",
-        "time_label": "오늘 13:00"
+        "time": "15:00",
+        "published_iso": "2026-12-13T15:00:06+09:00",
+        "time_label": "오늘 15:00"
       }
     },
     {
@@ -102,18 +102,18 @@
       "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
       "media": "video",
       "episode": {
-        "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=FTrJ-Yqk9Uc",
+        "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=h9BX2zv-d2Y",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "FTrJ-Yqk9Uc",
-        "thumb": "https://i.ytimg.com/vi/FTrJ-Yqk9Uc/mqdefault.jpg",
+        "video_id": "h9BX2zv-d2Y",
+        "thumb": "https://i.ytimg.com/vi/h9BX2zv-d2Y/mqdefault.jpg",
         "is_short": false,
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
-        "date": "2026-12-11",
-        "time": "08:38",
-        "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "12/11(금) 08:38"
+        "date": "2026-12-13",
+        "time": "19:30",
+        "published_iso": "2026-12-13T19:30:00+09:00",
+        "time_label": "오늘 19:30"
       }
     }
   ],
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "인비보 CAR-T가 뭐길래?  글로벌 제약사들의 조 단위 인수 경쟁 | 큐로셀 김건수 대표, GC녹십자 손지연 유닛장 [더바이오]",
+        "url": "https://www.youtube.com/watch?v=08904PDcnMc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "08904PDcnMc",
+        "thumb": "https://i.ytimg.com/vi/08904PDcnMc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-13",
+        "time": "15:00",
+        "published_iso": "2026-12-13T15:00:06+09:00",
+        "time_label": "오늘 15:00"
+      },
+      {
         "title": "양자컴퓨터발 보안 위협에도 기관은 들어온다… CFTC 자문위원이 암호화폐를 낙관하는 이유｜크리스 퍼킨스, 프랭클린템플턴 디지털자산 부문 책임자 [Global Money Talk]",
         "url": "https://www.youtube.com/watch?v=7zgiajgJbNw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -268,20 +282,6 @@
         "time": "13:00",
         "published_iso": "2026-12-12T13:00:31+09:00",
         "time_label": "어제 13:00"
-      },
-      {
-        "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
-        "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "e4nYDMrF8dg",
-        "thumb": "https://i.ytimg.com/vi/e4nYDMrF8dg/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-12",
-        "time": "11:00",
-        "published_iso": "2026-12-12T11:00:24+09:00",
-        "time_label": "어제 11:00"
       }
     ],
     "syuka": [
@@ -372,6 +372,20 @@
     ],
     "hankyung": [
       {
+        "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=h9BX2zv-d2Y",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "h9BX2zv-d2Y",
+        "thumb": "https://i.ytimg.com/vi/h9BX2zv-d2Y/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-13",
+        "time": "19:30",
+        "published_iso": "2026-12-13T19:30:00+09:00",
+        "time_label": "오늘 19:30"
+      },
+      {
         "title": "기약없는 증안펀드, 5100선 내준 코스피…금리 인상 해일이 밀려온다｜김종학의 증시 종이학",
         "url": "https://www.youtube.com/watch?v=DLi1E8pNNmk",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
@@ -440,20 +454,6 @@
         "time": "08:45",
         "published_iso": "2026-12-10T08:45:06+09:00",
         "time_label": "12/10(목) 08:45"
-      },
-      {
-        "title": "코스피 눈높이 낮춘 월가…FOMC 앞두고 외국인 기관 동반 매도｜김종학의 증시 종이학",
-        "url": "https://www.youtube.com/watch?v=-64TfX-HtT0",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "-64TfX-HtT0",
-        "thumb": "https://i.ytimg.com/vi/-64TfX-HtT0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-09",
-        "time": "17:56",
-        "published_iso": "2026-12-09T17:56:49+09:00",
-        "time_label": "12/9(수) 17:56"
       }
     ]
   },
