@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T10:51:26+00:00",
-  "generated_at_kst": "2026-12-13 19:51 KST",
+  "generated_at": "2026-12-13T13:56:40+00:00",
+  "generated_at_kst": "2026-12-13 22:56 KST",
   "today_kst": "2026-12-13",
   "slots": [
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "확실하게 망한 것 같은 글로벌 조별과제",
-        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
+        "title": "[슈카월드] 테슬라, 스페이스X 합병은 왜 실패했나/ 네타냐후 이스라엘 총리 실각 / 산타랠리의 조건 / 아시안계 이민자 사망사건으로 난리난 뉴욕/ 곤경에 빠진 저가항공사",
+        "url": "https://www.youtube.com/watch?v=Iw6FgfNoVnI",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "rf4jGjNm0H8",
-        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
+        "video_id": "Iw6FgfNoVnI",
+        "thumb": "https://i.ytimg.com/vi/Iw6FgfNoVnI/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-12",
-        "time": "20:38",
-        "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "어제 20:38"
+        "date": "2026-12-13",
+        "time": "20:21",
+        "published_iso": "2026-12-13T20:21:05+09:00",
+        "time_label": "오늘 20:21"
       }
     },
     {
@@ -286,6 +286,20 @@
     ],
     "syuka": [
       {
+        "title": "[슈카월드] 테슬라, 스페이스X 합병은 왜 실패했나/ 네타냐후 이스라엘 총리 실각 / 산타랠리의 조건 / 아시안계 이민자 사망사건으로 난리난 뉴욕/ 곤경에 빠진 저가항공사",
+        "url": "https://www.youtube.com/watch?v=Iw6FgfNoVnI",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "Iw6FgfNoVnI",
+        "thumb": "https://i.ytimg.com/vi/Iw6FgfNoVnI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-13",
+        "time": "20:21",
+        "published_iso": "2026-12-13T20:21:05+09:00",
+        "time_label": "오늘 20:21"
+      },
+      {
         "title": "확실하게 망한 것 같은 글로벌 조별과제",
         "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
@@ -354,20 +368,6 @@
         "time": "18:52",
         "published_iso": "2026-12-10T18:52:56+09:00",
         "time_label": "12/10(목) 18:52"
-      },
-      {
-        "title": "가치투자의 대가 워런 버핏 96세로 별세",
-        "url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "-2CmSWwXTGY",
-        "thumb": "https://i.ytimg.com/vi/-2CmSWwXTGY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-09",
-        "time": "20:29",
-        "published_iso": "2026-12-09T20:29:38+09:00",
-        "time_label": "12/9(수) 20:29"
       }
     ],
     "hankyung": [
