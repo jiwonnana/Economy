@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T05:15:02+00:00",
-  "generated_at_kst": "2026-12-14 14:15 KST",
+  "generated_at": "2026-12-14T11:27:31+00:00",
+  "generated_at_kst": "2026-12-14 20:27 KST",
   "today_kst": "2026-12-14",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "⏱️반도체부터 바이오·이차전지까지 동반 반등…낮아진 증시 눈높이 속 다음 주도주를 찾는 기준은?ㅣ권다영, 함정남, 이주연 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=R_02YdRlM-Y",
+        "title": "\"삼성전자 팔고 보안주 갈까요..?\" 흔들리는 장세 계좌 살리는 '항공모함' 전략ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=Iix5SbaROiA",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "R_02YdRlM-Y",
-        "thumb": "https://i.ytimg.com/vi/R_02YdRlM-Y/mqdefault.jpg",
+        "video_id": "Iix5SbaROiA",
+        "thumb": "https://i.ytimg.com/vi/Iix5SbaROiA/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-14",
-        "time": "13:03",
-        "published_iso": "2026-12-14T13:03:40+09:00",
-        "time_label": "오늘 13:03"
+        "time": "20:00",
+        "published_iso": "2026-12-14T20:00:09+09:00",
+        "time_label": "오늘 20:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "확실하게 망한 것 같은 글로벌 조별과제",
-        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
+        "title": "머스크가 K-주식시장에서 배워야 하는 것",
+        "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "rf4jGjNm0H8",
-        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
+        "video_id": "8v6IGo-qLr8",
+        "thumb": "https://i.ytimg.com/vi/8v6IGo-qLr8/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-12",
-        "time": "20:38",
-        "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38"
+        "date": "2026-12-14",
+        "time": "18:23",
+        "published_iso": "2026-12-14T18:23:13+09:00",
+        "time_label": "오늘 18:23"
       }
     },
     {
@@ -102,18 +102,18 @@
       "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
       "media": "video",
       "episode": {
-        "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=h9BX2zv-d2Y",
+        "title": "한국경제신문 30분 만에 읽기 | 20261215🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=Xk1ovnLiCIo",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "h9BX2zv-d2Y",
-        "thumb": "https://i.ytimg.com/vi/h9BX2zv-d2Y/mqdefault.jpg",
+        "video_id": "Xk1ovnLiCIo",
+        "thumb": "https://i.ytimg.com/vi/Xk1ovnLiCIo/mqdefault.jpg",
         "is_short": false,
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
         "date": "2026-12-14",
-        "time": "08:38",
-        "published_iso": "2026-12-14T08:38:29+09:00",
-        "time_label": "오늘 08:38"
+        "time": "19:17",
+        "published_iso": "2026-12-14T19:17:30+09:00",
+        "time_label": "오늘 19:17"
       }
     }
   ],
@@ -200,7 +200,21 @@
     ],
     "3protv": [
       {
-        "title": "⏱️반도체부터 바이오·이차전지까지 동반 반등…낮아진 증시 눈높이 속 다음 주도주를 찾는 기준은?ㅣ권다영, 함정남, 이주연 [2시 마켓워치]",
+        "title": "\"삼성전자 팔고 보안주 갈까요..?\" 흔들리는 장세 계좌 살리는 '항공모함' 전략ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=Iix5SbaROiA",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "Iix5SbaROiA",
+        "thumb": "https://i.ytimg.com/vi/Iix5SbaROiA/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-14",
+        "time": "20:00",
+        "published_iso": "2026-12-14T20:00:09+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
+        "title": "[26.12.14 오후 방송 전체보기] 코스닥 중심의 반등, 오늘 시장 다시 회복….이번주 물가·반도체 실적이 산타 불러올까?",
         "url": "https://www.youtube.com/watch?v=R_02YdRlM-Y",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "R_02YdRlM-Y",
@@ -209,82 +223,82 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-14",
-        "time": "13:03",
-        "published_iso": "2026-12-14T13:03:40+09:00",
-        "time_label": "오늘 13:03"
+        "time": "19:09",
+        "published_iso": "2026-12-14T19:09:33+09:00",
+        "time_label": "오늘 19:09"
       },
       {
-        "title": "양자컴퓨터가 흔드는 가상자산…비트코인의 핵심 가치가 시험대에 올랐다 | 서동주, 김동환, 김남웅 포필러스 대표 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=8xoCa7Sd5Kg",
+        "title": "내년에도 삼전닉스만 바라봐야 할까? 금리와 이익의 변화가 가져올 2027년 증시 순환매ㅣ홍선애, 이재만 하나증권 실장 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=-EEGNzqVWF4",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "8xoCa7Sd5Kg",
-        "thumb": "https://i.ytimg.com/vi/8xoCa7Sd5Kg/mqdefault.jpg",
+        "video_id": "-EEGNzqVWF4",
+        "thumb": "https://i.ytimg.com/vi/-EEGNzqVWF4/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-14",
-        "time": "12:31",
-        "published_iso": "2026-12-14T12:31:09+09:00",
-        "time_label": "오늘 12:31"
+        "time": "18:15",
+        "published_iso": "2026-12-14T18:15:26+09:00",
+        "time_label": "오늘 18:15"
       },
       {
-        "title": "[26.12.14 오전 방송 전체보기] WTI 6%대 급락 속 뉴욕증시 AI 쇼크 진정...네오클라우드 약세 지속",
-        "url": "https://www.youtube.com/watch?v=Ox0Wwy--0AA",
+        "title": "[12월 14일 마감시황] 미국 반도체 급등에도 힘 못 쓰는 삼전닉스...외국인은 왜 코스닥을 샀을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=XKtMF9d5g3U",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Ox0Wwy--0AA",
-        "thumb": "https://i.ytimg.com/vi/Ox0Wwy--0AA/mqdefault.jpg",
+        "video_id": "XKtMF9d5g3U",
+        "thumb": "https://i.ytimg.com/vi/XKtMF9d5g3U/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-14",
-        "time": "12:26",
-        "published_iso": "2026-12-14T12:26:34+09:00",
-        "time_label": "오늘 12:26"
+        "time": "17:11",
+        "published_iso": "2026-12-14T17:11:21+09:00",
+        "time_label": "오늘 17:11"
       },
       {
-        "title": "비트코인·이더리움의 새로운 과제…유동성과 양자컴퓨터가 변수 | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=rlcs5EgFFQ0",
+        "title": "반도체 새 모멘텀은 2027년 로봇에서? 연말·연초 먼저 쓸어 담을 코스닥 주도주ㅣ권다영, 이주연 M인베스트먼트 대표 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=pBOcRebqTag",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "rlcs5EgFFQ0",
-        "thumb": "https://i.ytimg.com/vi/rlcs5EgFFQ0/mqdefault.jpg",
+        "video_id": "pBOcRebqTag",
+        "thumb": "https://i.ytimg.com/vi/pBOcRebqTag/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-14",
-        "time": "12:01",
-        "published_iso": "2026-12-14T12:01:55+09:00",
-        "time_label": "오늘 12:01"
+        "time": "16:17",
+        "published_iso": "2026-12-14T16:17:20+09:00",
+        "time_label": "오늘 16:17"
       },
       {
-        "title": "2027년 시장을 움직일 핵심 산업...AI 다음은 피지컬 AI? | 김영환 NH투자증권 차장 [아침N투자]",
-        "url": "https://www.youtube.com/watch?v=VxkQ9X5bugQ",
+        "title": "코스닥 중심의 반등, 오늘 시장 다시 회복….이번주 물가·반도체 실적이 산타 불러올까?ㅣ권다영, 함정남 IBK투자증권 분당센터 차장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=ctPvzN7q5tg",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "VxkQ9X5bugQ",
-        "thumb": "https://i.ytimg.com/vi/VxkQ9X5bugQ/mqdefault.jpg",
+        "video_id": "ctPvzN7q5tg",
+        "thumb": "https://i.ytimg.com/vi/ctPvzN7q5tg/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-14",
-        "time": "11:22",
-        "published_iso": "2026-12-14T11:22:34+09:00",
-        "time_label": "오늘 11:22"
-      },
-      {
-        "title": "아직 위험요소 너무 많다 , 이럴 때는...! | 김열매 더큐리어스 대표 [더블 업]",
-        "url": "https://www.youtube.com/watch?v=5JfqBYa8tok",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "5JfqBYa8tok",
-        "thumb": "https://i.ytimg.com/vi/5JfqBYa8tok/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-14",
-        "time": "10:54",
-        "published_iso": "2026-12-14T10:54:51+09:00",
-        "time_label": "오늘 10:54"
+        "time": "15:27",
+        "published_iso": "2026-12-14T15:27:00+09:00",
+        "time_label": "오늘 15:27"
       }
     ],
     "syuka": [
+      {
+        "title": "머스크가 K-주식시장에서 배워야 하는 것",
+        "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "8v6IGo-qLr8",
+        "thumb": "https://i.ytimg.com/vi/8v6IGo-qLr8/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-14",
+        "time": "18:23",
+        "published_iso": "2026-12-14T18:23:13+09:00",
+        "time_label": "오늘 18:23"
+      },
       {
         "title": "확실하게 망한 것 같은 글로벌 조별과제",
         "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
@@ -354,23 +368,37 @@
         "time": "18:52",
         "published_iso": "2026-12-10T18:52:56+09:00",
         "time_label": "12/10(목) 18:52"
-      },
-      {
-        "title": "가치투자의 대가 워런 버핏 96세로 별세",
-        "url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "-2CmSWwXTGY",
-        "thumb": "https://i.ytimg.com/vi/-2CmSWwXTGY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-09",
-        "time": "20:29",
-        "published_iso": "2026-12-09T20:29:38+09:00",
-        "time_label": "12/9(수) 20:29"
       }
     ],
     "hankyung": [
+      {
+        "title": "한국경제신문 30분 만에 읽기 | 20261215🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=Xk1ovnLiCIo",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "Xk1ovnLiCIo",
+        "thumb": "https://i.ytimg.com/vi/Xk1ovnLiCIo/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-14",
+        "time": "19:17",
+        "published_iso": "2026-12-14T19:17:30+09:00",
+        "time_label": "오늘 19:17"
+      },
+      {
+        "title": "구리선부터 CPO까지, 달라지는 광통신 기술 | ETF언박싱",
+        "url": "https://www.youtube.com/watch?v=chhJ_Du3UkU",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "chhJ_Du3UkU",
+        "thumb": "https://i.ytimg.com/vi/chhJ_Du3UkU/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-14",
+        "time": "18:00",
+        "published_iso": "2026-12-14T18:00:39+09:00",
+        "time_label": "오늘 18:00"
+      },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
         "url": "https://www.youtube.com/watch?v=h9BX2zv-d2Y",
@@ -426,34 +454,6 @@
         "time": "19:04",
         "published_iso": "2026-12-10T19:04:27+09:00",
         "time_label": "12/10(목) 19:04"
-      },
-      {
-        "title": "반도체, 불확실성 털고 일제히 반등…CPI 앞두고 외국인은 5일 연속 순매도｜김종학의 증시 종이학",
-        "url": "https://www.youtube.com/watch?v=KevYDDrJIuY",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "KevYDDrJIuY",
-        "thumb": "https://i.ytimg.com/vi/KevYDDrJIuY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-10",
-        "time": "17:57",
-        "published_iso": "2026-12-10T17:57:59+09:00",
-        "time_label": "12/10(목) 17:57"
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261210🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=006_peB1m_A",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "006_peB1m_A",
-        "thumb": "https://i.ytimg.com/vi/006_peB1m_A/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-10",
-        "time": "08:45",
-        "published_iso": "2026-12-10T08:45:06+09:00",
-        "time_label": "12/10(목) 08:45"
       }
     ]
   },
