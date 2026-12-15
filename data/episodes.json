@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T05:08:04+00:00",
-  "generated_at_kst": "2026-12-15 14:08 KST",
+  "generated_at": "2026-12-15T11:04:35+00:00",
+  "generated_at_kst": "2026-12-15 20:04 KST",
   "today_kst": "2026-12-15",
   "slots": [
     {
@@ -56,19 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "산타랠리 기대 약해진 시장…5천선 방어가 관건, 내년 1분기 증시 방향은? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-        "url": "https://www.youtube.com/watch?v=HcgDaurF3RI",
+        "title": "[26.12.15 오후 방송 전체보기] 등 돌린 외국인에 시장 흘러내렸다...삼전닉스 하락세 지속, 오천피 회복 전략은?",
+        "url": "https://www.youtube.com/watch?v=aYj1RJd-0-o",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "HcgDaurF3RI",
-        "thumb": "https://i.ytimg.com/vi/HcgDaurF3RI/mqdefault.jpg",
+        "video_id": "aYj1RJd-0-o",
+        "thumb": "https://i.ytimg.com/vi/aYj1RJd-0-o/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-15",
-        "time": "09:19",
-        "published_iso": "2026-12-15T09:19:13+09:00",
-        "time_label": "오늘 09:19",
-        "stale": true
+        "time": "19:12",
+        "published_iso": "2026-12-15T19:12:55+09:00",
+        "time_label": "오늘 19:12"
       }
     },
     {
@@ -80,19 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "머스크가 K-주식시장에서 배워야 하는 것",
-        "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
+        "title": "19년 권력에서 내려간 네타냐후 전 총리",
+        "url": "https://www.youtube.com/watch?v=eWecZQo_Hsw",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "8v6IGo-qLr8",
-        "thumb": "https://i.ytimg.com/vi/8v6IGo-qLr8/mqdefault.jpg",
+        "video_id": "eWecZQo_Hsw",
+        "thumb": "https://i.ytimg.com/vi/eWecZQo_Hsw/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-14",
-        "time": "18:23",
-        "published_iso": "2026-12-14T18:23:13+09:00",
-        "time_label": "어제 18:23",
-        "stale": true
+        "date": "2026-12-15",
+        "time": "18:05",
+        "published_iso": "2026-12-15T18:05:39+09:00",
+        "time_label": "오늘 18:05"
       }
     },
     {
@@ -115,8 +113,7 @@
         "date": "2026-12-15",
         "time": "08:37",
         "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "오늘 08:37",
-        "stale": true
+        "time_label": "오늘 08:37"
       }
     }
   ],
@@ -203,97 +200,105 @@
     ],
     "3protv": [
       {
-        "title": "산타랠리 기대 약해진 시장…5천선 방어가 관건, 내년 1분기 증시 방향은? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-        "url": "https://www.youtube.com/watch?v=HcgDaurF3RI",
+        "title": "[26.12.15 오후 방송 전체보기] 등 돌린 외국인에 시장 흘러내렸다...삼전닉스 하락세 지속, 오천피 회복 전략은?",
+        "url": "https://www.youtube.com/watch?v=aYj1RJd-0-o",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "HcgDaurF3RI",
-        "thumb": "https://i.ytimg.com/vi/HcgDaurF3RI/mqdefault.jpg",
+        "video_id": "aYj1RJd-0-o",
+        "thumb": "https://i.ytimg.com/vi/aYj1RJd-0-o/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-15",
-        "time": "09:19",
-        "published_iso": "2026-12-15T09:19:13+09:00",
-        "time_label": "오늘 09:19",
-        "stale": true
+        "time": "19:12",
+        "published_iso": "2026-12-15T19:12:55+09:00",
+        "time_label": "오늘 19:12"
       },
       {
-        "title": "트럼프 \"중국과 원유 정제 합의 희망\" vs 시진핑 \"보호주의 안돼\" | AI 반도체 담보 대출 '300조 원'…금리 인상에 불안불안 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=B7BAL3qFn-0",
+        "title": "2028년 감익 우려까지 반영한 반도체 주가…2027년 삼전닉스의 재평가를 기대하는 근거 | 홍선애, 김병연 NH투자증권 이사 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=KN7wS4Dw0x8",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "B7BAL3qFn-0",
-        "thumb": "https://i.ytimg.com/vi/B7BAL3qFn-0/mqdefault.jpg",
+        "video_id": "KN7wS4Dw0x8",
+        "thumb": "https://i.ytimg.com/vi/KN7wS4Dw0x8/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-15",
-        "time": "08:42",
-        "published_iso": "2026-12-15T08:42:57+09:00",
-        "time_label": "오늘 08:42",
-        "stale": true
+        "time": "18:11",
+        "published_iso": "2026-12-15T18:11:41+09:00",
+        "time_label": "오늘 18:11"
       },
       {
-        "title": "사라지지 않은 유동성…다시 증시로 돌아올까? | 여도은, 한상희 한화투자증권 리서치센터 센터장 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=zmn4Q4uZCpY",
+        "title": "[12월 15일 마감시황] 외국인 매도·금리 역전에 흔들린 코스피…연말 수급부터 내년 AI 수요까지ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=yZtl4cn2Q5o",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "zmn4Q4uZCpY",
-        "thumb": "https://i.ytimg.com/vi/zmn4Q4uZCpY/mqdefault.jpg",
+        "video_id": "yZtl4cn2Q5o",
+        "thumb": "https://i.ytimg.com/vi/yZtl4cn2Q5o/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-15",
-        "time": "08:02",
-        "published_iso": "2026-12-15T08:02:40+09:00",
-        "time_label": "오늘 08:02",
-        "stale": true
+        "time": "17:21",
+        "published_iso": "2026-12-15T17:21:11+09:00",
+        "time_label": "오늘 17:21"
       },
       {
-        "title": "뉴욕증시, 기술주 상승 출발 이후 차익 매물 출회…오라클, 클라우드 호실적 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=KLLPVCrGqTc",
+        "title": "아무 행동도 하지 마세요 | 문서진 시너지인사이트랩 대표 [더블 체크]",
+        "url": "https://www.youtube.com/shorts/Nkk8K-hKAD0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "KLLPVCrGqTc",
-        "thumb": "https://i.ytimg.com/vi/KLLPVCrGqTc/mqdefault.jpg",
+        "video_id": "Nkk8K-hKAD0",
+        "thumb": "https://i.ytimg.com/vi/Nkk8K-hKAD0/mqdefault.jpg",
+        "is_short": true,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-15",
+        "time": "16:51",
+        "published_iso": "2026-12-15T16:51:46+09:00",
+        "time_label": "오늘 16:51"
+      },
+      {
+        "title": "로봇 산업의 변화에 주목하라…부품주까지 확장되는 내년 투자 기회ㅣ권다영, 이화진 메리츠증권 광화문프리미어센터 차장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=cCb9oNV4xCQ",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "cCb9oNV4xCQ",
+        "thumb": "https://i.ytimg.com/vi/cCb9oNV4xCQ/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-15",
-        "time": "07:17",
-        "published_iso": "2026-12-15T07:17:49+09:00",
-        "time_label": "오늘 07:17",
-        "stale": true
+        "time": "16:11",
+        "published_iso": "2026-12-15T16:11:14+09:00",
+        "time_label": "오늘 16:11"
       },
       {
-        "title": "[12월 15일 개장시황] 빈센트, 정프로, 문서진, 김민수, 편다송, 백인재 [더블 밸류업]",
-        "url": "https://www.youtube.com/watch?v=zQPppYydzjQ",
+        "title": "코스피 5,000선인데 거래는 말랐다…외국인 매도에 반등이 쉽게 꺾이는 이유ㅣ권다영, 하창완 하보노의 주식이야기 대표 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=0LEpqEmhUNk",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "zQPppYydzjQ",
-        "thumb": "https://i.ytimg.com/vi/zQPppYydzjQ/mqdefault.jpg",
+        "video_id": "0LEpqEmhUNk",
+        "thumb": "https://i.ytimg.com/vi/0LEpqEmhUNk/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-15",
-        "time": "05:31",
-        "published_iso": "2026-12-15T05:31:10+09:00",
-        "time_label": "오늘 05:31",
-        "stale": true
-      },
-      {
-        "title": "코스피 박스권 속 진짜 산타랠리 종목 공개! 바이오·SI·항공주 대응 전략ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=u40iWqDtC24",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "u40iWqDtC24",
-        "thumb": "https://i.ytimg.com/vi/u40iWqDtC24/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-14",
-        "time": "21:00",
-        "published_iso": "2026-12-14T21:00:25+09:00",
-        "time_label": "어제 21:00",
-        "stale": true
+        "time": "15:19",
+        "published_iso": "2026-12-15T15:19:22+09:00",
+        "time_label": "오늘 15:19"
       }
     ],
     "syuka": [
+      {
+        "title": "19년 권력에서 내려간 네타냐후 전 총리",
+        "url": "https://www.youtube.com/watch?v=eWecZQo_Hsw",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "eWecZQo_Hsw",
+        "thumb": "https://i.ytimg.com/vi/eWecZQo_Hsw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-15",
+        "time": "18:05",
+        "published_iso": "2026-12-15T18:05:39+09:00",
+        "time_label": "오늘 18:05"
+      },
       {
         "title": "머스크가 K-주식시장에서 배워야 하는 것",
         "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
@@ -306,8 +311,7 @@
         "date": "2026-12-14",
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
-        "time_label": "어제 18:23",
-        "stale": true
+        "time_label": "어제 18:23"
       },
       {
         "title": "확실하게 망한 것 같은 글로벌 조별과제",
@@ -321,8 +325,7 @@
         "date": "2026-12-12",
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38",
-        "stale": true
+        "time_label": "12/12(토) 20:38"
       },
       {
         "title": "나도 65세까지 다닐 수 있을까?",
@@ -336,8 +339,7 @@
         "date": "2026-12-11",
         "time": "22:10",
         "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "12/11(금) 22:10",
-        "stale": true
+        "time_label": "12/11(금) 22:10"
       },
       {
         "title": "삼성전자 248만주 발견",
@@ -351,8 +353,7 @@
         "date": "2026-12-10",
         "time": "21:56",
         "published_iso": "2026-12-10T21:56:53+09:00",
-        "time_label": "12/10(목) 21:56",
-        "stale": true
+        "time_label": "12/10(목) 21:56"
       },
       {
         "title": "'생존매수' 열풍의 결과 급등한 지역들",
@@ -366,26 +367,24 @@
         "date": "2026-12-10",
         "time": "19:02",
         "published_iso": "2026-12-10T19:02:10+09:00",
-        "time_label": "12/10(목) 19:02",
-        "stale": true
-      },
-      {
-        "title": "이삭토스트 화제로 인해 관련주 등장?",
-        "url": "https://www.youtube.com/shorts/cTzSq-nwixM",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "cTzSq-nwixM",
-        "thumb": "https://i.ytimg.com/vi/cTzSq-nwixM/mqdefault.jpg",
-        "is_short": true,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-10",
-        "time": "18:52",
-        "published_iso": "2026-12-10T18:52:56+09:00",
-        "time_label": "12/10(목) 18:52",
-        "stale": true
+        "time_label": "12/10(목) 19:02"
       }
     ],
     "hankyung": [
+      {
+        "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
+        "url": "https://www.youtube.com/watch?v=9mJslFpS5-s",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "9mJslFpS5-s",
+        "thumb": "https://i.ytimg.com/vi/9mJslFpS5-s/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-15",
+        "time": "19:12",
+        "published_iso": "2026-12-15T19:12:38+09:00",
+        "time_label": "오늘 19:12"
+      },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261215🌞#모닝루틴",
         "url": "https://www.youtube.com/watch?v=Xk1ovnLiCIo",
@@ -398,8 +397,7 @@
         "date": "2026-12-15",
         "time": "08:37",
         "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "오늘 08:37",
-        "stale": true
+        "time_label": "오늘 08:37"
       },
       {
         "title": "구리선부터 CPO까지, 달라지는 광통신 기술 | ETF언박싱",
@@ -413,8 +411,7 @@
         "date": "2026-12-14",
         "time": "18:00",
         "published_iso": "2026-12-14T18:00:39+09:00",
-        "time_label": "어제 18:00",
-        "stale": true
+        "time_label": "어제 18:00"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
@@ -428,8 +425,7 @@
         "date": "2026-12-14",
         "time": "08:38",
         "published_iso": "2026-12-14T08:38:29+09:00",
-        "time_label": "어제 08:38",
-        "stale": true
+        "time_label": "어제 08:38"
       },
       {
         "title": "기약없는 증안펀드, 5100선 내준 코스피…금리 인상 해일이 밀려온다｜김종학의 증시 종이학",
@@ -443,8 +439,7 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "12/11(금) 17:57",
-        "stale": true
+        "time_label": "12/11(금) 17:57"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
@@ -458,23 +453,7 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "12/11(금) 08:38",
-        "stale": true
-      },
-      {
-        "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
-        "url": "https://www.youtube.com/watch?v=B48mWJhnd-w",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "B48mWJhnd-w",
-        "thumb": "https://i.ytimg.com/vi/B48mWJhnd-w/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-10",
-        "time": "19:04",
-        "published_iso": "2026-12-10T19:04:27+09:00",
-        "time_label": "12/10(목) 19:04",
-        "stale": true
+        "time_label": "12/11(금) 08:38"
       }
     ]
   },
@@ -502,13 +481,9 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "failed",
-    "syuka": "failed",
-    "hankyung": "failed"
+    "3protv": "ok",
+    "syuka": "ok",
+    "hankyung": "ok"
   },
-  "errors": {
-    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
-    "syuka": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg 요청 실패: HTTP Error 503: Service Unavailable",
-    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
-  }
+  "errors": {}
 }
