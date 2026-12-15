@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:50:16+00:00",
-  "generated_at_kst": "2026-12-15 09:50 KST",
+  "generated_at": "2026-12-15T05:08:04+00:00",
+  "generated_at_kst": "2026-12-15 14:08 KST",
   "today_kst": "2026-12-15",
   "slots": [
     {
@@ -67,7 +67,8 @@
         "date": "2026-12-15",
         "time": "09:19",
         "published_iso": "2026-12-15T09:19:13+09:00",
-        "time_label": "오늘 09:19"
+        "time_label": "오늘 09:19",
+        "stale": true
       }
     },
     {
@@ -90,7 +91,8 @@
         "date": "2026-12-14",
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
-        "time_label": "어제 18:23"
+        "time_label": "어제 18:23",
+        "stale": true
       }
     },
     {
@@ -113,7 +115,8 @@
         "date": "2026-12-15",
         "time": "08:37",
         "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "오늘 08:37"
+        "time_label": "오늘 08:37",
+        "stale": true
       }
     }
   ],
@@ -211,7 +214,8 @@
         "date": "2026-12-15",
         "time": "09:19",
         "published_iso": "2026-12-15T09:19:13+09:00",
-        "time_label": "오늘 09:19"
+        "time_label": "오늘 09:19",
+        "stale": true
       },
       {
         "title": "트럼프 \"중국과 원유 정제 합의 희망\" vs 시진핑 \"보호주의 안돼\" | AI 반도체 담보 대출 '300조 원'…금리 인상에 불안불안 | 권순우 삼프로TV 취재팀장 [뉴스3]",
@@ -225,7 +229,8 @@
         "date": "2026-12-15",
         "time": "08:42",
         "published_iso": "2026-12-15T08:42:57+09:00",
-        "time_label": "오늘 08:42"
+        "time_label": "오늘 08:42",
+        "stale": true
       },
       {
         "title": "사라지지 않은 유동성…다시 증시로 돌아올까? | 여도은, 한상희 한화투자증권 리서치센터 센터장 [글로벌 인터뷰]",
@@ -239,7 +244,8 @@
         "date": "2026-12-15",
         "time": "08:02",
         "published_iso": "2026-12-15T08:02:40+09:00",
-        "time_label": "오늘 08:02"
+        "time_label": "오늘 08:02",
+        "stale": true
       },
       {
         "title": "뉴욕증시, 기술주 상승 출발 이후 차익 매물 출회…오라클, 클라우드 호실적 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
@@ -253,7 +259,8 @@
         "date": "2026-12-15",
         "time": "07:17",
         "published_iso": "2026-12-15T07:17:49+09:00",
-        "time_label": "오늘 07:17"
+        "time_label": "오늘 07:17",
+        "stale": true
       },
       {
         "title": "[12월 15일 개장시황] 빈센트, 정프로, 문서진, 김민수, 편다송, 백인재 [더블 밸류업]",
@@ -267,7 +274,8 @@
         "date": "2026-12-15",
         "time": "05:31",
         "published_iso": "2026-12-15T05:31:10+09:00",
-        "time_label": "오늘 05:31"
+        "time_label": "오늘 05:31",
+        "stale": true
       },
       {
         "title": "코스피 박스권 속 진짜 산타랠리 종목 공개! 바이오·SI·항공주 대응 전략ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
@@ -281,7 +289,8 @@
         "date": "2026-12-14",
         "time": "21:00",
         "published_iso": "2026-12-14T21:00:25+09:00",
-        "time_label": "어제 21:00"
+        "time_label": "어제 21:00",
+        "stale": true
       }
     ],
     "syuka": [
@@ -297,7 +306,8 @@
         "date": "2026-12-14",
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
-        "time_label": "어제 18:23"
+        "time_label": "어제 18:23",
+        "stale": true
       },
       {
         "title": "확실하게 망한 것 같은 글로벌 조별과제",
@@ -311,7 +321,8 @@
         "date": "2026-12-12",
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38"
+        "time_label": "12/12(토) 20:38",
+        "stale": true
       },
       {
         "title": "나도 65세까지 다닐 수 있을까?",
@@ -325,7 +336,8 @@
         "date": "2026-12-11",
         "time": "22:10",
         "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "12/11(금) 22:10"
+        "time_label": "12/11(금) 22:10",
+        "stale": true
       },
       {
         "title": "삼성전자 248만주 발견",
@@ -339,7 +351,8 @@
         "date": "2026-12-10",
         "time": "21:56",
         "published_iso": "2026-12-10T21:56:53+09:00",
-        "time_label": "12/10(목) 21:56"
+        "time_label": "12/10(목) 21:56",
+        "stale": true
       },
       {
         "title": "'생존매수' 열풍의 결과 급등한 지역들",
@@ -353,7 +366,8 @@
         "date": "2026-12-10",
         "time": "19:02",
         "published_iso": "2026-12-10T19:02:10+09:00",
-        "time_label": "12/10(목) 19:02"
+        "time_label": "12/10(목) 19:02",
+        "stale": true
       },
       {
         "title": "이삭토스트 화제로 인해 관련주 등장?",
@@ -367,7 +381,8 @@
         "date": "2026-12-10",
         "time": "18:52",
         "published_iso": "2026-12-10T18:52:56+09:00",
-        "time_label": "12/10(목) 18:52"
+        "time_label": "12/10(목) 18:52",
+        "stale": true
       }
     ],
     "hankyung": [
@@ -383,7 +398,8 @@
         "date": "2026-12-15",
         "time": "08:37",
         "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "오늘 08:37"
+        "time_label": "오늘 08:37",
+        "stale": true
       },
       {
         "title": "구리선부터 CPO까지, 달라지는 광통신 기술 | ETF언박싱",
@@ -397,7 +413,8 @@
         "date": "2026-12-14",
         "time": "18:00",
         "published_iso": "2026-12-14T18:00:39+09:00",
-        "time_label": "어제 18:00"
+        "time_label": "어제 18:00",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
@@ -411,7 +428,8 @@
         "date": "2026-12-14",
         "time": "08:38",
         "published_iso": "2026-12-14T08:38:29+09:00",
-        "time_label": "어제 08:38"
+        "time_label": "어제 08:38",
+        "stale": true
       },
       {
         "title": "기약없는 증안펀드, 5100선 내준 코스피…금리 인상 해일이 밀려온다｜김종학의 증시 종이학",
@@ -425,7 +443,8 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "12/11(금) 17:57"
+        "time_label": "12/11(금) 17:57",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261211🌞#모닝루틴",
@@ -439,7 +458,8 @@
         "date": "2026-12-11",
         "time": "08:38",
         "published_iso": "2026-12-11T08:38:58+09:00",
-        "time_label": "12/11(금) 08:38"
+        "time_label": "12/11(금) 08:38",
+        "stale": true
       },
       {
         "title": "내년엔 1300원도 깬다 vs 1540원까지 튄다...극과 극 환율 전망의 변수 | '디램 달러'의 행방은 | 빈난새의 빈틈없이마켓",
@@ -453,7 +473,8 @@
         "date": "2026-12-10",
         "time": "19:04",
         "published_iso": "2026-12-10T19:04:27+09:00",
-        "time_label": "12/10(목) 19:04"
+        "time_label": "12/10(목) 19:04",
+        "stale": true
       }
     ]
   },
@@ -481,9 +502,13 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "ok",
-    "syuka": "ok",
-    "hankyung": "ok"
+    "3protv": "failed",
+    "syuka": "failed",
+    "hankyung": "failed"
   },
-  "errors": {}
+  "errors": {
+    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
+    "syuka": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg 요청 실패: HTTP Error 503: Service Unavailable",
+    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
+  }
 }
