@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T00:40:12+00:00",
-  "generated_at_kst": "2026-12-16 09:40 KST",
+  "generated_at": "2026-12-16T04:06:29+00:00",
+  "generated_at_kst": "2026-12-16 13:06 KST",
   "today_kst": "2026-12-16",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "반도체만의 문제가 아니다…미국 증시 하락의 중심이 바뀌고 있다, 지금 확인해야 할 신호는? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-        "url": "https://www.youtube.com/watch?v=nq5ybXvxkL0",
+        "title": "미국은 ‘제3자 리워드’ 열어줬는데…한국 원화 스테이블코인은? | 서동주, 김동환, 김종승 엑스크립톤 대표 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=-V5hj6hWV7M",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "nq5ybXvxkL0",
-        "thumb": "https://i.ytimg.com/vi/nq5ybXvxkL0/mqdefault.jpg",
+        "video_id": "-V5hj6hWV7M",
+        "thumb": "https://i.ytimg.com/vi/-V5hj6hWV7M/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-16",
-        "time": "09:09",
-        "published_iso": "2026-12-16T09:09:27+09:00",
-        "time_label": "오늘 09:09"
+        "time": "12:38",
+        "published_iso": "2026-12-16T12:38:37+09:00",
+        "time_label": "오늘 12:38"
       }
     },
     {
@@ -200,63 +200,21 @@
     ],
     "3protv": [
       {
-        "title": "반도체만의 문제가 아니다…미국 증시 하락의 중심이 바뀌고 있다, 지금 확인해야 할 신호는? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-        "url": "https://www.youtube.com/watch?v=nq5ybXvxkL0",
+        "title": "미국은 ‘제3자 리워드’ 열어줬는데…한국 원화 스테이블코인은? | 서동주, 김동환, 김종승 엑스크립톤 대표 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=-V5hj6hWV7M",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "nq5ybXvxkL0",
-        "thumb": "https://i.ytimg.com/vi/nq5ybXvxkL0/mqdefault.jpg",
+        "video_id": "-V5hj6hWV7M",
+        "thumb": "https://i.ytimg.com/vi/-V5hj6hWV7M/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-16",
-        "time": "09:09",
-        "published_iso": "2026-12-16T09:09:27+09:00",
-        "time_label": "오늘 09:09"
+        "time": "12:38",
+        "published_iso": "2026-12-16T12:38:37+09:00",
+        "time_label": "오늘 12:38"
       },
       {
-        "title": "'모두의 AI' 첫날부터 일부 차질 | EU의 '유럽산' 기준에 한국산 車 부품 포함…세제 혜택 지원 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=ZQ81U_zjbr8",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "ZQ81U_zjbr8",
-        "thumb": "https://i.ytimg.com/vi/ZQ81U_zjbr8/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-16",
-        "time": "08:43",
-        "published_iso": "2026-12-16T08:43:47+09:00",
-        "time_label": "오늘 08:43"
-      },
-      {
-        "title": "엔비디아 독주 체제 흔들리나…AI 반도체 춘추전국시대, 다음 승자는? | 여도은, 노근창 세미콘리서치랩 대표 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=e4QX4PLWYnI",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "e4QX4PLWYnI",
-        "thumb": "https://i.ytimg.com/vi/e4QX4PLWYnI/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-16",
-        "time": "07:59",
-        "published_iso": "2026-12-16T07:59:07+09:00",
-        "time_label": "오늘 07:59"
-      },
-      {
-        "title": "엔비디아, 2025년 이후 처음으로 $120 이탈…앤트로픽, 사상 최고치 경신 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=FTjpdefxUok",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "FTjpdefxUok",
-        "thumb": "https://i.ytimg.com/vi/FTjpdefxUok/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-16",
-        "time": "07:06",
-        "published_iso": "2026-12-16T07:06:26+09:00",
-        "time_label": "오늘 07:06"
-      },
-      {
-        "title": "[12월 16일 개장시황] 빈센트, 정프로, 문서진, 김록호, 편다송, 이성희 [더블 밸류업]",
+        "title": "[26.12.16 오전 방송 전체보기] 오라클 실적 훈풍 속 뉴욕증시 혼조 마감...다우지수 하락지속, 왜?",
         "url": "https://www.youtube.com/watch?v=eWB-EioDFwQ",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "eWB-EioDFwQ",
@@ -265,23 +223,65 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-16",
-        "time": "05:30",
-        "published_iso": "2026-12-16T05:30:18+09:00",
-        "time_label": "오늘 05:30"
+        "time": "12:29",
+        "published_iso": "2026-12-16T12:29:36+09:00",
+        "time_label": "오늘 12:29"
       },
       {
-        "title": "FOMO에 휩싸이지 마세요! \"지금은 시간을 투자할 때입니다\"ㅣ명민준, 서수진, 이지환 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=dcxGiNvZMRU",
+        "title": "비트코인 양자내성 3월 조기 전환? 악재 속 숨겨진 2027년 3대 호재 | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=UHUalZ3ozEI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "dcxGiNvZMRU",
-        "thumb": "https://i.ytimg.com/vi/dcxGiNvZMRU/mqdefault.jpg",
+        "video_id": "UHUalZ3ozEI",
+        "thumb": "https://i.ytimg.com/vi/UHUalZ3ozEI/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-15",
-        "time": "22:00",
-        "published_iso": "2026-12-15T22:00:39+09:00",
-        "time_label": "어제 22:00"
+        "date": "2026-12-16",
+        "time": "12:18",
+        "published_iso": "2026-12-16T12:18:53+09:00",
+        "time_label": "오늘 12:18"
+      },
+      {
+        "title": "반도체부터 2차전지·전력기기·로봇까지…코스피를 이끌 핵심 섹터는? | 박지훈 NH투자증권 부장 [아침N투자]",
+        "url": "https://www.youtube.com/watch?v=8-xwkjj7u7I",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "8-xwkjj7u7I",
+        "thumb": "https://i.ytimg.com/vi/8-xwkjj7u7I/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-16",
+        "time": "12:11",
+        "published_iso": "2026-12-16T12:11:25+09:00",
+        "time_label": "오늘 12:11"
+      },
+      {
+        "title": "AI시대는 이미 왔고, 돈은 여기로 간다 | 이성희 하나증권 전주금융센터 PB [더블크루]",
+        "url": "https://www.youtube.com/watch?v=w6TgoVR_thg",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "w6TgoVR_thg",
+        "thumb": "https://i.ytimg.com/vi/w6TgoVR_thg/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-16",
+        "time": "11:48",
+        "published_iso": "2026-12-16T11:48:35+09:00",
+        "time_label": "오늘 11:48"
+      },
+      {
+        "title": "반도체 호재 진짜 끝났을까? \"2027년 까지는...\" | 김록호 하나증권 리서치센터 팀장 [더블 업]",
+        "url": "https://www.youtube.com/watch?v=m5LPBBJMPHM",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "m5LPBBJMPHM",
+        "thumb": "https://i.ytimg.com/vi/m5LPBBJMPHM/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-16",
+        "time": "11:26",
+        "published_iso": "2026-12-16T11:26:54+09:00",
+        "time_label": "오늘 11:26"
       }
     ],
     "syuka": [
