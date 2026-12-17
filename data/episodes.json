@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T10:11:59+00:00",
-  "generated_at_kst": "2026-12-17 19:11 KST",
+  "generated_at": "2026-12-17T13:34:26+00:00",
+  "generated_at_kst": "2026-12-17 22:34 KST",
   "today_kst": "2026-12-17",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "포모 사이클의 끝자락에 놓인 코스피…2027년에도 이어질 AI 사이클과 달라질 투자 전략ㅣ홍선애, 박승영 한화투자증권 PLUS자산전략팀장 [여의도 인사이트]",
-        "url": "https://www.youtube.com/watch?v=DcVPQZVTT4Q",
+        "title": "\"과도한 비관론에 빠질 필요 없습니다\" 2027년 증시를 준비하는 연말 투자 전략ㅣ명민준, 박가영, 박종연 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=LYUDdyT0OtE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "DcVPQZVTT4Q",
-        "thumb": "https://i.ytimg.com/vi/DcVPQZVTT4Q/mqdefault.jpg",
+        "video_id": "LYUDdyT0OtE",
+        "thumb": "https://i.ytimg.com/vi/LYUDdyT0OtE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-17",
-        "time": "18:09",
-        "published_iso": "2026-12-17T18:09:47+09:00",
-        "time_label": "오늘 18:09"
+        "time": "21:00",
+        "published_iso": "2026-12-17T21:00:28+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
-        "url": "https://www.youtube.com/watch?v=9hx55f67KIE",
+        "title": "AI 안경은 돌파구가 될 수 있을까?",
+        "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "9hx55f67KIE",
-        "thumb": "https://i.ytimg.com/vi/9hx55f67KIE/mqdefault.jpg",
+        "video_id": "qP4qddEBSBg",
+        "thumb": "https://i.ytimg.com/vi/qP4qddEBSBg/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-16",
-        "time": "20:26",
-        "published_iso": "2026-12-16T20:26:04+09:00",
-        "time_label": "어제 20:26"
+        "date": "2026-12-17",
+        "time": "19:26",
+        "published_iso": "2026-12-17T19:26:51+09:00",
+        "time_label": "오늘 19:26"
       }
     },
     {
@@ -200,6 +200,48 @@
     ],
     "3protv": [
       {
+        "title": "\"과도한 비관론에 빠질 필요 없습니다\" 2027년 증시를 준비하는 연말 투자 전략ㅣ명민준, 박가영, 박종연 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=LYUDdyT0OtE",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "LYUDdyT0OtE",
+        "thumb": "https://i.ytimg.com/vi/LYUDdyT0OtE/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "published_iso": "2026-12-17T21:00:28+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "\"우리가 지금 바라봐야 할 방향은 이거다\" 하방 다지는 국면 속 미국 은행주와 AI 소비 사이클 점검ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=TuGdnNmq4uc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "TuGdnNmq4uc",
+        "thumb": "https://i.ytimg.com/vi/TuGdnNmq4uc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-17",
+        "time": "20:00",
+        "published_iso": "2026-12-17T20:00:24+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
+        "title": "[26.12.17 오후 방송 전체보기] 미국 반도체 훈풍에 국내 반도체 투톱은 상승...집 나간 외국인 마음 돌릴 전략은?",
+        "url": "https://www.youtube.com/watch?v=7yDys_bu10E",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "7yDys_bu10E",
+        "thumb": "https://i.ytimg.com/vi/7yDys_bu10E/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-17",
+        "time": "19:17",
+        "published_iso": "2026-12-17T19:17:13+09:00",
+        "time_label": "오늘 19:17"
+      },
+      {
         "title": "포모 사이클의 끝자락에 놓인 코스피…2027년에도 이어질 AI 사이클과 달라질 투자 전략ㅣ홍선애, 박승영 한화투자증권 PLUS자산전략팀장 [여의도 인사이트]",
         "url": "https://www.youtube.com/watch?v=DcVPQZVTT4Q",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -240,51 +282,23 @@
         "time": "16:03",
         "published_iso": "2026-12-17T16:03:20+09:00",
         "time_label": "오늘 16:03"
-      },
-      {
-        "title": "'거대한 고래'의 정체…빚더미 AI 리스크와 연준이 움직이는 진짜 바닥ㅣ권다영, 민재기 KB PRIME CLUB 팀장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=AHhWZSzjPIU",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "AHhWZSzjPIU",
-        "thumb": "https://i.ytimg.com/vi/AHhWZSzjPIU/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-17",
-        "time": "15:12",
-        "published_iso": "2026-12-17T15:12:35+09:00",
-        "time_label": "오늘 15:12"
-      },
-      {
-        "title": "4억 건의 데이터, 5년의 준비가 만든 폭발적 성장ㅣ빅테크플러스 [스케일업의 순간]",
-        "url": "https://www.youtube.com/watch?v=M3eLQojrbgg",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "M3eLQojrbgg",
-        "thumb": "https://i.ytimg.com/vi/M3eLQojrbgg/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-17",
-        "time": "14:00",
-        "published_iso": "2026-12-17T14:00:06+09:00",
-        "time_label": "오늘 14:00"
-      },
-      {
-        "title": "외국인 열흘째 순매도에도 양시장 동반 상승…마이크론 실적에서 확인할 추가 상승의 조건ㅣ명민준, 박가영, 박종연 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=7yDys_bu10E",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "7yDys_bu10E",
-        "thumb": "https://i.ytimg.com/vi/7yDys_bu10E/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-17",
-        "time": "13:09",
-        "published_iso": "2026-12-17T13:09:34+09:00",
-        "time_label": "오늘 13:09"
       }
     ],
     "syuka": [
+      {
+        "title": "AI 안경은 돌파구가 될 수 있을까?",
+        "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "qP4qddEBSBg",
+        "thumb": "https://i.ytimg.com/vi/qP4qddEBSBg/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-17",
+        "time": "19:26",
+        "published_iso": "2026-12-17T19:26:51+09:00",
+        "time_label": "오늘 19:26"
+      },
       {
         "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
         "url": "https://www.youtube.com/watch?v=9hx55f67KIE",
@@ -354,20 +368,6 @@
         "time": "22:10",
         "published_iso": "2026-12-11T22:10:04+09:00",
         "time_label": "12/11(금) 22:10"
-      },
-      {
-        "title": "삼성전자 248만주 발견",
-        "url": "https://www.youtube.com/shorts/tX2guu7odzA",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "tX2guu7odzA",
-        "thumb": "https://i.ytimg.com/vi/tX2guu7odzA/mqdefault.jpg",
-        "is_short": true,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-10",
-        "time": "21:56",
-        "published_iso": "2026-12-10T21:56:53+09:00",
-        "time_label": "12/10(목) 21:56"
       }
     ],
     "hankyung": [
