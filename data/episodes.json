@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:09:34+00:00",
-  "generated_at_kst": "2026-12-18 19:09 KST",
+  "generated_at": "2026-12-18T13:28:54+00:00",
+  "generated_at_kst": "2026-12-18 22:28 KST",
   "today_kst": "2026-12-18",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "2027년 코스피, 2~3분기부터 점진적 회복…삼전닉스가 쉬어가는 동안 주목할 업종ㅣ홍선애, 이영곤 토스증권 리서치센터장 [여의도 인사이트]",
-        "url": "https://www.youtube.com/watch?v=JifQPzz2kKs",
+        "title": "반도체 vs 바이오, 월요일 장이 승부처인 이유ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=hkrXrn0y8mM",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "JifQPzz2kKs",
-        "thumb": "https://i.ytimg.com/vi/JifQPzz2kKs/mqdefault.jpg",
+        "video_id": "hkrXrn0y8mM",
+        "thumb": "https://i.ytimg.com/vi/hkrXrn0y8mM/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-18",
-        "time": "18:17",
-        "published_iso": "2026-12-18T18:17:54+09:00",
-        "time_label": "오늘 18:17"
+        "time": "21:00",
+        "published_iso": "2026-12-18T21:00:09+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "AI 안경은 돌파구가 될 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
+        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "qP4qddEBSBg",
-        "thumb": "https://i.ytimg.com/vi/qP4qddEBSBg/mqdefault.jpg",
+        "video_id": "WEfJhskBwx0",
+        "thumb": "https://i.ytimg.com/vi/WEfJhskBwx0/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-17",
-        "time": "19:26",
-        "published_iso": "2026-12-17T19:26:51+09:00",
-        "time_label": "어제 19:26"
+        "date": "2026-12-18",
+        "time": "19:17",
+        "published_iso": "2026-12-18T19:17:24+09:00",
+        "time_label": "오늘 19:17"
       }
     },
     {
@@ -200,6 +200,48 @@
     ],
     "3protv": [
       {
+        "title": "반도체 vs 바이오, 월요일 장이 승부처인 이유ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=hkrXrn0y8mM",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "hkrXrn0y8mM",
+        "thumb": "https://i.ytimg.com/vi/hkrXrn0y8mM/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-18",
+        "time": "21:00",
+        "published_iso": "2026-12-18T21:00:09+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "반도체 가격 2분기 하락 경고? 에이전트 AI가 만들어낼 진짜 수요를 보셔야 합니다ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=XQ-JzIDiAQg",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "XQ-JzIDiAQg",
+        "thumb": "https://i.ytimg.com/vi/XQ-JzIDiAQg/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-18",
+        "time": "20:00",
+        "published_iso": "2026-12-18T20:00:24+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
+        "title": "[26.12.18 오후 방송 전체보기] 마이크론 실적도 무용지물, 시장 오르락 내리락 반복...다음주 상승 시그널은 없나",
+        "url": "https://www.youtube.com/watch?v=NA191ysC5Dc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "NA191ysC5Dc",
+        "thumb": "https://i.ytimg.com/vi/NA191ysC5Dc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-18",
+        "time": "19:15",
+        "published_iso": "2026-12-18T19:15:48+09:00",
+        "time_label": "오늘 19:15"
+      },
+      {
         "title": "2027년 코스피, 2~3분기부터 점진적 회복…삼전닉스가 쉬어가는 동안 주목할 업종ㅣ홍선애, 이영곤 토스증권 리서치센터장 [여의도 인사이트]",
         "url": "https://www.youtube.com/watch?v=JifQPzz2kKs",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -240,51 +282,23 @@
         "time": "15:52",
         "published_iso": "2026-12-18T15:52:32+09:00",
         "time_label": "오늘 15:52"
-      },
-      {
-        "title": "비중 축소 타이밍 딱 정해드립니다! 최악의 구간 지나고 '이때' 정리하세요ㅣ권다영, 이지환 오로라투자자문 대표 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=gY-98PttLwc",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "gY-98PttLwc",
-        "thumb": "https://i.ytimg.com/vi/gY-98PttLwc/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "15:07",
-        "published_iso": "2026-12-18T15:07:08+09:00",
-        "time_label": "오늘 15:07"
-      },
-      {
-        "title": "Iot에 AI를 더하다, 산업안전의 패러다임을 바꾸다 l (주)그립 [스케일업의 순간]",
-        "url": "https://www.youtube.com/watch?v=aQnPrzZsk4Y",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "aQnPrzZsk4Y",
-        "thumb": "https://i.ytimg.com/vi/aQnPrzZsk4Y/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "14:41",
-        "published_iso": "2026-12-18T14:41:22+09:00",
-        "time_label": "오늘 14:41"
-      },
-      {
-        "title": "오늘 밤 미국 사상 최대 옵션 만기…외국인 11거래일간 12조 넘게 순매도한 국내 증시, 다음 주 전망ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=NA191ysC5Dc",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "NA191ysC5Dc",
-        "thumb": "https://i.ytimg.com/vi/NA191ysC5Dc/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "12:57",
-        "published_iso": "2026-12-18T12:57:54+09:00",
-        "time_label": "오늘 12:57"
       }
     ],
     "syuka": [
+      {
+        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "WEfJhskBwx0",
+        "thumb": "https://i.ytimg.com/vi/WEfJhskBwx0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-18",
+        "time": "19:17",
+        "published_iso": "2026-12-18T19:17:24+09:00",
+        "time_label": "오늘 19:17"
+      },
       {
         "title": "AI 안경은 돌파구가 될 수 있을까?",
         "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
@@ -354,20 +368,6 @@
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
         "time_label": "12/12(토) 20:38"
-      },
-      {
-        "title": "나도 65세까지 다닐 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "Q1WH_V74n24",
-        "thumb": "https://i.ytimg.com/vi/Q1WH_V74n24/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-11",
-        "time": "22:10",
-        "published_iso": "2026-12-11T22:10:04+09:00",
-        "time_label": "12/11(금) 22:10"
       }
     ],
     "hankyung": [
