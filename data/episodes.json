@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:03:57+00:00",
-  "generated_at_kst": "2026-12-18 09:03 KST",
+  "generated_at": "2026-12-18T04:12:26+00:00",
+  "generated_at_kst": "2026-12-18 13:12 KST",
   "today_kst": "2026-12-18",
   "slots": [
     {
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:46",
+        "date": "2026-12-18",
+        "time": "08:30",
+        "published_iso": "2026-12-18T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -26,28 +48,6 @@
       }
     },
     {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/16(수) 칩플레이션과 반도체 정점론 (하수정 기자) | K배터리 산업 전망 (이안나 유안타증권 연구원)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261216.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261216.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:25",
-        "date": "2026-12-16",
-        "time": "22:05",
-        "published_iso": "2026-12-16T22:05:00+09:00",
-        "time_label": "12/16(수) 22:05"
-      }
-    },
-    {
       "id": "3protv",
       "channel": "삼프로TV",
       "badge": "오늘 1편",
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "중국 \"미중 무역 휴전 연장할 것\" 손잡아도…미국 \"중국차 판매 금지\" | 삼성전자, 미국 반도체 팹에 181조 승부수 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=9zd2xnmsvyg",
+        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 이지환, 김태성 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=NA191ysC5Dc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "9zd2xnmsvyg",
-        "thumb": "https://i.ytimg.com/vi/9zd2xnmsvyg/mqdefault.jpg",
+        "video_id": "NA191ysC5Dc",
+        "thumb": "https://i.ytimg.com/vi/NA191ysC5Dc/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-18",
-        "time": "08:44",
-        "published_iso": "2026-12-18T08:44:10+09:00",
-        "time_label": "오늘 08:44"
+        "time": "12:57",
+        "published_iso": "2026-12-18T12:57:54+09:00",
+        "time_label": "오늘 12:57"
       }
     },
     {
@@ -119,6 +119,19 @@
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:46",
+        "date": "2026-12-18",
+        "time": "08:30",
+        "published_iso": "2026-12-18T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
       {
         "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
@@ -183,66 +196,39 @@
         "time": "22:00",
         "published_iso": "2026-12-15T22:00:00+09:00",
         "time_label": "12/15(화) 22:00"
-      },
-      {
-        "title": "[손경제] 12/15(화) 국민연금 자동조정장치 논의｜65세 정년 연장｜AI 물가 착시｜가계부채",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261215.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261215.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:48",
-        "date": "2026-12-15",
-        "time": "08:30",
-        "published_iso": "2026-12-15T08:30:00+09:00",
-        "time_label": "12/15(화) 08:30"
       }
     ],
     "3protv": [
       {
-        "title": "중국 \"미중 무역 휴전 연장할 것\" 손잡아도…미국 \"중국차 판매 금지\" | 삼성전자, 미국 반도체 팹에 181조 승부수 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=9zd2xnmsvyg",
+        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 이지환, 김태성 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=NA191ysC5Dc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "9zd2xnmsvyg",
-        "thumb": "https://i.ytimg.com/vi/9zd2xnmsvyg/mqdefault.jpg",
+        "video_id": "NA191ysC5Dc",
+        "thumb": "https://i.ytimg.com/vi/NA191ysC5Dc/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-18",
-        "time": "08:44",
-        "published_iso": "2026-12-18T08:44:10+09:00",
-        "time_label": "오늘 08:44"
+        "time": "12:57",
+        "published_iso": "2026-12-18T12:57:54+09:00",
+        "time_label": "오늘 12:57"
       },
       {
-        "title": "마이크론 급락에도 겁먹을 필요 없는 이유…이미 AI 시장의 판은 바뀌고 있다? | 여도은, 이선엽 AFW파트너스 대표 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=1pxd_MtOZcI",
+        "title": "채굴 전기 원가 4만 6천 달러·실현 가격 5만 달러…비트코인 주요 지지선 점검 | 서동주, 김동환, 최윤영 한화투자증권 팀장 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=qj4MOOFgq9s",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "1pxd_MtOZcI",
-        "thumb": "https://i.ytimg.com/vi/1pxd_MtOZcI/mqdefault.jpg",
+        "video_id": "qj4MOOFgq9s",
+        "thumb": "https://i.ytimg.com/vi/qj4MOOFgq9s/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-18",
-        "time": "07:59",
-        "published_iso": "2026-12-18T07:59:58+09:00",
-        "time_label": "오늘 07:59"
+        "time": "12:36",
+        "published_iso": "2026-12-18T12:36:11+09:00",
+        "time_label": "오늘 12:36"
       },
       {
-        "title": "엔비디아, 청문회 효과에 급반등…마이크론, 실적 발표 후 시간외 급락 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=dBJPv5p7X_k",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "dBJPv5p7X_k",
-        "thumb": "https://i.ytimg.com/vi/dBJPv5p7X_k/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "07:11",
-        "published_iso": "2026-12-18T07:11:55+09:00",
-        "time_label": "오늘 07:11"
-      },
-      {
-        "title": "[12월 18일 개장시황] 빈센트, 정프로, 이재규, 손정우, 편다송, 김문정 [더블 밸류업]",
+        "title": "[26.12.18 오전 방송 전체보기] AI·반도체주 동반 급등 속 뉴욕증시 이틀째 랠리...마이크론 실적 발표",
         "url": "https://www.youtube.com/watch?v=OB-SViTryRo",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "OB-SViTryRo",
@@ -251,37 +237,51 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-18",
-        "time": "05:22",
-        "published_iso": "2026-12-18T05:22:52+09:00",
-        "time_label": "오늘 05:22"
+        "time": "12:18",
+        "published_iso": "2026-12-18T12:18:59+09:00",
+        "time_label": "오늘 12:18"
       },
       {
-        "title": "\"과도한 비관론에 빠질 필요 없습니다\" 2027년 증시를 준비하는 연말 투자 전략ㅣ명민준, 박가영, 박종연 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=LYUDdyT0OtE",
+        "title": "엔비디아 반등에도 4.5만 달러 횡보…비트코인, 내년 초까지 관망세 이어지나 | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=Eqj1XblfRsw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "LYUDdyT0OtE",
-        "thumb": "https://i.ytimg.com/vi/LYUDdyT0OtE/mqdefault.jpg",
+        "video_id": "Eqj1XblfRsw",
+        "thumb": "https://i.ytimg.com/vi/Eqj1XblfRsw/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-17",
-        "time": "21:00",
-        "published_iso": "2026-12-17T21:00:28+09:00",
-        "time_label": "어제 21:00"
+        "date": "2026-12-18",
+        "time": "12:09",
+        "published_iso": "2026-12-18T12:09:28+09:00",
+        "time_label": "오늘 12:09"
       },
       {
-        "title": "\"우리가 지금 바라봐야 할 방향은 이거다\" 하방 다지는 국면 속 미국 은행주와 AI 소비 사이클 점검ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=TuGdnNmq4uc",
+        "title": "춤추는 로봇 시대는 끝났다…2027년 증시 뒤흔들 4대 이벤트와 핵심 섹터는? | 최창규 미래에셋자산운용 ETF컨설팅본부 본부장 [아침N투자]",
+        "url": "https://www.youtube.com/watch?v=p-y33GgYtgQ",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "TuGdnNmq4uc",
-        "thumb": "https://i.ytimg.com/vi/TuGdnNmq4uc/mqdefault.jpg",
+        "video_id": "p-y33GgYtgQ",
+        "thumb": "https://i.ytimg.com/vi/p-y33GgYtgQ/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-17",
-        "time": "20:00",
-        "published_iso": "2026-12-17T20:00:24+09:00",
-        "time_label": "어제 20:00"
+        "date": "2026-12-18",
+        "time": "12:01",
+        "published_iso": "2026-12-18T12:01:13+09:00",
+        "time_label": "오늘 12:01"
+      },
+      {
+        "title": "연말엔 코스닥 차례일까? 순환매를 가를 세 가지 조건 | 김문정 하나증권 범어동지점 PB [더블크루]",
+        "url": "https://www.youtube.com/watch?v=v7Sbosv0xyI",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "v7Sbosv0xyI",
+        "thumb": "https://i.ytimg.com/vi/v7Sbosv0xyI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-18",
+        "time": "11:21",
+        "published_iso": "2026-12-18T11:21:57+09:00",
+        "time_label": "오늘 11:21"
       }
     ],
     "syuka": [
