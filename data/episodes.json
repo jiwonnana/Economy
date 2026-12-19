@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T13:16:22+00:00",
-  "generated_at_kst": "2026-12-19 22:16 KST",
-  "today_kst": "2026-12-19",
+  "generated_at": "2026-12-19T23:59:12+00:00",
+  "generated_at_kst": "2026-12-20 08:59 KST",
+  "today_kst": "2026-12-20",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2026-12-18",
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/18(금) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "왜 신과 인간은 '산'에서 만났을까? 수백 년을 관통하는 성경의 비밀 | 주원준 한님성서연구소 수석연구원 [에인션트]",
-        "url": "https://www.youtube.com/watch?v=PPXBYcj0cmg",
+        "title": "시장은 반도체를 완전히 잘못 보고 있습니다 | 이형수 HSL파트너스 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=rlcJfkKNHX0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PPXBYcj0cmg",
-        "thumb": "https://i.ytimg.com/vi/PPXBYcj0cmg/mqdefault.jpg",
+        "video_id": "rlcJfkKNHX0",
+        "thumb": "https://i.ytimg.com/vi/rlcJfkKNHX0/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-19",
-        "time": "15:00",
-        "published_iso": "2026-12-19T15:00:08+09:00",
-        "time_label": "오늘 15:00"
+        "date": "2026-12-20",
+        "time": "08:00",
+        "published_iso": "2026-12-20T08:00:15+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "어제 19:17"
+        "time_label": "12/18(금) 19:17"
       }
     },
     {
@@ -130,7 +130,7 @@
         "date": "2026-12-18",
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/18(금) 22:00"
       },
       {
         "title": "커피타임 - 저는 사회성이 떨어지는 사람입니다",
@@ -143,7 +143,7 @@
         "date": "2026-12-18",
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/18(금) 22:00"
       },
       {
         "title": "협찬인가 - 벌써 3번째지만 안경 팔러 온 거 아닙니다",
@@ -156,7 +156,7 @@
         "date": "2026-12-18",
         "time": "20:00",
         "published_iso": "2026-12-18T20:00:00+09:00",
-        "time_label": "어제 20:00"
+        "time_label": "12/18(금) 20:00"
       },
       {
         "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
@@ -169,7 +169,7 @@
         "date": "2026-12-18",
         "time": "08:30",
         "published_iso": "2026-12-18T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/18(금) 08:30"
       },
       {
         "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "시장은 반도체를 완전히 잘못 보고 있습니다 | 이형수 HSL파트너스 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=rlcJfkKNHX0",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "rlcJfkKNHX0",
+        "thumb": "https://i.ytimg.com/vi/rlcJfkKNHX0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-20",
+        "time": "08:00",
+        "published_iso": "2026-12-20T08:00:15+09:00",
+        "time_label": "오늘 08:00"
+      },
+      {
         "title": "왜 신과 인간은 '산'에서 만났을까? 수백 년을 관통하는 성경의 비밀 | 주원준 한님성서연구소 수석연구원 [에인션트]",
         "url": "https://www.youtube.com/watch?v=PPXBYcj0cmg",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -211,7 +225,7 @@
         "date": "2026-12-19",
         "time": "15:00",
         "published_iso": "2026-12-19T15:00:08+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       },
       {
         "title": "손절한 주식, 더 비싸게 다시 사라고? 연기금 투자자가 말하는 매매 원칙 | 김정남 전 상무 [신과대화]",
@@ -225,7 +239,7 @@
         "date": "2026-12-19",
         "time": "11:00",
         "published_iso": "2026-12-19T11:00:08+09:00",
-        "time_label": "오늘 11:00"
+        "time_label": "어제 11:00"
       },
       {
         "title": "산타랠리, 지금 올라타도 될까? 진짜 매수 기회는 ‘보릿고개’ 지나고 온다 | 장우진 금시공 대표 [주말인터뷰]",
@@ -239,7 +253,7 @@
         "date": "2026-12-19",
         "time": "08:00",
         "published_iso": "2026-12-19T08:00:25+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "어제 08:00"
       },
       {
         "title": "반도체 vs 바이오, 월요일 장이 승부처인 이유ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
@@ -253,7 +267,7 @@
         "date": "2026-12-18",
         "time": "21:00",
         "published_iso": "2026-12-18T21:00:09+09:00",
-        "time_label": "어제 21:00"
+        "time_label": "12/18(금) 21:00"
       },
       {
         "title": "반도체 가격 2분기 하락 경고? 에이전트 AI가 만들어낼 진짜 수요를 보셔야 합니다ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
@@ -267,21 +281,7 @@
         "date": "2026-12-18",
         "time": "20:00",
         "published_iso": "2026-12-18T20:00:24+09:00",
-        "time_label": "어제 20:00"
-      },
-      {
-        "title": "[26.12.18 오후 방송 전체보기] 마이크론 실적도 무용지물, 시장 오르락 내리락 반복...다음주 상승 시그널은 없나",
-        "url": "https://www.youtube.com/watch?v=NA191ysC5Dc",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "NA191ysC5Dc",
-        "thumb": "https://i.ytimg.com/vi/NA191ysC5Dc/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "19:15",
-        "published_iso": "2026-12-18T19:15:48+09:00",
-        "time_label": "어제 19:15"
+        "time_label": "12/18(금) 20:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "어제 19:17"
+        "time_label": "12/18(금) 19:17"
       },
       {
         "title": "AI 안경은 돌파구가 될 수 있을까?",
