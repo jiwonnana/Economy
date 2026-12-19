@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T13:28:54+00:00",
-  "generated_at_kst": "2026-12-18 22:28 KST",
-  "today_kst": "2026-12-18",
+  "generated_at": "2026-12-19T00:06:45+00:00",
+  "generated_at_kst": "2026-12-19 09:06 KST",
+  "today_kst": "2026-12-19",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2026-12-18",
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "오늘 22:00"
+        "time_label": "어제 22:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-17",
         "time": "22:00",
         "published_iso": "2026-12-17T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/17(목) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "반도체 vs 바이오, 월요일 장이 승부처인 이유ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=hkrXrn0y8mM",
+        "title": "산타랠리, 지금 올라타도 될까? 진짜 매수 기회는 ‘보릿고개’ 지나고 온다 | 장우진 금시공 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=vQ3czOJ09bA",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "hkrXrn0y8mM",
-        "thumb": "https://i.ytimg.com/vi/hkrXrn0y8mM/mqdefault.jpg",
+        "video_id": "vQ3czOJ09bA",
+        "thumb": "https://i.ytimg.com/vi/vQ3czOJ09bA/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "21:00",
-        "published_iso": "2026-12-18T21:00:09+09:00",
-        "time_label": "오늘 21:00"
+        "date": "2026-12-19",
+        "time": "08:00",
+        "published_iso": "2026-12-19T08:00:25+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "오늘 19:17"
+        "time_label": "어제 19:17"
       }
     },
     {
@@ -130,7 +130,7 @@
         "date": "2026-12-18",
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "오늘 22:00"
+        "time_label": "어제 22:00"
       },
       {
         "title": "협찬인가 - 벌써 3번째지만 안경 팔러 온 거 아닙니다",
@@ -143,7 +143,7 @@
         "date": "2026-12-18",
         "time": "20:00",
         "published_iso": "2026-12-18T20:00:00+09:00",
-        "time_label": "오늘 20:00"
+        "time_label": "어제 20:00"
       },
       {
         "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
@@ -156,7 +156,7 @@
         "date": "2026-12-18",
         "time": "08:30",
         "published_iso": "2026-12-18T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
@@ -169,7 +169,7 @@
         "date": "2026-12-17",
         "time": "22:00",
         "published_iso": "2026-12-17T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/17(목) 22:00"
       },
       {
         "title": "[손경제] 12/17(목) 미중 무역 휴전 시한 임박｜테크노 달러｜AI 콘텐츠의 역설",
@@ -182,7 +182,7 @@
         "date": "2026-12-17",
         "time": "08:30",
         "published_iso": "2026-12-17T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/17(목) 08:30"
       },
       {
         "title": "[플러스] 12/16(수) 칩플레이션과 반도체 정점론 (하수정 기자) | K배터리 산업 전망 (이안나 유안타증권 연구원)",
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "산타랠리, 지금 올라타도 될까? 진짜 매수 기회는 ‘보릿고개’ 지나고 온다 | 장우진 금시공 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=vQ3czOJ09bA",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "vQ3czOJ09bA",
+        "thumb": "https://i.ytimg.com/vi/vQ3czOJ09bA/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-19",
+        "time": "08:00",
+        "published_iso": "2026-12-19T08:00:25+09:00",
+        "time_label": "오늘 08:00"
+      },
+      {
         "title": "반도체 vs 바이오, 월요일 장이 승부처인 이유ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
         "url": "https://www.youtube.com/watch?v=hkrXrn0y8mM",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -211,7 +225,7 @@
         "date": "2026-12-18",
         "time": "21:00",
         "published_iso": "2026-12-18T21:00:09+09:00",
-        "time_label": "오늘 21:00"
+        "time_label": "어제 21:00"
       },
       {
         "title": "반도체 가격 2분기 하락 경고? 에이전트 AI가 만들어낼 진짜 수요를 보셔야 합니다ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
@@ -225,7 +239,7 @@
         "date": "2026-12-18",
         "time": "20:00",
         "published_iso": "2026-12-18T20:00:24+09:00",
-        "time_label": "오늘 20:00"
+        "time_label": "어제 20:00"
       },
       {
         "title": "[26.12.18 오후 방송 전체보기] 마이크론 실적도 무용지물, 시장 오르락 내리락 반복...다음주 상승 시그널은 없나",
@@ -239,7 +253,7 @@
         "date": "2026-12-18",
         "time": "19:15",
         "published_iso": "2026-12-18T19:15:48+09:00",
-        "time_label": "오늘 19:15"
+        "time_label": "어제 19:15"
       },
       {
         "title": "2027년 코스피, 2~3분기부터 점진적 회복…삼전닉스가 쉬어가는 동안 주목할 업종ㅣ홍선애, 이영곤 토스증권 리서치센터장 [여의도 인사이트]",
@@ -253,7 +267,7 @@
         "date": "2026-12-18",
         "time": "18:17",
         "published_iso": "2026-12-18T18:17:54+09:00",
-        "time_label": "오늘 18:17"
+        "time_label": "어제 18:17"
       },
       {
         "title": "[12월 18일 마감시황] 반도체 호황은 끝나는 걸까? DRAM 가격 하락 전망과 2027년 초 투자 전략ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
@@ -267,21 +281,7 @@
         "date": "2026-12-18",
         "time": "17:27",
         "published_iso": "2026-12-18T17:27:37+09:00",
-        "time_label": "오늘 17:27"
-      },
-      {
-        "title": "반도체 대신 어디로? 코스피 박스권 장세 살아남는 법ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=kjC1i1imc2Q",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "kjC1i1imc2Q",
-        "thumb": "https://i.ytimg.com/vi/kjC1i1imc2Q/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "15:52",
-        "published_iso": "2026-12-18T15:52:32+09:00",
-        "time_label": "오늘 15:52"
+        "time_label": "어제 17:27"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "오늘 19:17"
+        "time_label": "어제 19:17"
       },
       {
         "title": "AI 안경은 돌파구가 될 수 있을까?",
@@ -311,7 +311,7 @@
         "date": "2026-12-17",
         "time": "19:26",
         "published_iso": "2026-12-17T19:26:51+09:00",
-        "time_label": "어제 19:26"
+        "time_label": "12/17(목) 19:26"
       },
       {
         "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
