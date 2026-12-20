@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:57:41+00:00",
-  "generated_at_kst": "2026-12-20 18:57 KST",
+  "generated_at": "2026-12-20T13:21:43+00:00",
+  "generated_at_kst": "2026-12-20 22:21 KST",
   "today_kst": "2026-12-20",
   "slots": [
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
-        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+        "title": "[슈카월드] 나스닥 급등, AI 서사는 부활하는가 / G20에서 보여준 글로벌 분열 / BBC는 살려야 하는가 / 글로벌 Top3 매출을 기록한 신세계 / 부자들의 절세 방법",
+        "url": "https://www.youtube.com/watch?v=JegD6xIB1JY",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "WEfJhskBwx0",
-        "thumb": "https://i.ytimg.com/vi/WEfJhskBwx0/mqdefault.jpg",
+        "video_id": "JegD6xIB1JY",
+        "thumb": "https://i.ytimg.com/vi/JegD6xIB1JY/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-18",
-        "time": "19:17",
-        "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17"
+        "date": "2026-12-20",
+        "time": "20:22",
+        "published_iso": "2026-12-20T20:22:07+09:00",
+        "time_label": "오늘 20:22"
       }
     },
     {
@@ -286,6 +286,20 @@
     ],
     "syuka": [
       {
+        "title": "[슈카월드] 나스닥 급등, AI 서사는 부활하는가 / G20에서 보여준 글로벌 분열 / BBC는 살려야 하는가 / 글로벌 Top3 매출을 기록한 신세계 / 부자들의 절세 방법",
+        "url": "https://www.youtube.com/watch?v=JegD6xIB1JY",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "JegD6xIB1JY",
+        "thumb": "https://i.ytimg.com/vi/JegD6xIB1JY/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-20",
+        "time": "20:22",
+        "published_iso": "2026-12-20T20:22:07+09:00",
+        "time_label": "오늘 20:22"
+      },
+      {
         "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
         "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
@@ -354,20 +368,6 @@
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
         "time_label": "12/14(월) 18:23"
-      },
-      {
-        "title": "확실하게 망한 것 같은 글로벌 조별과제",
-        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "rf4jGjNm0H8",
-        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-12",
-        "time": "20:38",
-        "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38"
       }
     ],
     "hankyung": [
