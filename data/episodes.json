@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:04:24+00:00",
-  "generated_at_kst": "2026-12-20 13:04 KST",
+  "generated_at": "2026-12-20T09:57:41+00:00",
+  "generated_at_kst": "2026-12-20 18:57 KST",
   "today_kst": "2026-12-20",
   "slots": [
     {
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:48:14",
+        "date": "2026-12-19",
+        "time": "22:00",
+        "published_iso": "2026-12-19T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -26,28 +48,6 @@
       }
     },
     {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:48:04",
-        "date": "2026-12-17",
-        "time": "22:00",
-        "published_iso": "2026-12-17T22:00:00+09:00",
-        "time_label": "12/17(목) 22:00"
-      }
-    },
-    {
       "id": "3protv",
       "channel": "삼프로TV",
       "badge": "오늘 1편",
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
-        "url": "https://www.youtube.com/watch?v=PXyGknur4tc",
+        "title": "종교인은 정치 얘기하면 안 되나요? 우리가 오해한 ‘정교분리’ | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
+        "url": "https://www.youtube.com/watch?v=lWMK10yBxRw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PXyGknur4tc",
-        "thumb": "https://i.ytimg.com/vi/PXyGknur4tc/mqdefault.jpg",
+        "video_id": "lWMK10yBxRw",
+        "thumb": "https://i.ytimg.com/vi/lWMK10yBxRw/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-20",
-        "time": "11:00",
-        "published_iso": "2026-12-20T11:00:29+09:00",
-        "time_label": "오늘 11:00"
+        "time": "15:00",
+        "published_iso": "2026-12-20T15:00:12+09:00",
+        "time_label": "오늘 15:00"
       }
     },
     {
@@ -119,6 +119,19 @@
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:48:14",
+        "date": "2026-12-19",
+        "time": "22:00",
+        "published_iso": "2026-12-19T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
       {
         "title": "[플러스] 12/18(금) 네타냐후 실각 이스라엘 전환점? - 성일광 교수 (서강대)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261218.mp3",
@@ -183,22 +196,23 @@
         "time": "22:00",
         "published_iso": "2026-12-17T22:00:00+09:00",
         "time_label": "12/17(목) 22:00"
-      },
-      {
-        "title": "[손경제] 12/17(목) 미중 무역 휴전 시한 임박｜테크노 달러｜AI 콘텐츠의 역설",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261217.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261217.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:44",
-        "date": "2026-12-17",
-        "time": "08:30",
-        "published_iso": "2026-12-17T08:30:00+09:00",
-        "time_label": "12/17(목) 08:30"
       }
     ],
     "3protv": [
+      {
+        "title": "종교인은 정치 얘기하면 안 되나요? 우리가 오해한 ‘정교분리’ | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
+        "url": "https://www.youtube.com/watch?v=lWMK10yBxRw",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "lWMK10yBxRw",
+        "thumb": "https://i.ytimg.com/vi/lWMK10yBxRw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-20",
+        "time": "15:00",
+        "published_iso": "2026-12-20T15:00:12+09:00",
+        "time_label": "오늘 15:00"
+      },
       {
         "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
         "url": "https://www.youtube.com/watch?v=PXyGknur4tc",
@@ -268,20 +282,6 @@
         "time": "08:00",
         "published_iso": "2026-12-19T08:00:25+09:00",
         "time_label": "어제 08:00"
-      },
-      {
-        "title": "반도체 vs 바이오, 월요일 장이 승부처인 이유ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=hkrXrn0y8mM",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "hkrXrn0y8mM",
-        "thumb": "https://i.ytimg.com/vi/hkrXrn0y8mM/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "21:00",
-        "published_iso": "2026-12-18T21:00:09+09:00",
-        "time_label": "12/18(금) 21:00"
       }
     ],
     "syuka": [
