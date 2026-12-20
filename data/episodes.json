@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:59:12+00:00",
-  "generated_at_kst": "2026-12-20 08:59 KST",
+  "generated_at": "2026-12-20T04:04:24+00:00",
+  "generated_at_kst": "2026-12-20 13:04 KST",
   "today_kst": "2026-12-20",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "시장은 반도체를 완전히 잘못 보고 있습니다 | 이형수 HSL파트너스 대표 [주말인터뷰]",
-        "url": "https://www.youtube.com/watch?v=rlcJfkKNHX0",
+        "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
+        "url": "https://www.youtube.com/watch?v=PXyGknur4tc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "rlcJfkKNHX0",
-        "thumb": "https://i.ytimg.com/vi/rlcJfkKNHX0/mqdefault.jpg",
+        "video_id": "PXyGknur4tc",
+        "thumb": "https://i.ytimg.com/vi/PXyGknur4tc/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-20",
-        "time": "08:00",
-        "published_iso": "2026-12-20T08:00:15+09:00",
-        "time_label": "오늘 08:00"
+        "time": "11:00",
+        "published_iso": "2026-12-20T11:00:29+09:00",
+        "time_label": "오늘 11:00"
       }
     },
     {
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
+        "url": "https://www.youtube.com/watch?v=PXyGknur4tc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "PXyGknur4tc",
+        "thumb": "https://i.ytimg.com/vi/PXyGknur4tc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-20",
+        "time": "11:00",
+        "published_iso": "2026-12-20T11:00:29+09:00",
+        "time_label": "오늘 11:00"
+      },
+      {
         "title": "시장은 반도체를 완전히 잘못 보고 있습니다 | 이형수 HSL파트너스 대표 [주말인터뷰]",
         "url": "https://www.youtube.com/watch?v=rlcJfkKNHX0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -268,20 +282,6 @@
         "time": "21:00",
         "published_iso": "2026-12-18T21:00:09+09:00",
         "time_label": "12/18(금) 21:00"
-      },
-      {
-        "title": "반도체 가격 2분기 하락 경고? 에이전트 AI가 만들어낼 진짜 수요를 보셔야 합니다ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=XQ-JzIDiAQg",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "XQ-JzIDiAQg",
-        "thumb": "https://i.ytimg.com/vi/XQ-JzIDiAQg/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-18",
-        "time": "20:00",
-        "published_iso": "2026-12-18T20:00:24+09:00",
-        "time_label": "12/18(금) 20:00"
       }
     ],
     "syuka": [
