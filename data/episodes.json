@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T10:21:33+00:00",
-  "generated_at_kst": "2026-12-21 19:21 KST",
+  "generated_at": "2026-12-21T13:37:01+00:00",
+  "generated_at_kst": "2026-12-21 22:37 KST",
   "today_kst": "2026-12-21",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "외국인 12거래일 연속 순매도에도 코스피 2.7% 상승…낮아진 기술주 밸류에이션과 연말 증시 전망ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=rma0EIS4Ymw",
+        "title": "삼성전자 배당 받고 팔까? “지금 살 거 없다” 1월 중순 전 현금 50% 준비ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=jtdV3tubDyk",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "rma0EIS4Ymw",
-        "thumb": "https://i.ytimg.com/vi/rma0EIS4Ymw/mqdefault.jpg",
+        "video_id": "jtdV3tubDyk",
+        "thumb": "https://i.ytimg.com/vi/jtdV3tubDyk/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-21",
-        "time": "19:16",
-        "published_iso": "2026-12-21T19:16:03+09:00",
-        "time_label": "오늘 19:16"
+        "time": "21:00",
+        "published_iso": "2026-12-21T21:00:18+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
-        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+        "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+        "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "WEfJhskBwx0",
-        "thumb": "https://i.ytimg.com/vi/WEfJhskBwx0/mqdefault.jpg",
+        "video_id": "o_G3QC34UQw",
+        "thumb": "https://i.ytimg.com/vi/o_G3QC34UQw/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-18",
-        "time": "19:17",
-        "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17"
+        "date": "2026-12-21",
+        "time": "20:50",
+        "published_iso": "2026-12-21T20:50:06+09:00",
+        "time_label": "오늘 20:50"
       }
     },
     {
@@ -200,7 +200,35 @@
     ],
     "3protv": [
       {
-        "title": "외국인 12거래일 연속 순매도에도 코스피 2.7% 상승…낮아진 기술주 밸류에이션과 연말 증시 전망ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+        "title": "삼성전자 배당 받고 팔까? “지금 살 거 없다” 1월 중순 전 현금 50% 준비ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=jtdV3tubDyk",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "jtdV3tubDyk",
+        "thumb": "https://i.ytimg.com/vi/jtdV3tubDyk/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "21:00",
+        "published_iso": "2026-12-21T21:00:18+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "\"연준이 찐 매파가 아니다\" 미국 2년물 국채금리·기준금리 교차점과 1월 FOMC 이후 시나리오ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=eM8Up-V7-jY",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "eM8Up-V7-jY",
+        "thumb": "https://i.ytimg.com/vi/eM8Up-V7-jY/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "20:00",
+        "published_iso": "2026-12-21T20:00:30+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
+        "title": "[26.12.21 오후 방송 전체보기] 반도체부터 자동차까지 신바람, 올 연말 산타랠리의 조건은?",
         "url": "https://www.youtube.com/watch?v=rma0EIS4Ymw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "rma0EIS4Ymw",
@@ -254,37 +282,23 @@
         "time": "15:54",
         "published_iso": "2026-12-21T15:54:20+09:00",
         "time_label": "오늘 15:54"
-      },
-      {
-        "title": "뉴욕 증시가 오르면 한국도 오를까? 외국인 자금이 움직이는 이유 | 문서진 시너지인사이트랩 대표 [더블 체크]",
-        "url": "https://www.youtube.com/shorts/Fizhj4_elY4",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Fizhj4_elY4",
-        "thumb": "https://i.ytimg.com/vi/Fizhj4_elY4/mqdefault.jpg",
-        "is_short": true,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "15:16",
-        "published_iso": "2026-12-21T15:16:55+09:00",
-        "time_label": "오늘 15:16"
-      },
-      {
-        "title": "거대한 반도체 대신 좁지만 확실한 '이곳'…돈 버는 AI 틈새 수혜주 총정리ㅣ권다영, 유영화 KB증권 PRIME CLUB 차장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=7QEu8cuShm0",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "7QEu8cuShm0",
-        "thumb": "https://i.ytimg.com/vi/7QEu8cuShm0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "15:09",
-        "published_iso": "2026-12-21T15:09:39+09:00",
-        "time_label": "오늘 15:09"
       }
     ],
     "syuka": [
+      {
+        "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+        "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "o_G3QC34UQw",
+        "thumb": "https://i.ytimg.com/vi/o_G3QC34UQw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-21",
+        "time": "20:50",
+        "published_iso": "2026-12-21T20:50:06+09:00",
+        "time_label": "오늘 20:50"
+      },
       {
         "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
         "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
@@ -354,20 +368,6 @@
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
         "time_label": "12/14(월) 18:23"
-      },
-      {
-        "title": "확실하게 망한 것 같은 글로벌 조별과제",
-        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "rf4jGjNm0H8",
-        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-12",
-        "time": "20:38",
-        "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38"
       }
     ],
     "hankyung": [
