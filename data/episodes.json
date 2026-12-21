@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T00:15:44+00:00",
-  "generated_at_kst": "2026-12-21 09:15 KST",
+  "generated_at": "2026-12-21T04:21:27+00:00",
+  "generated_at_kst": "2026-12-21 13:21 KST",
   "today_kst": "2026-12-21",
   "slots": [
     {
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:55",
+        "date": "2026-12-21",
+        "time": "08:30",
+        "published_iso": "2026-12-21T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -23,28 +45,6 @@
         "time": "22:00",
         "published_iso": "2026-12-20T22:00:00+09:00",
         "time_label": "어제 22:00"
-      }
-    },
-    {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:48:14",
-        "date": "2026-12-19",
-        "time": "22:00",
-        "published_iso": "2026-12-19T22:00:00+09:00",
-        "time_label": "12/19(토) 22:00"
       }
     },
     {
@@ -67,7 +67,8 @@
         "date": "2026-12-21",
         "time": "08:27",
         "published_iso": "2026-12-21T08:27:01+09:00",
-        "time_label": "오늘 08:27"
+        "time_label": "오늘 08:27",
+        "stale": true
       }
     },
     {
@@ -90,7 +91,8 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17"
+        "time_label": "12/18(금) 19:17",
+        "stale": true
       }
     },
     {
@@ -119,6 +121,19 @@
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:55",
+        "date": "2026-12-21",
+        "time": "08:30",
+        "published_iso": "2026-12-21T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
       {
         "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
@@ -183,19 +198,6 @@
         "time": "20:00",
         "published_iso": "2026-12-18T20:00:00+09:00",
         "time_label": "12/18(금) 20:00"
-      },
-      {
-        "title": "[손경제] 12/18(금) 원전 공론화｜AI칩 품귀｜보험사 해약환급금 준비금",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261218.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:46",
-        "date": "2026-12-18",
-        "time": "08:30",
-        "published_iso": "2026-12-18T08:30:00+09:00",
-        "time_label": "12/18(금) 08:30"
       }
     ],
     "3protv": [
@@ -211,7 +213,8 @@
         "date": "2026-12-21",
         "time": "08:27",
         "published_iso": "2026-12-21T08:27:01+09:00",
-        "time_label": "오늘 08:27"
+        "time_label": "오늘 08:27",
+        "stale": true
       },
       {
         "title": "AI 투자 2차 사이클 시작된다…짓는 기업에서 쓰는 기업으로, 2027년 주도주 바뀔까? | 여도은,성상현 ABP자산운용 전무 [글로벌 인터뷰]",
@@ -225,7 +228,8 @@
         "date": "2026-12-21",
         "time": "08:04",
         "published_iso": "2026-12-21T08:04:30+09:00",
-        "time_label": "오늘 08:04"
+        "time_label": "오늘 08:04",
+        "stale": true
       },
       {
         "title": "S&P500, 2025년 4월 이후 3일간 최대 상승 6%↑...앤트로픽, 나스닥100 편입 기대감에 13%↑ | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
@@ -239,7 +243,8 @@
         "date": "2026-12-21",
         "time": "07:14",
         "published_iso": "2026-12-21T07:14:57+09:00",
-        "time_label": "오늘 07:14"
+        "time_label": "오늘 07:14",
+        "stale": true
       },
       {
         "title": "[12월 21일 개장시황] 빈센트, 정프로, 문서진, 김열매, 편다송, 권택중 [더블 밸류업]",
@@ -253,7 +258,8 @@
         "date": "2026-12-21",
         "time": "05:30",
         "published_iso": "2026-12-21T05:30:19+09:00",
-        "time_label": "오늘 05:30"
+        "time_label": "오늘 05:30",
+        "stale": true
       },
       {
         "title": "종교인은 정치 얘기하면 안 되나요? 우리가 오해한 ‘정교분리’ | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
@@ -267,7 +273,8 @@
         "date": "2026-12-20",
         "time": "15:00",
         "published_iso": "2026-12-20T15:00:12+09:00",
-        "time_label": "어제 15:00"
+        "time_label": "어제 15:00",
+        "stale": true
       },
       {
         "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
@@ -281,7 +288,8 @@
         "date": "2026-12-20",
         "time": "11:00",
         "published_iso": "2026-12-20T11:00:29+09:00",
-        "time_label": "어제 11:00"
+        "time_label": "어제 11:00",
+        "stale": true
       }
     ],
     "syuka": [
@@ -297,7 +305,8 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17"
+        "time_label": "12/18(금) 19:17",
+        "stale": true
       },
       {
         "title": "AI 안경은 돌파구가 될 수 있을까?",
@@ -311,7 +320,8 @@
         "date": "2026-12-17",
         "time": "19:26",
         "published_iso": "2026-12-17T19:26:51+09:00",
-        "time_label": "12/17(목) 19:26"
+        "time_label": "12/17(목) 19:26",
+        "stale": true
       },
       {
         "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
@@ -325,7 +335,8 @@
         "date": "2026-12-16",
         "time": "20:26",
         "published_iso": "2026-12-16T20:26:04+09:00",
-        "time_label": "12/16(수) 20:26"
+        "time_label": "12/16(수) 20:26",
+        "stale": true
       },
       {
         "title": "19년 권력에서 내려간 네타냐후 전 총리",
@@ -339,7 +350,8 @@
         "date": "2026-12-15",
         "time": "18:05",
         "published_iso": "2026-12-15T18:05:39+09:00",
-        "time_label": "12/15(화) 18:05"
+        "time_label": "12/15(화) 18:05",
+        "stale": true
       },
       {
         "title": "머스크가 K-주식시장에서 배워야 하는 것",
@@ -353,7 +365,8 @@
         "date": "2026-12-14",
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
-        "time_label": "12/14(월) 18:23"
+        "time_label": "12/14(월) 18:23",
+        "stale": true
       },
       {
         "title": "확실하게 망한 것 같은 글로벌 조별과제",
@@ -367,7 +380,8 @@
         "date": "2026-12-12",
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38"
+        "time_label": "12/12(토) 20:38",
+        "stale": true
       }
     ],
     "hankyung": [
@@ -481,9 +495,12 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "ok",
-    "syuka": "ok",
+    "3protv": "failed",
+    "syuka": "failed",
     "hankyung": "ok"
   },
-  "errors": {}
+  "errors": {
+    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
+    "syuka": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg 요청 실패: HTTP Error 503: Service Unavailable"
+  }
 }
