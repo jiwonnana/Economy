@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T13:21:43+00:00",
-  "generated_at_kst": "2026-12-20 22:21 KST",
-  "today_kst": "2026-12-20",
+  "generated_at": "2026-12-21T00:15:44+00:00",
+  "generated_at_kst": "2026-12-21 09:15 KST",
+  "today_kst": "2026-12-21",
   "slots": [
     {
       "id": "hand_today",
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:47:41",
+        "date": "2026-12-20",
+        "time": "22:00",
+        "published_iso": "2026-12-20T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -22,29 +44,7 @@
         "date": "2026-12-19",
         "time": "22:00",
         "published_iso": "2026-12-19T22:00:00+09:00",
-        "time_label": "어제 22:00"
-      }
-    },
-    {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/18(금) 네타냐후 실각 이스라엘 전환점? - 성일광 교수 (서강대)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261218.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261218.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:48:15",
-        "date": "2026-12-18",
-        "time": "22:00",
-        "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "12/18(금) 22:00"
+        "time_label": "12/19(토) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "종교인은 정치 얘기하면 안 되나요? 우리가 오해한 ‘정교분리’ | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
-        "url": "https://www.youtube.com/watch?v=lWMK10yBxRw",
+        "title": "한국·미국 안보 협의는 진전, 역대급 무역흑자는 부담 | 내년 D램 가격 41% 상승 전망…가격 내린다고 하지 않았나? | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=XTtMuqJ4_W0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "lWMK10yBxRw",
-        "thumb": "https://i.ytimg.com/vi/lWMK10yBxRw/mqdefault.jpg",
+        "video_id": "XTtMuqJ4_W0",
+        "thumb": "https://i.ytimg.com/vi/XTtMuqJ4_W0/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-20",
-        "time": "15:00",
-        "published_iso": "2026-12-20T15:00:12+09:00",
-        "time_label": "오늘 15:00"
+        "date": "2026-12-21",
+        "time": "08:27",
+        "published_iso": "2026-12-21T08:27:01+09:00",
+        "time_label": "오늘 08:27"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "[슈카월드] 나스닥 급등, AI 서사는 부활하는가 / G20에서 보여준 글로벌 분열 / BBC는 살려야 하는가 / 글로벌 Top3 매출을 기록한 신세계 / 부자들의 절세 방법",
-        "url": "https://www.youtube.com/watch?v=JegD6xIB1JY",
+        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "JegD6xIB1JY",
-        "thumb": "https://i.ytimg.com/vi/JegD6xIB1JY/mqdefault.jpg",
+        "video_id": "WEfJhskBwx0",
+        "thumb": "https://i.ytimg.com/vi/WEfJhskBwx0/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-20",
-        "time": "20:22",
-        "published_iso": "2026-12-20T20:22:07+09:00",
-        "time_label": "오늘 20:22"
+        "date": "2026-12-18",
+        "time": "19:17",
+        "published_iso": "2026-12-18T19:17:24+09:00",
+        "time_label": "12/18(금) 19:17"
       }
     },
     {
@@ -120,6 +120,19 @@
   "recent": {
     "hand": [
       {
+        "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:47:41",
+        "date": "2026-12-20",
+        "time": "22:00",
+        "published_iso": "2026-12-20T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
+      {
         "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
         "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
@@ -130,7 +143,7 @@
         "date": "2026-12-19",
         "time": "22:00",
         "published_iso": "2026-12-19T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/19(토) 22:00"
       },
       {
         "title": "[플러스] 12/18(금) 네타냐후 실각 이스라엘 전환점? - 성일광 교수 (서강대)",
@@ -183,22 +196,65 @@
         "time": "08:30",
         "published_iso": "2026-12-18T08:30:00+09:00",
         "time_label": "12/18(금) 08:30"
-      },
-      {
-        "title": "[플러스] 12/17(목) 10배 비싸도 팔리는 펫 사료 시장 - 서병수 PB (메리츠 증권）",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261217.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:48:04",
-        "date": "2026-12-17",
-        "time": "22:00",
-        "published_iso": "2026-12-17T22:00:00+09:00",
-        "time_label": "12/17(목) 22:00"
       }
     ],
     "3protv": [
+      {
+        "title": "한국·미국 안보 협의는 진전, 역대급 무역흑자는 부담 | 내년 D램 가격 41% 상승 전망…가격 내린다고 하지 않았나? | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=XTtMuqJ4_W0",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "XTtMuqJ4_W0",
+        "thumb": "https://i.ytimg.com/vi/XTtMuqJ4_W0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "08:27",
+        "published_iso": "2026-12-21T08:27:01+09:00",
+        "time_label": "오늘 08:27"
+      },
+      {
+        "title": "AI 투자 2차 사이클 시작된다…짓는 기업에서 쓰는 기업으로, 2027년 주도주 바뀔까? | 여도은,성상현 ABP자산운용 전무 [글로벌 인터뷰]",
+        "url": "https://www.youtube.com/watch?v=V39zaXTXGWU",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "V39zaXTXGWU",
+        "thumb": "https://i.ytimg.com/vi/V39zaXTXGWU/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "08:04",
+        "published_iso": "2026-12-21T08:04:30+09:00",
+        "time_label": "오늘 08:04"
+      },
+      {
+        "title": "S&P500, 2025년 4월 이후 3일간 최대 상승 6%↑...앤트로픽, 나스닥100 편입 기대감에 13%↑ | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+        "url": "https://www.youtube.com/watch?v=4YLC4b9_K5g",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "4YLC4b9_K5g",
+        "thumb": "https://i.ytimg.com/vi/4YLC4b9_K5g/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "07:14",
+        "published_iso": "2026-12-21T07:14:57+09:00",
+        "time_label": "오늘 07:14"
+      },
+      {
+        "title": "[12월 21일 개장시황] 빈센트, 정프로, 문서진, 김열매, 편다송, 권택중 [더블 밸류업]",
+        "url": "https://www.youtube.com/watch?v=S2tCPfaY9QE",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "S2tCPfaY9QE",
+        "thumb": "https://i.ytimg.com/vi/S2tCPfaY9QE/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "05:30",
+        "published_iso": "2026-12-21T05:30:19+09:00",
+        "time_label": "오늘 05:30"
+      },
       {
         "title": "종교인은 정치 얘기하면 안 되나요? 우리가 오해한 ‘정교분리’ | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
         "url": "https://www.youtube.com/watch?v=lWMK10yBxRw",
@@ -211,7 +267,7 @@
         "date": "2026-12-20",
         "time": "15:00",
         "published_iso": "2026-12-20T15:00:12+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       },
       {
         "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
@@ -225,80 +281,10 @@
         "date": "2026-12-20",
         "time": "11:00",
         "published_iso": "2026-12-20T11:00:29+09:00",
-        "time_label": "오늘 11:00"
-      },
-      {
-        "title": "시장은 반도체를 완전히 잘못 보고 있습니다 | 이형수 HSL파트너스 대표 [주말인터뷰]",
-        "url": "https://www.youtube.com/watch?v=rlcJfkKNHX0",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "rlcJfkKNHX0",
-        "thumb": "https://i.ytimg.com/vi/rlcJfkKNHX0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-20",
-        "time": "08:00",
-        "published_iso": "2026-12-20T08:00:15+09:00",
-        "time_label": "오늘 08:00"
-      },
-      {
-        "title": "왜 신과 인간은 '산'에서 만났을까? 수백 년을 관통하는 성경의 비밀 | 주원준 한님성서연구소 수석연구원 [에인션트]",
-        "url": "https://www.youtube.com/watch?v=PPXBYcj0cmg",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PPXBYcj0cmg",
-        "thumb": "https://i.ytimg.com/vi/PPXBYcj0cmg/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-19",
-        "time": "15:00",
-        "published_iso": "2026-12-19T15:00:08+09:00",
-        "time_label": "어제 15:00"
-      },
-      {
-        "title": "손절한 주식, 더 비싸게 다시 사라고? 연기금 투자자가 말하는 매매 원칙 | 김정남 전 상무 [신과대화]",
-        "url": "https://www.youtube.com/watch?v=E7PuRrpHg9Y",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "E7PuRrpHg9Y",
-        "thumb": "https://i.ytimg.com/vi/E7PuRrpHg9Y/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-19",
-        "time": "11:00",
-        "published_iso": "2026-12-19T11:00:08+09:00",
         "time_label": "어제 11:00"
-      },
-      {
-        "title": "산타랠리, 지금 올라타도 될까? 진짜 매수 기회는 ‘보릿고개’ 지나고 온다 | 장우진 금시공 대표 [주말인터뷰]",
-        "url": "https://www.youtube.com/watch?v=vQ3czOJ09bA",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "vQ3czOJ09bA",
-        "thumb": "https://i.ytimg.com/vi/vQ3czOJ09bA/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-19",
-        "time": "08:00",
-        "published_iso": "2026-12-19T08:00:25+09:00",
-        "time_label": "어제 08:00"
       }
     ],
     "syuka": [
-      {
-        "title": "[슈카월드] 나스닥 급등, AI 서사는 부활하는가 / G20에서 보여준 글로벌 분열 / BBC는 살려야 하는가 / 글로벌 Top3 매출을 기록한 신세계 / 부자들의 절세 방법",
-        "url": "https://www.youtube.com/watch?v=JegD6xIB1JY",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "JegD6xIB1JY",
-        "thumb": "https://i.ytimg.com/vi/JegD6xIB1JY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-20",
-        "time": "20:22",
-        "published_iso": "2026-12-20T20:22:07+09:00",
-        "time_label": "오늘 20:22"
-      },
       {
         "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
         "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
@@ -368,6 +354,20 @@
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
         "time_label": "12/14(월) 18:23"
+      },
+      {
+        "title": "확실하게 망한 것 같은 글로벌 조별과제",
+        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "rf4jGjNm0H8",
+        "thumb": "https://i.ytimg.com/vi/rf4jGjNm0H8/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-12",
+        "time": "20:38",
+        "published_iso": "2026-12-12T20:38:50+09:00",
+        "time_label": "12/12(토) 20:38"
       }
     ],
     "hankyung": [
