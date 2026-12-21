@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T04:21:27+00:00",
-  "generated_at_kst": "2026-12-21 13:21 KST",
+  "generated_at": "2026-12-21T10:21:33+00:00",
+  "generated_at_kst": "2026-12-21 19:21 KST",
   "today_kst": "2026-12-21",
   "slots": [
     {
@@ -56,19 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "한국·미국 안보 협의는 진전, 역대급 무역흑자는 부담 | 내년 D램 가격 41% 상승 전망…가격 내린다고 하지 않았나? | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=XTtMuqJ4_W0",
+        "title": "외국인 12거래일 연속 순매도에도 코스피 2.7% 상승…낮아진 기술주 밸류에이션과 연말 증시 전망ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=rma0EIS4Ymw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "XTtMuqJ4_W0",
-        "thumb": "https://i.ytimg.com/vi/XTtMuqJ4_W0/mqdefault.jpg",
+        "video_id": "rma0EIS4Ymw",
+        "thumb": "https://i.ytimg.com/vi/rma0EIS4Ymw/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-21",
-        "time": "08:27",
-        "published_iso": "2026-12-21T08:27:01+09:00",
-        "time_label": "오늘 08:27",
-        "stale": true
+        "time": "19:16",
+        "published_iso": "2026-12-21T19:16:03+09:00",
+        "time_label": "오늘 19:16"
       }
     },
     {
@@ -91,8 +90,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17",
-        "stale": true
+        "time_label": "12/18(금) 19:17"
       }
     },
     {
@@ -202,94 +200,88 @@
     ],
     "3protv": [
       {
-        "title": "한국·미국 안보 협의는 진전, 역대급 무역흑자는 부담 | 내년 D램 가격 41% 상승 전망…가격 내린다고 하지 않았나? | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=XTtMuqJ4_W0",
+        "title": "외국인 12거래일 연속 순매도에도 코스피 2.7% 상승…낮아진 기술주 밸류에이션과 연말 증시 전망ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=rma0EIS4Ymw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "XTtMuqJ4_W0",
-        "thumb": "https://i.ytimg.com/vi/XTtMuqJ4_W0/mqdefault.jpg",
+        "video_id": "rma0EIS4Ymw",
+        "thumb": "https://i.ytimg.com/vi/rma0EIS4Ymw/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-21",
-        "time": "08:27",
-        "published_iso": "2026-12-21T08:27:01+09:00",
-        "time_label": "오늘 08:27",
-        "stale": true
+        "time": "19:16",
+        "published_iso": "2026-12-21T19:16:03+09:00",
+        "time_label": "오늘 19:16"
       },
       {
-        "title": "AI 투자 2차 사이클 시작된다…짓는 기업에서 쓰는 기업으로, 2027년 주도주 바뀔까? | 여도은,성상현 ABP자산운용 전무 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=V39zaXTXGWU",
+        "title": "코스피 5,500선 돌파가 관건…내년 1월 연준의 태도 변화에 주목하는 이유ㅣ홍선애, 박병창 MP파트너스 대표 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=LHqrw3WkD_w",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "V39zaXTXGWU",
-        "thumb": "https://i.ytimg.com/vi/V39zaXTXGWU/mqdefault.jpg",
+        "video_id": "LHqrw3WkD_w",
+        "thumb": "https://i.ytimg.com/vi/LHqrw3WkD_w/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-21",
-        "time": "08:04",
-        "published_iso": "2026-12-21T08:04:30+09:00",
-        "time_label": "오늘 08:04",
-        "stale": true
+        "time": "18:33",
+        "published_iso": "2026-12-21T18:33:45+09:00",
+        "time_label": "오늘 18:33"
       },
       {
-        "title": "S&P500, 2025년 4월 이후 3일간 최대 상승 6%↑...앤트로픽, 나스닥100 편입 기대감에 13%↑ | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=4YLC4b9_K5g",
+        "title": "[12월 21일 마감시황] 현대차 15% 급등·삼성전자 반등…저평가 대형주가 이끄는 코스피, 추가 상승 가능성은?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=l-J7yieSLJ0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "4YLC4b9_K5g",
-        "thumb": "https://i.ytimg.com/vi/4YLC4b9_K5g/mqdefault.jpg",
+        "video_id": "l-J7yieSLJ0",
+        "thumb": "https://i.ytimg.com/vi/l-J7yieSLJ0/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-21",
-        "time": "07:14",
-        "published_iso": "2026-12-21T07:14:57+09:00",
-        "time_label": "오늘 07:14",
-        "stale": true
+        "time": "17:13",
+        "published_iso": "2026-12-21T17:13:41+09:00",
+        "time_label": "오늘 17:13"
       },
       {
-        "title": "[12월 21일 개장시황] 빈센트, 정프로, 문서진, 김열매, 편다송, 권택중 [더블 밸류업]",
-        "url": "https://www.youtube.com/watch?v=S2tCPfaY9QE",
+        "title": "기관 순환매 타고 날아오른 현대차 그룹주, CES 모멘텀 어디까지 유효할까?ㅣ권다영, 이주연 M인베스트먼트 대표 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=j6Y1oTS1RRE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "S2tCPfaY9QE",
-        "thumb": "https://i.ytimg.com/vi/S2tCPfaY9QE/mqdefault.jpg",
+        "video_id": "j6Y1oTS1RRE",
+        "thumb": "https://i.ytimg.com/vi/j6Y1oTS1RRE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-21",
-        "time": "05:30",
-        "published_iso": "2026-12-21T05:30:19+09:00",
-        "time_label": "오늘 05:30",
-        "stale": true
+        "time": "15:54",
+        "published_iso": "2026-12-21T15:54:20+09:00",
+        "time_label": "오늘 15:54"
       },
       {
-        "title": "종교인은 정치 얘기하면 안 되나요? 우리가 오해한 ‘정교분리’ | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
-        "url": "https://www.youtube.com/watch?v=lWMK10yBxRw",
+        "title": "뉴욕 증시가 오르면 한국도 오를까? 외국인 자금이 움직이는 이유 | 문서진 시너지인사이트랩 대표 [더블 체크]",
+        "url": "https://www.youtube.com/shorts/Fizhj4_elY4",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "lWMK10yBxRw",
-        "thumb": "https://i.ytimg.com/vi/lWMK10yBxRw/mqdefault.jpg",
+        "video_id": "Fizhj4_elY4",
+        "thumb": "https://i.ytimg.com/vi/Fizhj4_elY4/mqdefault.jpg",
+        "is_short": true,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-21",
+        "time": "15:16",
+        "published_iso": "2026-12-21T15:16:55+09:00",
+        "time_label": "오늘 15:16"
+      },
+      {
+        "title": "거대한 반도체 대신 좁지만 확실한 '이곳'…돈 버는 AI 틈새 수혜주 총정리ㅣ권다영, 유영화 KB증권 PRIME CLUB 차장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=7QEu8cuShm0",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "7QEu8cuShm0",
+        "thumb": "https://i.ytimg.com/vi/7QEu8cuShm0/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-20",
-        "time": "15:00",
-        "published_iso": "2026-12-20T15:00:12+09:00",
-        "time_label": "어제 15:00",
-        "stale": true
-      },
-      {
-        "title": "네타냐후 실각, 종전의 결정타가 남았다 | 성일광·박현도 서강대 유로메나연구소 교수 [신과대화]",
-        "url": "https://www.youtube.com/watch?v=PXyGknur4tc",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PXyGknur4tc",
-        "thumb": "https://i.ytimg.com/vi/PXyGknur4tc/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-20",
-        "time": "11:00",
-        "published_iso": "2026-12-20T11:00:29+09:00",
-        "time_label": "어제 11:00",
-        "stale": true
+        "date": "2026-12-21",
+        "time": "15:09",
+        "published_iso": "2026-12-21T15:09:39+09:00",
+        "time_label": "오늘 15:09"
       }
     ],
     "syuka": [
@@ -305,8 +297,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17",
-        "stale": true
+        "time_label": "12/18(금) 19:17"
       },
       {
         "title": "AI 안경은 돌파구가 될 수 있을까?",
@@ -320,8 +311,7 @@
         "date": "2026-12-17",
         "time": "19:26",
         "published_iso": "2026-12-17T19:26:51+09:00",
-        "time_label": "12/17(목) 19:26",
-        "stale": true
+        "time_label": "12/17(목) 19:26"
       },
       {
         "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
@@ -335,8 +325,7 @@
         "date": "2026-12-16",
         "time": "20:26",
         "published_iso": "2026-12-16T20:26:04+09:00",
-        "time_label": "12/16(수) 20:26",
-        "stale": true
+        "time_label": "12/16(수) 20:26"
       },
       {
         "title": "19년 권력에서 내려간 네타냐후 전 총리",
@@ -350,8 +339,7 @@
         "date": "2026-12-15",
         "time": "18:05",
         "published_iso": "2026-12-15T18:05:39+09:00",
-        "time_label": "12/15(화) 18:05",
-        "stale": true
+        "time_label": "12/15(화) 18:05"
       },
       {
         "title": "머스크가 K-주식시장에서 배워야 하는 것",
@@ -365,8 +353,7 @@
         "date": "2026-12-14",
         "time": "18:23",
         "published_iso": "2026-12-14T18:23:13+09:00",
-        "time_label": "12/14(월) 18:23",
-        "stale": true
+        "time_label": "12/14(월) 18:23"
       },
       {
         "title": "확실하게 망한 것 같은 글로벌 조별과제",
@@ -380,8 +367,7 @@
         "date": "2026-12-12",
         "time": "20:38",
         "published_iso": "2026-12-12T20:38:50+09:00",
-        "time_label": "12/12(토) 20:38",
-        "stale": true
+        "time_label": "12/12(토) 20:38"
       }
     ],
     "hankyung": [
@@ -495,12 +481,9 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "failed",
-    "syuka": "failed",
+    "3protv": "ok",
+    "syuka": "ok",
     "hankyung": "ok"
   },
-  "errors": {
-    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
-    "syuka": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg 요청 실패: HTTP Error 503: Service Unavailable"
-  }
+  "errors": {}
 }
