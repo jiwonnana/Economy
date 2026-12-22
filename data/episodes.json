@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T10:14:15+00:00",
-  "generated_at_kst": "2026-12-22 19:14 KST",
+  "generated_at": "2026-12-22T13:33:47+00:00",
+  "generated_at_kst": "2026-12-22 22:33 KST",
   "today_kst": "2026-12-22",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "[26.12.22 오후 방송 전체보기] 돌아오지 않는 외국인·타격 받은 반도체, 산타 vs 사탄...시장의 운명은?",
-        "url": "https://www.youtube.com/watch?v=SXWWVdm-bHo",
+        "title": "외국인 매도세 정점 지났나? 연말·연초 반도체 투자 전략 총정리ㅣ서수진, 이지환 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=k5rqC3WwgTw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "SXWWVdm-bHo",
-        "thumb": "https://i.ytimg.com/vi/SXWWVdm-bHo/mqdefault.jpg",
+        "video_id": "k5rqC3WwgTw",
+        "thumb": "https://i.ytimg.com/vi/k5rqC3WwgTw/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-22",
-        "time": "19:09",
-        "published_iso": "2026-12-22T19:09:28+09:00",
-        "time_label": "오늘 19:09"
+        "time": "21:00",
+        "published_iso": "2026-12-22T21:00:37+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -200,6 +200,34 @@
     ],
     "3protv": [
       {
+        "title": "외국인 매도세 정점 지났나? 연말·연초 반도체 투자 전략 총정리ㅣ서수진, 이지환 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=k5rqC3WwgTw",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "k5rqC3WwgTw",
+        "thumb": "https://i.ytimg.com/vi/k5rqC3WwgTw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-22",
+        "time": "21:00",
+        "published_iso": "2026-12-22T21:00:37+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "물린 종목도 괜찮다? 연초 랠리 전, 슬슬 매수해야 하는 이유ㅣ서수진, 황유현 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=Gn8pignq0XI",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "Gn8pignq0XI",
+        "thumb": "https://i.ytimg.com/vi/Gn8pignq0XI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-22",
+        "time": "20:00",
+        "published_iso": "2026-12-22T20:00:15+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
         "title": "[26.12.22 오후 방송 전체보기] 돌아오지 않는 외국인·타격 받은 반도체, 산타 vs 사탄...시장의 운명은?",
         "url": "https://www.youtube.com/watch?v=SXWWVdm-bHo",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -254,34 +282,6 @@
         "time": "15:49",
         "published_iso": "2026-12-22T15:49:07+09:00",
         "time_label": "오늘 15:49"
-      },
-      {
-        "title": "반도체 '억까' 속 내년 상반기 기회는 온다! 연말 수급 공백기, 현금 들고 연초 장세 노리는 투자 전략ㅣ권다영, 하창완 하보노의 주식이야기 대표 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=w3-GWa4-GVo",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "w3-GWa4-GVo",
-        "thumb": "https://i.ytimg.com/vi/w3-GWa4-GVo/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-22",
-        "time": "15:11",
-        "published_iso": "2026-12-22T15:11:06+09:00",
-        "time_label": "오늘 15:11"
-      },
-      {
-        "title": "제품에 대한 고집, 건강기능식품으로 국경을 넘다ㅣ청안오가닉스 [스케일업의 순간]",
-        "url": "https://www.youtube.com/watch?v=CoEpFEKjuuU",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "CoEpFEKjuuU",
-        "thumb": "https://i.ytimg.com/vi/CoEpFEKjuuU/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-22",
-        "time": "14:40",
-        "published_iso": "2026-12-22T14:40:49+09:00",
-        "time_label": "오늘 14:40"
       }
     ],
     "syuka": [
@@ -372,7 +372,21 @@
     ],
     "hankyung": [
       {
-        "title": "AI가 칩까지 설계...삼전닉스 장기계약, 믿어도 되나 | 월가가 본 2028년 메모리 | 빈난새의 빈틈없이마켓",
+        "title": "경제신문 기자도 투자는 어렵다..",
+        "url": "https://www.youtube.com/watch?v=ZmFwy2WjHB8",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "ZmFwy2WjHB8",
+        "thumb": "https://i.ytimg.com/vi/ZmFwy2WjHB8/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-22",
+        "time": "21:00",
+        "published_iso": "2026-12-22T21:00:06+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "AI가 칩까지 설계한다? 삼전닉스 장기계약, 믿어도 될까 | 월가가 본 2028년 메모리 | 빈난새의 빈틈없이마켓",
         "url": "https://www.youtube.com/watch?v=w6X8zCOzPMk",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
         "video_id": "w6X8zCOzPMk",
@@ -381,9 +395,9 @@
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
         "date": "2026-12-22",
-        "time": "17:49",
-        "published_iso": "2026-12-22T17:49:25+09:00",
-        "time_label": "오늘 17:49"
+        "time": "19:26",
+        "published_iso": "2026-12-22T19:26:51+09:00",
+        "time_label": "오늘 19:26"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
@@ -440,20 +454,6 @@
         "time": "18:00",
         "published_iso": "2026-12-14T18:00:39+09:00",
         "time_label": "12/14(월) 18:00"
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=h9BX2zv-d2Y",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "h9BX2zv-d2Y",
-        "thumb": "https://i.ytimg.com/vi/h9BX2zv-d2Y/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-14",
-        "time": "08:38",
-        "published_iso": "2026-12-14T08:38:29+09:00",
-        "time_label": "12/14(월) 08:38"
       }
     ]
   },
