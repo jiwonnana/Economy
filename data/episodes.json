@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:10:56+00:00",
-  "generated_at_kst": "2026-12-22 09:10 KST",
+  "generated_at": "2026-12-22T04:14:42+00:00",
+  "generated_at_kst": "2026-12-22 13:14 KST",
   "today_kst": "2026-12-22",
   "slots": [
     {
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[손경제] 12/22(화) 노동 시장 인력 불균형｜구리·로봇 급락｜소프트뱅크 자금난",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:19",
+        "date": "2026-12-22",
+        "time": "08:30",
+        "published_iso": "2026-12-22T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -23,28 +45,6 @@
         "time": "22:00",
         "published_iso": "2026-12-21T22:00:00+09:00",
         "time_label": "어제 22:00"
-      }
-    },
-    {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261220.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:41",
-        "date": "2026-12-20",
-        "time": "22:00",
-        "published_iso": "2026-12-20T22:00:00+09:00",
-        "time_label": "12/20(일) 22:00"
       }
     },
     {
@@ -67,7 +67,8 @@
         "date": "2026-12-22",
         "time": "08:36",
         "published_iso": "2026-12-22T08:36:34+09:00",
-        "time_label": "오늘 08:36"
+        "time_label": "오늘 08:36",
+        "stale": true
       }
     },
     {
@@ -113,12 +114,26 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "time_label": "12/16(수) 08:42",
+        "stale": true
       }
     }
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[손경제] 12/22(화) 노동 시장 인력 불균형｜구리·로봇 급락｜소프트뱅크 자금난",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261222.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:19",
+        "date": "2026-12-22",
+        "time": "08:30",
+        "published_iso": "2026-12-22T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
       {
         "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
@@ -183,19 +198,6 @@
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
         "time_label": "12/18(금) 22:00"
-      },
-      {
-        "title": "커피타임 - 저는 사회성이 떨어지는 사람입니다",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1220.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1220.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "01:30:50",
-        "date": "2026-12-18",
-        "time": "22:00",
-        "published_iso": "2026-12-18T22:00:00+09:00",
-        "time_label": "12/18(금) 22:00"
       }
     ],
     "3protv": [
@@ -211,7 +213,8 @@
         "date": "2026-12-22",
         "time": "08:36",
         "published_iso": "2026-12-22T08:36:34+09:00",
-        "time_label": "오늘 08:36"
+        "time_label": "오늘 08:36",
+        "stale": true
       },
       {
         "title": "산타랠리 이후가 더 중요하다…내년 증시, 유동성 개선에 주목해야 하는 이유 | 여도은, 한상희 한화투자증권 리서치센터 센터장 [글로벌 인터뷰]",
@@ -225,7 +228,8 @@
         "date": "2026-12-22",
         "time": "08:04",
         "published_iso": "2026-12-22T08:04:56+09:00",
-        "time_label": "오늘 08:04"
+        "time_label": "오늘 08:04",
+        "stale": true
       },
       {
         "title": "나스닥, 산타랠리 기대에 4일 연속 상승…알파벳, 팔란티어, 클라우드플레어 등 강세 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
@@ -239,7 +243,8 @@
         "date": "2026-12-22",
         "time": "07:07",
         "published_iso": "2026-12-22T07:07:36+09:00",
-        "time_label": "오늘 07:07"
+        "time_label": "오늘 07:07",
+        "stale": true
       },
       {
         "title": "[12월 22일 개장시황] 빈센트, 정프로, 문서진, 김경환, 편다송, 손수연 [더블 밸류업]",
@@ -253,7 +258,8 @@
         "date": "2026-12-22",
         "time": "05:35",
         "published_iso": "2026-12-22T05:35:49+09:00",
-        "time_label": "오늘 05:35"
+        "time_label": "오늘 05:35",
+        "stale": true
       },
       {
         "title": "삼성전자 배당 받고 팔까? “지금 살 거 없다” 1월 중순 전 현금 50% 준비ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
@@ -267,7 +273,8 @@
         "date": "2026-12-21",
         "time": "21:00",
         "published_iso": "2026-12-21T21:00:18+09:00",
-        "time_label": "어제 21:00"
+        "time_label": "어제 21:00",
+        "stale": true
       },
       {
         "title": "\"연준이 찐 매파가 아니다\" 미국 2년물 국채금리·기준금리 교차점과 1월 FOMC 이후 시나리오ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
@@ -281,7 +288,8 @@
         "date": "2026-12-21",
         "time": "20:00",
         "published_iso": "2026-12-21T20:00:30+09:00",
-        "time_label": "어제 20:00"
+        "time_label": "어제 20:00",
+        "stale": true
       }
     ],
     "syuka": [
@@ -383,7 +391,8 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "time_label": "12/16(수) 08:42",
+        "stale": true
       },
       {
         "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
@@ -397,7 +406,8 @@
         "date": "2026-12-15",
         "time": "19:12",
         "published_iso": "2026-12-15T19:12:38+09:00",
-        "time_label": "12/15(화) 19:12"
+        "time_label": "12/15(화) 19:12",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261215🌞#모닝루틴",
@@ -411,7 +421,8 @@
         "date": "2026-12-15",
         "time": "08:37",
         "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "12/15(화) 08:37"
+        "time_label": "12/15(화) 08:37",
+        "stale": true
       },
       {
         "title": "구리선부터 CPO까지, 달라지는 광통신 기술 | ETF언박싱",
@@ -425,7 +436,8 @@
         "date": "2026-12-14",
         "time": "18:00",
         "published_iso": "2026-12-14T18:00:39+09:00",
-        "time_label": "12/14(월) 18:00"
+        "time_label": "12/14(월) 18:00",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261214🌞#모닝루틴",
@@ -439,7 +451,8 @@
         "date": "2026-12-14",
         "time": "08:38",
         "published_iso": "2026-12-14T08:38:29+09:00",
-        "time_label": "12/14(월) 08:38"
+        "time_label": "12/14(월) 08:38",
+        "stale": true
       },
       {
         "title": "기약없는 증안펀드, 5100선 내준 코스피…금리 인상 해일이 밀려온다｜김종학의 증시 종이학",
@@ -453,7 +466,8 @@
         "date": "2026-12-11",
         "time": "17:57",
         "published_iso": "2026-12-11T17:57:18+09:00",
-        "time_label": "12/11(금) 17:57"
+        "time_label": "12/11(금) 17:57",
+        "stale": true
       }
     ]
   },
@@ -481,9 +495,12 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "ok",
+    "3protv": "failed",
     "syuka": "ok",
-    "hankyung": "ok"
+    "hankyung": "failed"
   },
-  "errors": {}
+  "errors": {
+    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
+    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
+  }
 }
