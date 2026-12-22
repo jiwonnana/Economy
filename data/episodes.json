@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T13:37:01+00:00",
-  "generated_at_kst": "2026-12-21 22:37 KST",
-  "today_kst": "2026-12-21",
+  "generated_at": "2026-12-22T00:10:56+00:00",
+  "generated_at_kst": "2026-12-22 09:10 KST",
+  "today_kst": "2026-12-22",
   "slots": [
     {
       "id": "hand_today",
@@ -12,17 +12,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
+        "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:55",
+        "duration": "00:47:25",
         "date": "2026-12-21",
-        "time": "08:30",
-        "published_iso": "2026-12-21T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time": "22:00",
+        "published_iso": "2026-12-21T22:00:00+09:00",
+        "time_label": "어제 22:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-20",
         "time": "22:00",
         "published_iso": "2026-12-20T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/20(일) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "삼성전자 배당 받고 팔까? “지금 살 거 없다” 1월 중순 전 현금 50% 준비ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=jtdV3tubDyk",
+        "title": "미 의회, 대중국 반도체 수출통제법 가결…한국 기업 영향은? | 배터리 소부장 줄도산 공포…호황에 발행한 전환사채 발목 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=VFefBjQciWY",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "jtdV3tubDyk",
-        "thumb": "https://i.ytimg.com/vi/jtdV3tubDyk/mqdefault.jpg",
+        "video_id": "VFefBjQciWY",
+        "thumb": "https://i.ytimg.com/vi/VFefBjQciWY/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "21:00",
-        "published_iso": "2026-12-21T21:00:18+09:00",
-        "time_label": "오늘 21:00"
+        "date": "2026-12-22",
+        "time": "08:36",
+        "published_iso": "2026-12-22T08:36:34+09:00",
+        "time_label": "오늘 08:36"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-21",
         "time": "20:50",
         "published_iso": "2026-12-21T20:50:06+09:00",
-        "time_label": "오늘 20:50"
+        "time_label": "어제 20:50"
       }
     },
     {
@@ -120,6 +120,19 @@
   "recent": {
     "hand": [
       {
+        "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:47:25",
+        "date": "2026-12-21",
+        "time": "22:00",
+        "published_iso": "2026-12-21T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
+      {
         "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
         "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
@@ -130,7 +143,7 @@
         "date": "2026-12-21",
         "time": "08:30",
         "published_iso": "2026-12-21T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/20(일) 한정선 논란과 한국 F&B 시장 - 유정수 대표 (글로우 서울)",
@@ -143,7 +156,7 @@
         "date": "2026-12-20",
         "time": "22:00",
         "published_iso": "2026-12-20T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/20(일) 22:00"
       },
       {
         "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
@@ -183,22 +196,65 @@
         "time": "22:00",
         "published_iso": "2026-12-18T22:00:00+09:00",
         "time_label": "12/18(금) 22:00"
-      },
-      {
-        "title": "협찬인가 - 벌써 3번째지만 안경 팔러 온 거 아닙니다",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/sponsorship_brizm.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/sponsorship_brizm.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "01:21:00",
-        "date": "2026-12-18",
-        "time": "20:00",
-        "published_iso": "2026-12-18T20:00:00+09:00",
-        "time_label": "12/18(금) 20:00"
       }
     ],
     "3protv": [
+      {
+        "title": "미 의회, 대중국 반도체 수출통제법 가결…한국 기업 영향은? | 배터리 소부장 줄도산 공포…호황에 발행한 전환사채 발목 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=VFefBjQciWY",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "VFefBjQciWY",
+        "thumb": "https://i.ytimg.com/vi/VFefBjQciWY/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-22",
+        "time": "08:36",
+        "published_iso": "2026-12-22T08:36:34+09:00",
+        "time_label": "오늘 08:36"
+      },
+      {
+        "title": "산타랠리 이후가 더 중요하다…내년 증시, 유동성 개선에 주목해야 하는 이유 | 여도은, 한상희 한화투자증권 리서치센터 센터장 [글로벌 인터뷰]",
+        "url": "https://www.youtube.com/watch?v=qT68hBoq49c",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "qT68hBoq49c",
+        "thumb": "https://i.ytimg.com/vi/qT68hBoq49c/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-22",
+        "time": "08:04",
+        "published_iso": "2026-12-22T08:04:56+09:00",
+        "time_label": "오늘 08:04"
+      },
+      {
+        "title": "나스닥, 산타랠리 기대에 4일 연속 상승…알파벳, 팔란티어, 클라우드플레어 등 강세 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+        "url": "https://www.youtube.com/watch?v=iJjXoUIvHSQ",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "iJjXoUIvHSQ",
+        "thumb": "https://i.ytimg.com/vi/iJjXoUIvHSQ/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-22",
+        "time": "07:07",
+        "published_iso": "2026-12-22T07:07:36+09:00",
+        "time_label": "오늘 07:07"
+      },
+      {
+        "title": "[12월 22일 개장시황] 빈센트, 정프로, 문서진, 김경환, 편다송, 손수연 [더블 밸류업]",
+        "url": "https://www.youtube.com/watch?v=gXGpylZ0ufc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "gXGpylZ0ufc",
+        "thumb": "https://i.ytimg.com/vi/gXGpylZ0ufc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-22",
+        "time": "05:35",
+        "published_iso": "2026-12-22T05:35:49+09:00",
+        "time_label": "오늘 05:35"
+      },
       {
         "title": "삼성전자 배당 받고 팔까? “지금 살 거 없다” 1월 중순 전 현금 50% 준비ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
         "url": "https://www.youtube.com/watch?v=jtdV3tubDyk",
@@ -211,7 +267,7 @@
         "date": "2026-12-21",
         "time": "21:00",
         "published_iso": "2026-12-21T21:00:18+09:00",
-        "time_label": "오늘 21:00"
+        "time_label": "어제 21:00"
       },
       {
         "title": "\"연준이 찐 매파가 아니다\" 미국 2년물 국채금리·기준금리 교차점과 1월 FOMC 이후 시나리오ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
@@ -225,63 +281,7 @@
         "date": "2026-12-21",
         "time": "20:00",
         "published_iso": "2026-12-21T20:00:30+09:00",
-        "time_label": "오늘 20:00"
-      },
-      {
-        "title": "[26.12.21 오후 방송 전체보기] 반도체부터 자동차까지 신바람, 올 연말 산타랠리의 조건은?",
-        "url": "https://www.youtube.com/watch?v=rma0EIS4Ymw",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "rma0EIS4Ymw",
-        "thumb": "https://i.ytimg.com/vi/rma0EIS4Ymw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "19:16",
-        "published_iso": "2026-12-21T19:16:03+09:00",
-        "time_label": "오늘 19:16"
-      },
-      {
-        "title": "코스피 5,500선 돌파가 관건…내년 1월 연준의 태도 변화에 주목하는 이유ㅣ홍선애, 박병창 MP파트너스 대표 [여의도 인사이트]",
-        "url": "https://www.youtube.com/watch?v=LHqrw3WkD_w",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "LHqrw3WkD_w",
-        "thumb": "https://i.ytimg.com/vi/LHqrw3WkD_w/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "18:33",
-        "published_iso": "2026-12-21T18:33:45+09:00",
-        "time_label": "오늘 18:33"
-      },
-      {
-        "title": "[12월 21일 마감시황] 현대차 15% 급등·삼성전자 반등…저평가 대형주가 이끄는 코스피, 추가 상승 가능성은?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-        "url": "https://www.youtube.com/watch?v=l-J7yieSLJ0",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "l-J7yieSLJ0",
-        "thumb": "https://i.ytimg.com/vi/l-J7yieSLJ0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "17:13",
-        "published_iso": "2026-12-21T17:13:41+09:00",
-        "time_label": "오늘 17:13"
-      },
-      {
-        "title": "기관 순환매 타고 날아오른 현대차 그룹주, CES 모멘텀 어디까지 유효할까?ㅣ권다영, 이주연 M인베스트먼트 대표 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=j6Y1oTS1RRE",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "j6Y1oTS1RRE",
-        "thumb": "https://i.ytimg.com/vi/j6Y1oTS1RRE/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-21",
-        "time": "15:54",
-        "published_iso": "2026-12-21T15:54:20+09:00",
-        "time_label": "오늘 15:54"
+        "time_label": "어제 20:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-21",
         "time": "20:50",
         "published_iso": "2026-12-21T20:50:06+09:00",
-        "time_label": "오늘 20:50"
+        "time_label": "어제 20:50"
       },
       {
         "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
