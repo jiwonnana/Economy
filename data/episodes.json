@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T00:10:26+00:00",
-  "generated_at_kst": "2026-12-23 09:10 KST",
+  "generated_at": "2026-12-23T04:16:21+00:00",
+  "generated_at_kst": "2026-12-23 13:16 KST",
   "today_kst": "2026-12-23",
   "slots": [
     {
@@ -9,6 +9,28 @@
       "badge": "오늘 방송",
       "tag": "MBC 라디오",
       "accent": "navy",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:44",
+        "date": "2026-12-23",
+        "time": "08:30",
+        "published_iso": "2026-12-23T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
@@ -26,28 +48,6 @@
       }
     },
     {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:25",
-        "date": "2026-12-21",
-        "time": "22:00",
-        "published_iso": "2026-12-21T22:00:00+09:00",
-        "time_label": "12/21(월) 22:00"
-      }
-    },
-    {
       "id": "3protv",
       "channel": "삼프로TV",
       "badge": "오늘 1편",
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "정부, 내년 3.9% 성장 전망·민생 50조 투입 | 반도체 장비 지금 주문해도 1년…'호남 팹' 전력·용수시설 내년 첫삽 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=PG2XFzLveNA",
+        "title": "4년 사이클론 약화와 금리 변수…내년 크립토 시장 분기점은? | 서동주, 김동환, 김준우 쟁글 대표 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=WHiR3AuK1P8",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PG2XFzLveNA",
-        "thumb": "https://i.ytimg.com/vi/PG2XFzLveNA/mqdefault.jpg",
+        "video_id": "WHiR3AuK1P8",
+        "thumb": "https://i.ytimg.com/vi/WHiR3AuK1P8/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-23",
-        "time": "08:26",
-        "published_iso": "2026-12-23T08:26:05+09:00",
-        "time_label": "오늘 08:26"
+        "time": "12:29",
+        "published_iso": "2026-12-23T12:29:50+09:00",
+        "time_label": "오늘 12:29"
       }
     },
     {
@@ -119,6 +119,19 @@
   ],
   "recent": {
     "hand": [
+      {
+        "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261223.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:44",
+        "date": "2026-12-23",
+        "time": "08:30",
+        "published_iso": "2026-12-23T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
       {
         "title": "[플러스] 12/22(화) 고금리 시대의 투자전략 - 이선엽 AFW파트너스 대표",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
@@ -183,66 +196,39 @@
         "time": "22:00",
         "published_iso": "2026-12-20T22:00:00+09:00",
         "time_label": "12/20(일) 22:00"
-      },
-      {
-        "title": "[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261219.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:48:14",
-        "date": "2026-12-19",
-        "time": "22:00",
-        "published_iso": "2026-12-19T22:00:00+09:00",
-        "time_label": "12/19(토) 22:00"
       }
     ],
     "3protv": [
       {
-        "title": "정부, 내년 3.9% 성장 전망·민생 50조 투입 | 반도체 장비 지금 주문해도 1년…'호남 팹' 전력·용수시설 내년 첫삽 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=PG2XFzLveNA",
+        "title": "4년 사이클론 약화와 금리 변수…내년 크립토 시장 분기점은? | 서동주, 김동환, 김준우 쟁글 대표 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=WHiR3AuK1P8",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PG2XFzLveNA",
-        "thumb": "https://i.ytimg.com/vi/PG2XFzLveNA/mqdefault.jpg",
+        "video_id": "WHiR3AuK1P8",
+        "thumb": "https://i.ytimg.com/vi/WHiR3AuK1P8/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-23",
-        "time": "08:26",
-        "published_iso": "2026-12-23T08:26:05+09:00",
-        "time_label": "오늘 08:26"
+        "time": "12:29",
+        "published_iso": "2026-12-23T12:29:50+09:00",
+        "time_label": "오늘 12:29"
       },
       {
-        "title": "[특집] 2027년 금리 경로와 증시 시나리오! 내년 봄, 시장에 나타날 변화는? | 여도은, 신영증권 김효진 박사 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=2Pjzx5XqhmA",
+        "title": "비트코인·지캐시로 엇갈린 AI의 양자 내성 평가…남은 암호화 쟁점은? | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=UEVEU0uxl90",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "2Pjzx5XqhmA",
-        "thumb": "https://i.ytimg.com/vi/2Pjzx5XqhmA/mqdefault.jpg",
+        "video_id": "UEVEU0uxl90",
+        "thumb": "https://i.ytimg.com/vi/UEVEU0uxl90/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-23",
-        "time": "08:02",
-        "published_iso": "2026-12-23T08:02:29+09:00",
-        "time_label": "오늘 08:02"
+        "time": "12:04",
+        "published_iso": "2026-12-23T12:04:06+09:00",
+        "time_label": "오늘 12:04"
       },
       {
-        "title": "미국 하원, AI 칩 수출 통제법 만장일치 통과...엔비디아, S&P 신용등급 AA- | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=FK9uWL0nWZI",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "FK9uWL0nWZI",
-        "thumb": "https://i.ytimg.com/vi/FK9uWL0nWZI/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-23",
-        "time": "07:05",
-        "published_iso": "2026-12-23T07:05:17+09:00",
-        "time_label": "오늘 07:05"
-      },
-      {
-        "title": "[12월 23일 개장시황] 빈센트, 정프로, 문서진, 이형수, 편다송, 조희진 [더블 밸류업]",
+        "title": "[26.12.23 오전 방송 전체보기] 대중 AI칩 수출통제법 통과에 뉴욕증시 상승랠리 멈춤...S&P, 엔비디아 신용등급 강등",
         "url": "https://www.youtube.com/watch?v=T002yUnTLos",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "T002yUnTLos",
@@ -256,32 +242,46 @@
         "time_label": "오늘 05:30"
       },
       {
-        "title": "외국인 매도세 정점 지났나? 연말·연초 반도체 투자 전략 총정리ㅣ서수진, 이지환 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=k5rqC3WwgTw",
+        "title": "증시를 바꿀 변수는 따로 있다...2027년 주목해야 할 산업의 변화는? | 박지훈 NH투자증권 부장, 황병진 NH투자증권 부장 [아침N투자]",
+        "url": "https://www.youtube.com/watch?v=SgMyW_ijTJY",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "k5rqC3WwgTw",
-        "thumb": "https://i.ytimg.com/vi/k5rqC3WwgTw/mqdefault.jpg",
+        "video_id": "SgMyW_ijTJY",
+        "thumb": "https://i.ytimg.com/vi/SgMyW_ijTJY/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-22",
-        "time": "21:00",
-        "published_iso": "2026-12-22T21:00:37+09:00",
-        "time_label": "어제 21:00"
+        "date": "2026-12-23",
+        "time": "11:37",
+        "published_iso": "2026-12-23T11:37:51+09:00",
+        "time_label": "오늘 11:37"
       },
       {
-        "title": "물린 종목도 괜찮다? 연초 랠리 전, 슬슬 매수해야 하는 이유ㅣ서수진, 황유현 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=Gn8pignq0XI",
+        "title": "이제는 '쓰는 곳'에 몰린다…AI가 낳은 새로운 투자 기회 | 조희진 하나증권 압구정 금융센터 PB [더블 크루]",
+        "url": "https://www.youtube.com/watch?v=s5kmIExioXs",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Gn8pignq0XI",
-        "thumb": "https://i.ytimg.com/vi/Gn8pignq0XI/mqdefault.jpg",
+        "video_id": "s5kmIExioXs",
+        "thumb": "https://i.ytimg.com/vi/s5kmIExioXs/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-22",
-        "time": "20:00",
-        "published_iso": "2026-12-22T20:00:15+09:00",
-        "time_label": "어제 20:00"
+        "date": "2026-12-23",
+        "time": "11:24",
+        "published_iso": "2026-12-23T11:24:11+09:00",
+        "time_label": "오늘 11:24"
+      },
+      {
+        "title": "AI 투자 부담에도 반도체는 성장한다…HBM 2,000억 달러 전망, 내년 반도체 시장 판도 바뀔까? | 이형수 HSL파트너스 대표 [더블 업]",
+        "url": "https://www.youtube.com/watch?v=qo28si7uha8",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "qo28si7uha8",
+        "thumb": "https://i.ytimg.com/vi/qo28si7uha8/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-23",
+        "time": "10:51",
+        "published_iso": "2026-12-23T10:51:15+09:00",
+        "time_label": "오늘 10:51"
       }
     ],
     "syuka": [
