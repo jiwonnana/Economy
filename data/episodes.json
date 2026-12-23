@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:15:37+00:00",
-  "generated_at_kst": "2026-12-23 19:15 KST",
+  "generated_at": "2026-12-23T13:33:33+00:00",
+  "generated_at_kst": "2026-12-23 22:33 KST",
   "today_kst": "2026-12-23",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "[26.12.23 오후 방송 전체보기] 14거래일 만의 외국인 순매수 기대도 잠시, 반도체 규제와 PCE 물가·연말 증시 불확실성 여전...내일 증시 회복 전략은?",
-        "url": "https://www.youtube.com/watch?v=42EvDoGRVBY",
+        "title": "연말 신규 매수는 참으세요! 밀사·그사 절대 금지, 대형주·배당주 위주로 현금 챙길 때ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=4rJTKgtV9MU",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "42EvDoGRVBY",
-        "thumb": "https://i.ytimg.com/vi/42EvDoGRVBY/mqdefault.jpg",
+        "video_id": "4rJTKgtV9MU",
+        "thumb": "https://i.ytimg.com/vi/4rJTKgtV9MU/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-23",
-        "time": "19:11",
-        "published_iso": "2026-12-23T19:11:12+09:00",
-        "time_label": "오늘 19:11"
+        "time": "21:00",
+        "published_iso": "2026-12-23T21:00:26+09:00",
+        "time_label": "오늘 21:00"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "?? 누가 미국의 동맹인건가요?",
-        "url": "https://www.youtube.com/watch?v=nb6ZPXSXMA4",
+        "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+        "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "nb6ZPXSXMA4",
-        "thumb": "https://i.ytimg.com/vi/nb6ZPXSXMA4/mqdefault.jpg",
+        "video_id": "WLwaBQmWTgI",
+        "thumb": "https://i.ytimg.com/vi/WLwaBQmWTgI/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-22",
-        "time": "18:50",
-        "published_iso": "2026-12-22T18:50:05+09:00",
-        "time_label": "어제 18:50"
+        "date": "2026-12-23",
+        "time": "19:08",
+        "published_iso": "2026-12-23T19:08:50+09:00",
+        "time_label": "오늘 19:08"
       }
     },
     {
@@ -200,6 +200,34 @@
     ],
     "3protv": [
       {
+        "title": "연말 신규 매수는 참으세요! 밀사·그사 절대 금지, 대형주·배당주 위주로 현금 챙길 때ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=4rJTKgtV9MU",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "4rJTKgtV9MU",
+        "thumb": "https://i.ytimg.com/vi/4rJTKgtV9MU/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-23",
+        "time": "21:00",
+        "published_iso": "2026-12-23T21:00:26+09:00",
+        "time_label": "오늘 21:00"
+      },
+      {
+        "title": "미국 반도체 규제에도 버틴 국장, 원화 초강세인데 외국인은 왜 안 살까?ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
+        "url": "https://www.youtube.com/watch?v=1YSXtOhJR68",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "1YSXtOhJR68",
+        "thumb": "https://i.ytimg.com/vi/1YSXtOhJR68/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-23",
+        "time": "20:00",
+        "published_iso": "2026-12-23T20:00:26+09:00",
+        "time_label": "오늘 20:00"
+      },
+      {
         "title": "[26.12.23 오후 방송 전체보기] 14거래일 만의 외국인 순매수 기대도 잠시, 반도체 규제와 PCE 물가·연말 증시 불확실성 여전...내일 증시 회복 전략은?",
         "url": "https://www.youtube.com/watch?v=42EvDoGRVBY",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -254,37 +282,23 @@
         "time": "16:34",
         "published_iso": "2026-12-23T16:34:56+09:00",
         "time_label": "오늘 16:34"
-      },
-      {
-        "title": "대형주 안 가도 혼자 간다! 여기저기 다 엮이는 통신장비주, 지금도 안 늦었을까?ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=_JCUPMauoyQ",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "_JCUPMauoyQ",
-        "thumb": "https://i.ytimg.com/vi/_JCUPMauoyQ/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-23",
-        "time": "15:49",
-        "published_iso": "2026-12-23T15:49:53+09:00",
-        "time_label": "오늘 15:49"
-      },
-      {
-        "title": "지루한 박스권 수렴 끝나면 위일까 아래일까?ㅣ권다영, 이지환 오로라투자자문 대표 [2시 마켓워치]",
-        "url": "https://www.youtube.com/watch?v=qKbXrhLzeY0",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "qKbXrhLzeY0",
-        "thumb": "https://i.ytimg.com/vi/qKbXrhLzeY0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-23",
-        "time": "15:25",
-        "published_iso": "2026-12-23T15:25:49+09:00",
-        "time_label": "오늘 15:25"
       }
     ],
     "syuka": [
+      {
+        "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+        "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "WLwaBQmWTgI",
+        "thumb": "https://i.ytimg.com/vi/WLwaBQmWTgI/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-23",
+        "time": "19:08",
+        "published_iso": "2026-12-23T19:08:50+09:00",
+        "time_label": "오늘 19:08"
+      },
       {
         "title": "?? 누가 미국의 동맹인건가요?",
         "url": "https://www.youtube.com/watch?v=nb6ZPXSXMA4",
@@ -354,20 +368,6 @@
         "time": "20:26",
         "published_iso": "2026-12-16T20:26:04+09:00",
         "time_label": "12/16(수) 20:26"
-      },
-      {
-        "title": "19년 권력에서 내려간 네타냐후 전 총리",
-        "url": "https://www.youtube.com/watch?v=eWecZQo_Hsw",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "eWecZQo_Hsw",
-        "thumb": "https://i.ytimg.com/vi/eWecZQo_Hsw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-15",
-        "time": "18:05",
-        "published_iso": "2026-12-15T18:05:39+09:00",
-        "time_label": "12/15(화) 18:05"
       }
     ],
     "hankyung": [
