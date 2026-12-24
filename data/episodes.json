@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T04:17:36+00:00",
-  "generated_at_kst": "2026-12-24 13:17 KST",
+  "generated_at": "2026-12-24T10:13:38+00:00",
+  "generated_at_kst": "2026-12-24 19:13 KST",
   "today_kst": "2026-12-24",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "코인 자체보다 산업 확장 주목…토큰화·스테이블코인 시대의 투자 기준은? | 서동주, 김동환, 정준영 벤처캐피탈리스트 팀장 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=yj-DlAxOuvI",
+        "title": "[26.12.24 오후 방송 전체보기] 크리스마스 가고 연말 배당 온다…기대감 빠진 코스피 다시 살릴 수 있을까?",
+        "url": "https://www.youtube.com/watch?v=AnGCD34-6ik",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "yj-DlAxOuvI",
-        "thumb": "https://i.ytimg.com/vi/yj-DlAxOuvI/mqdefault.jpg",
+        "video_id": "AnGCD34-6ik",
+        "thumb": "https://i.ytimg.com/vi/AnGCD34-6ik/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "12:27",
-        "published_iso": "2026-12-24T12:27:14+09:00",
-        "time_label": "오늘 12:27"
+        "time": "13:19",
+        "published_iso": "2026-12-24T13:19:33+09:00",
+        "time_label": "오늘 13:19"
       }
     },
     {
@@ -113,8 +113,7 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42",
-        "stale": true
+        "time_label": "12/16(수) 08:42"
       }
     }
   ],
@@ -201,88 +200,88 @@
     ],
     "3protv": [
       {
-        "title": "코인 자체보다 산업 확장 주목…토큰화·스테이블코인 시대의 투자 기준은? | 서동주, 김동환, 정준영 벤처캐피탈리스트 팀장 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=yj-DlAxOuvI",
+        "title": "[26.12.24 오후 방송 전체보기] 크리스마스 가고 연말 배당 온다…기대감 빠진 코스피 다시 살릴 수 있을까?",
+        "url": "https://www.youtube.com/watch?v=AnGCD34-6ik",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "yj-DlAxOuvI",
-        "thumb": "https://i.ytimg.com/vi/yj-DlAxOuvI/mqdefault.jpg",
+        "video_id": "AnGCD34-6ik",
+        "thumb": "https://i.ytimg.com/vi/AnGCD34-6ik/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "12:27",
-        "published_iso": "2026-12-24T12:27:14+09:00",
-        "time_label": "오늘 12:27"
+        "time": "13:19",
+        "published_iso": "2026-12-24T13:19:33+09:00",
+        "time_label": "오늘 13:19"
       },
       {
-        "title": "[26.12.24 오전 방송 전체보기] PCE 예상 상회·유가 하락 속 뉴욕증시 3대지수 반등...트럼프, 칩법 거부권 시사",
-        "url": "https://www.youtube.com/watch?v=Xg3Gzysp6ZU",
+        "title": "미국 금리 인상, 어떤 신호가 나오면 멈출까? | 이선엽 AFW파트너스 대표 [더블업]",
+        "url": "https://www.youtube.com/shorts/d1NJIs_VY5M",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Xg3Gzysp6ZU",
-        "thumb": "https://i.ytimg.com/vi/Xg3Gzysp6ZU/mqdefault.jpg",
-        "is_short": false,
+        "video_id": "d1NJIs_VY5M",
+        "thumb": "https://i.ytimg.com/vi/d1NJIs_VY5M/mqdefault.jpg",
+        "is_short": true,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "12:23",
-        "published_iso": "2026-12-24T12:23:06+09:00",
-        "time_label": "오늘 12:23"
+        "time": "18:28",
+        "published_iso": "2026-12-24T18:28:17+09:00",
+        "time_label": "오늘 18:28"
       },
       {
-        "title": "전 금융권으로 번진 양자내성 전환 과제, 미국과 한국의 대응 속도 차이 | 서동주, 김동환, 박현영 뉴스1 기자 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=SN_DEmlmIpA",
+        "title": "기회와 위기가 공존하는 2027년 증시…'시대의 주식'을 고르는 세 가지 조건ㅣ홍선애, 빈센트 하나증권 애널리스트 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=PxZddiN3zF0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "SN_DEmlmIpA",
-        "thumb": "https://i.ytimg.com/vi/SN_DEmlmIpA/mqdefault.jpg",
+        "video_id": "PxZddiN3zF0",
+        "thumb": "https://i.ytimg.com/vi/PxZddiN3zF0/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "12:18",
-        "published_iso": "2026-12-24T12:18:31+09:00",
-        "time_label": "오늘 12:18"
+        "time": "18:10",
+        "published_iso": "2026-12-24T18:10:13+09:00",
+        "time_label": "오늘 18:10"
       },
       {
-        "title": "긍정의 변동성 온다, 1월 예측은 의미 없는 이유 | 이선엽 AFW파트너스 대표 [더블 업]",
-        "url": "https://www.youtube.com/watch?v=AGc8iVN3hRg",
+        "title": "[12월 24일 마감시황] 연말 무리한 매수는 금물! 대형주로 이동하는 수급과 2027년 투자 기회ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=d1YP7z6X1iE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "AGc8iVN3hRg",
-        "thumb": "https://i.ytimg.com/vi/AGc8iVN3hRg/mqdefault.jpg",
+        "video_id": "d1YP7z6X1iE",
+        "thumb": "https://i.ytimg.com/vi/d1YP7z6X1iE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "12:12",
-        "published_iso": "2026-12-24T12:12:38+09:00",
-        "time_label": "오늘 12:12"
+        "time": "17:13",
+        "published_iso": "2026-12-24T17:13:49+09:00",
+        "time_label": "오늘 17:13"
       },
       {
-        "title": "'연말 까지 횡보' 순환매 눈치 게임 이기는 법은? | 이주연 M인베스트먼트 대표 [더블 체크]",
-        "url": "https://www.youtube.com/watch?v=VrrgiMvwJlk",
+        "title": "오전에 오르고 오후에 밀리면 '절반' 줄이세요! 순환매 장세 생존 공식과 연말 전망ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=oczvx4_1HMM",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "VrrgiMvwJlk",
-        "thumb": "https://i.ytimg.com/vi/VrrgiMvwJlk/mqdefault.jpg",
+        "video_id": "oczvx4_1HMM",
+        "thumb": "https://i.ytimg.com/vi/oczvx4_1HMM/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "12:04",
-        "published_iso": "2026-12-24T12:04:03+09:00",
-        "time_label": "오늘 12:04"
+        "time": "16:07",
+        "published_iso": "2026-12-24T16:07:58+09:00",
+        "time_label": "오늘 16:07"
       },
       {
-        "title": "올해 증시가 알려준 투자 교훈...2027년 ETF 6:4 포트폴리오, 그 전략은? | 박현지 NH투자증권 과장 [아침N투자]",
-        "url": "https://www.youtube.com/watch?v=9tMAgaP7pF0",
+        "title": "내년 1월엔 어떤 전략이 통할까? 성향별 연초 트레이딩 우선순위 총정리ㅣ권다영, 민재기 KB PRIME CLUB 팀장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=NI95n8QiZhc",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "9tMAgaP7pF0",
-        "thumb": "https://i.ytimg.com/vi/9tMAgaP7pF0/mqdefault.jpg",
+        "video_id": "NI95n8QiZhc",
+        "thumb": "https://i.ytimg.com/vi/NI95n8QiZhc/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "11:41",
-        "published_iso": "2026-12-24T11:41:31+09:00",
-        "time_label": "오늘 11:41"
+        "time": "15:06",
+        "published_iso": "2026-12-24T15:06:39+09:00",
+        "time_label": "오늘 15:06"
       }
     ],
     "syuka": [
@@ -373,6 +372,20 @@
     ],
     "hankyung": [
       {
+        "title": "AI 전망이 맞아도 내 투자는 실패할 수 있다 | 투자자가 알아야 할 투자 공식의 변화 | 빈난새의 빈틈없이마켓",
+        "url": "https://www.youtube.com/watch?v=sdCcRU9sDho",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "sdCcRU9sDho",
+        "thumb": "https://i.ytimg.com/vi/sdCcRU9sDho/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-24",
+        "time": "17:24",
+        "published_iso": "2026-12-24T17:24:45+09:00",
+        "time_label": "오늘 17:24"
+      },
+      {
         "title": "한경 경제부 기자들이 짚어본 '2027 경제정책방향'",
         "url": "https://www.youtube.com/watch?v=vi3dBJMaXyI",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
@@ -384,8 +397,7 @@
         "date": "2026-12-23",
         "time": "08:17",
         "published_iso": "2026-12-23T08:17:39+09:00",
-        "time_label": "어제 08:17",
-        "stale": true
+        "time_label": "어제 08:17"
       },
       {
         "title": "경제신문 기자도 투자는 어렵다..",
@@ -399,8 +411,7 @@
         "date": "2026-12-22",
         "time": "21:00",
         "published_iso": "2026-12-22T21:00:06+09:00",
-        "time_label": "12/22(화) 21:00",
-        "stale": true
+        "time_label": "12/22(화) 21:00"
       },
       {
         "title": "AI가 칩까지 설계한다? 삼전닉스 장기계약, 믿어도 될까 | 월가가 본 2028년 메모리 | 빈난새의 빈틈없이마켓",
@@ -414,8 +425,7 @@
         "date": "2026-12-22",
         "time": "19:26",
         "published_iso": "2026-12-22T19:26:51+09:00",
-        "time_label": "12/22(화) 19:26",
-        "stale": true
+        "time_label": "12/22(화) 19:26"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
@@ -429,8 +439,7 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42",
-        "stale": true
+        "time_label": "12/16(수) 08:42"
       },
       {
         "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
@@ -444,23 +453,7 @@
         "date": "2026-12-15",
         "time": "19:12",
         "published_iso": "2026-12-15T19:12:38+09:00",
-        "time_label": "12/15(화) 19:12",
-        "stale": true
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261215🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=Xk1ovnLiCIo",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "Xk1ovnLiCIo",
-        "thumb": "https://i.ytimg.com/vi/Xk1ovnLiCIo/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-15",
-        "time": "08:37",
-        "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "12/15(화) 08:37",
-        "stale": true
+        "time_label": "12/15(화) 19:12"
       }
     ]
   },
@@ -490,9 +483,7 @@
     "hand": "ok",
     "3protv": "ok",
     "syuka": "ok",
-    "hankyung": "failed"
+    "hankyung": "ok"
   },
-  "errors": {
-    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
-  }
+  "errors": {}
 }
