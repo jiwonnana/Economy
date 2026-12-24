@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T00:10:50+00:00",
-  "generated_at_kst": "2026-12-24 09:10 KST",
+  "generated_at": "2026-12-24T04:17:36+00:00",
+  "generated_at_kst": "2026-12-24 13:17 KST",
   "today_kst": "2026-12-24",
   "slots": [
     {
@@ -12,7 +12,29 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[플러스] 12/24(목) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
+        "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:46",
+        "date": "2026-12-24",
+        "time": "08:30",
+        "published_iso": "2026-12-24T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      }
+    },
+    {
+      "id": "hand_prev",
+      "channel": "손에 잡히는 경제",
+      "badge": "전일자 방송",
+      "tag": "MBC 라디오",
+      "accent": "teal",
+      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+      "media": "audio",
+      "episode": {
+        "title": "[플러스] 12/23(수) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261223.mp3",
         "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261223.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
@@ -26,28 +48,6 @@
       }
     },
     {
-      "id": "hand_prev",
-      "channel": "손에 잡히는 경제",
-      "badge": "전일자 방송",
-      "tag": "MBC 라디오",
-      "accent": "teal",
-      "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-      "media": "audio",
-      "episode": {
-        "title": "[플러스] 12/22(화) 고금리 시대의 투자전략 - 이선엽 AFW파트너스 대표",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:06",
-        "date": "2026-12-22",
-        "time": "22:00",
-        "published_iso": "2026-12-22T22:00:00+09:00",
-        "time_label": "12/22(화) 22:00"
-      }
-    },
-    {
       "id": "3protv",
       "channel": "삼프로TV",
       "badge": "오늘 1편",
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "미 재무 \"중국과 무역 휴전 6개월 연장\" vs 중국 \"희토류 보복 검토\" | 공공기관 174곳 지방 이전…균형 발전 vs 선정기준 논란 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=8VFJIwdLyZw",
+        "title": "코인 자체보다 산업 확장 주목…토큰화·스테이블코인 시대의 투자 기준은? | 서동주, 김동환, 정준영 벤처캐피탈리스트 팀장 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=yj-DlAxOuvI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "8VFJIwdLyZw",
-        "thumb": "https://i.ytimg.com/vi/8VFJIwdLyZw/mqdefault.jpg",
+        "video_id": "yj-DlAxOuvI",
+        "thumb": "https://i.ytimg.com/vi/yj-DlAxOuvI/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "08:29",
-        "published_iso": "2026-12-24T08:29:39+09:00",
-        "time_label": "오늘 08:29"
+        "time": "12:27",
+        "published_iso": "2026-12-24T12:27:14+09:00",
+        "time_label": "오늘 12:27"
       }
     },
     {
@@ -113,14 +113,28 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "time_label": "12/16(수) 08:42",
+        "stale": true
       }
     }
   ],
   "recent": {
     "hand": [
       {
-        "title": "[플러스] 12/24(목) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
+        "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:46",
+        "date": "2026-12-24",
+        "time": "08:30",
+        "published_iso": "2026-12-24T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
+      {
+        "title": "[플러스] 12/23(수) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261223.mp3",
         "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261223.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
@@ -183,66 +197,25 @@
         "time": "22:00",
         "published_iso": "2026-12-21T22:00:00+09:00",
         "time_label": "12/21(월) 22:00"
-      },
-      {
-        "title": "[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261221.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:55",
-        "date": "2026-12-21",
-        "time": "08:30",
-        "published_iso": "2026-12-21T08:30:00+09:00",
-        "time_label": "12/21(월) 08:30"
       }
     ],
     "3protv": [
       {
-        "title": "미 재무 \"중국과 무역 휴전 6개월 연장\" vs 중국 \"희토류 보복 검토\" | 공공기관 174곳 지방 이전…균형 발전 vs 선정기준 논란 | 권순우 삼프로TV 취재팀장 [뉴스3]",
-        "url": "https://www.youtube.com/watch?v=8VFJIwdLyZw",
+        "title": "코인 자체보다 산업 확장 주목…토큰화·스테이블코인 시대의 투자 기준은? | 서동주, 김동환, 정준영 벤처캐피탈리스트 팀장 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=yj-DlAxOuvI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "8VFJIwdLyZw",
-        "thumb": "https://i.ytimg.com/vi/8VFJIwdLyZw/mqdefault.jpg",
+        "video_id": "yj-DlAxOuvI",
+        "thumb": "https://i.ytimg.com/vi/yj-DlAxOuvI/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "08:29",
-        "published_iso": "2026-12-24T08:29:39+09:00",
-        "time_label": "오늘 08:29"
+        "time": "12:27",
+        "published_iso": "2026-12-24T12:27:14+09:00",
+        "time_label": "오늘 12:27"
       },
       {
-        "title": "[특집] 2027 데이터센터 투자 사이클 점검…호황은 어디까지 이어질까? | 여도은, 김열매 더큐리어스 대표 [글로벌 인터뷰]",
-        "url": "https://www.youtube.com/watch?v=1tLmz2TyhS4",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "1tLmz2TyhS4",
-        "thumb": "https://i.ytimg.com/vi/1tLmz2TyhS4/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "07:47",
-        "published_iso": "2026-12-24T07:47:58+09:00",
-        "time_label": "오늘 07:47"
-      },
-      {
-        "title": "앤트로픽, 신제품 출시 이후 시장 기대감 확산...엔비디아, 악재 뚫고 반등 성공 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-        "url": "https://www.youtube.com/watch?v=hDgvp1P5IMY",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "hDgvp1P5IMY",
-        "thumb": "https://i.ytimg.com/vi/hDgvp1P5IMY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "07:18",
-        "published_iso": "2026-12-24T07:18:10+09:00",
-        "time_label": "오늘 07:18"
-      },
-      {
-        "title": "[12월 24일 개장시황] 빈센트, 정프로, 이주연, 편다송, 이선엽 [더블 밸류업]",
+        "title": "[26.12.24 오전 방송 전체보기] PCE 예상 상회·유가 하락 속 뉴욕증시 3대지수 반등...트럼프, 칩법 거부권 시사",
         "url": "https://www.youtube.com/watch?v=Xg3Gzysp6ZU",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "Xg3Gzysp6ZU",
@@ -251,37 +224,65 @@
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-24",
-        "time": "05:24",
-        "published_iso": "2026-12-24T05:24:55+09:00",
-        "time_label": "오늘 05:24"
+        "time": "12:23",
+        "published_iso": "2026-12-24T12:23:06+09:00",
+        "time_label": "오늘 12:23"
       },
       {
-        "title": "연말 신규 매수는 참으세요! 밀사·그사 절대 금지, 대형주·배당주 위주로 현금 챙길 때ㅣ명민준, 박가영, 유창희 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=4rJTKgtV9MU",
+        "title": "전 금융권으로 번진 양자내성 전환 과제, 미국과 한국의 대응 속도 차이 | 서동주, 김동환, 박현영 뉴스1 기자 [크립토 PLUS]",
+        "url": "https://www.youtube.com/watch?v=SN_DEmlmIpA",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "4rJTKgtV9MU",
-        "thumb": "https://i.ytimg.com/vi/4rJTKgtV9MU/mqdefault.jpg",
+        "video_id": "SN_DEmlmIpA",
+        "thumb": "https://i.ytimg.com/vi/SN_DEmlmIpA/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-23",
-        "time": "21:00",
-        "published_iso": "2026-12-23T21:00:26+09:00",
-        "time_label": "어제 21:00"
+        "date": "2026-12-24",
+        "time": "12:18",
+        "published_iso": "2026-12-24T12:18:31+09:00",
+        "time_label": "오늘 12:18"
       },
       {
-        "title": "미국 반도체 규제에도 버틴 국장, 원화 초강세인데 외국인은 왜 안 살까?ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=1YSXtOhJR68",
+        "title": "긍정의 변동성 온다, 1월 예측은 의미 없는 이유 | 이선엽 AFW파트너스 대표 [더블 업]",
+        "url": "https://www.youtube.com/watch?v=AGc8iVN3hRg",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "1YSXtOhJR68",
-        "thumb": "https://i.ytimg.com/vi/1YSXtOhJR68/mqdefault.jpg",
+        "video_id": "AGc8iVN3hRg",
+        "thumb": "https://i.ytimg.com/vi/AGc8iVN3hRg/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-23",
-        "time": "20:00",
-        "published_iso": "2026-12-23T20:00:26+09:00",
-        "time_label": "어제 20:00"
+        "date": "2026-12-24",
+        "time": "12:12",
+        "published_iso": "2026-12-24T12:12:38+09:00",
+        "time_label": "오늘 12:12"
+      },
+      {
+        "title": "'연말 까지 횡보' 순환매 눈치 게임 이기는 법은? | 이주연 M인베스트먼트 대표 [더블 체크]",
+        "url": "https://www.youtube.com/watch?v=VrrgiMvwJlk",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "VrrgiMvwJlk",
+        "thumb": "https://i.ytimg.com/vi/VrrgiMvwJlk/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-24",
+        "time": "12:04",
+        "published_iso": "2026-12-24T12:04:03+09:00",
+        "time_label": "오늘 12:04"
+      },
+      {
+        "title": "올해 증시가 알려준 투자 교훈...2027년 ETF 6:4 포트폴리오, 그 전략은? | 박현지 NH투자증권 과장 [아침N투자]",
+        "url": "https://www.youtube.com/watch?v=9tMAgaP7pF0",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "9tMAgaP7pF0",
+        "thumb": "https://i.ytimg.com/vi/9tMAgaP7pF0/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-24",
+        "time": "11:41",
+        "published_iso": "2026-12-24T11:41:31+09:00",
+        "time_label": "오늘 11:41"
       }
     ],
     "syuka": [
@@ -383,7 +384,8 @@
         "date": "2026-12-23",
         "time": "08:17",
         "published_iso": "2026-12-23T08:17:39+09:00",
-        "time_label": "어제 08:17"
+        "time_label": "어제 08:17",
+        "stale": true
       },
       {
         "title": "경제신문 기자도 투자는 어렵다..",
@@ -397,7 +399,8 @@
         "date": "2026-12-22",
         "time": "21:00",
         "published_iso": "2026-12-22T21:00:06+09:00",
-        "time_label": "12/22(화) 21:00"
+        "time_label": "12/22(화) 21:00",
+        "stale": true
       },
       {
         "title": "AI가 칩까지 설계한다? 삼전닉스 장기계약, 믿어도 될까 | 월가가 본 2028년 메모리 | 빈난새의 빈틈없이마켓",
@@ -411,7 +414,8 @@
         "date": "2026-12-22",
         "time": "19:26",
         "published_iso": "2026-12-22T19:26:51+09:00",
-        "time_label": "12/22(화) 19:26"
+        "time_label": "12/22(화) 19:26",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
@@ -425,7 +429,8 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "time_label": "12/16(수) 08:42",
+        "stale": true
       },
       {
         "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
@@ -439,7 +444,8 @@
         "date": "2026-12-15",
         "time": "19:12",
         "published_iso": "2026-12-15T19:12:38+09:00",
-        "time_label": "12/15(화) 19:12"
+        "time_label": "12/15(화) 19:12",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261215🌞#모닝루틴",
@@ -453,7 +459,8 @@
         "date": "2026-12-15",
         "time": "08:37",
         "published_iso": "2026-12-15T08:37:28+09:00",
-        "time_label": "12/15(화) 08:37"
+        "time_label": "12/15(화) 08:37",
+        "stale": true
       }
     ]
   },
@@ -483,7 +490,9 @@
     "hand": "ok",
     "3protv": "ok",
     "syuka": "ok",
-    "hankyung": "ok"
+    "hankyung": "failed"
   },
-  "errors": {}
+  "errors": {
+    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
+  }
 }
