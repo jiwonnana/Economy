@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:11:04+00:00",
-  "generated_at_kst": "2026-12-25 19:11 KST",
+  "generated_at": "2026-12-25T13:27:20+00:00",
+  "generated_at_kst": "2026-12-25 22:27 KST",
   "today_kst": "2026-12-25",
   "slots": [
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
-        "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
+        "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
+        "url": "https://www.youtube.com/watch?v=4RY29ef9bwM",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "k2h-JQkMhjQ",
-        "thumb": "https://i.ytimg.com/vi/k2h-JQkMhjQ/mqdefault.jpg",
+        "video_id": "4RY29ef9bwM",
+        "thumb": "https://i.ytimg.com/vi/4RY29ef9bwM/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-24",
-        "time": "19:46",
-        "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "어제 19:46"
+        "date": "2026-12-25",
+        "time": "19:17",
+        "published_iso": "2026-12-25T19:17:30+09:00",
+        "time_label": "오늘 19:17"
       }
     },
     {
@@ -286,6 +286,20 @@
     ],
     "syuka": [
       {
+        "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
+        "url": "https://www.youtube.com/watch?v=4RY29ef9bwM",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "4RY29ef9bwM",
+        "thumb": "https://i.ytimg.com/vi/4RY29ef9bwM/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-25",
+        "time": "19:17",
+        "published_iso": "2026-12-25T19:17:30+09:00",
+        "time_label": "오늘 19:17"
+      },
+      {
         "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
         "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
@@ -354,20 +368,6 @@
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
         "time_label": "12/18(금) 19:17"
-      },
-      {
-        "title": "AI 안경은 돌파구가 될 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "qP4qddEBSBg",
-        "thumb": "https://i.ytimg.com/vi/qP4qddEBSBg/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-17",
-        "time": "19:26",
-        "published_iso": "2026-12-17T19:26:51+09:00",
-        "time_label": "12/17(목) 19:26"
       }
     ],
     "hankyung": [
