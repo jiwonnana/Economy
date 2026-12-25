@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T04:20:02+00:00",
-  "generated_at_kst": "2026-12-25 13:20 KST",
+  "generated_at": "2026-12-25T10:11:04+00:00",
+  "generated_at_kst": "2026-12-25 19:11 KST",
   "today_kst": "2026-12-25",
   "slots": [
     {
@@ -12,17 +12,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261225.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261225.mp3",
+        "title": "커피타임 - 크리스마스엔 노래방에 가볼까요",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:33",
+        "duration": "01:23:58",
         "date": "2026-12-25",
-        "time": "08:30",
-        "published_iso": "2026-12-25T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time": "20:00",
+        "published_iso": "2026-12-25T20:00:00+09:00",
+        "time_label": "오늘 20:00"
       }
     },
     {
@@ -56,19 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "“지금 가격엔 파는 것 아니다” 코스피 7,000 가려면...! | 박병창 MP파트너스 대표 [주말인터뷰]",
-        "url": "https://www.youtube.com/watch?v=g9JVfiyqeBE",
+        "title": "예수님은 왜 부활하기 전 저승에 내려가셨을까? 고대근동에서 시작된 사후 세계 이야기 | 주원준 한님성서연구소 수석연구원 [에인션트]",
+        "url": "https://www.youtube.com/watch?v=B1Yk5f4lnm8",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "g9JVfiyqeBE",
-        "thumb": "https://i.ytimg.com/vi/g9JVfiyqeBE/mqdefault.jpg",
+        "video_id": "B1Yk5f4lnm8",
+        "thumb": "https://i.ytimg.com/vi/B1Yk5f4lnm8/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-25",
-        "time": "08:00",
-        "published_iso": "2026-12-25T08:00:15+09:00",
-        "time_label": "오늘 08:00",
-        "stale": true
+        "time": "15:00",
+        "published_iso": "2026-12-25T15:00:03+09:00",
+        "time_label": "오늘 15:00"
       }
     },
     {
@@ -91,8 +90,7 @@
         "date": "2026-12-24",
         "time": "19:46",
         "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "어제 19:46",
-        "stale": true
+        "time_label": "어제 19:46"
       }
     },
     {
@@ -115,13 +113,25 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42",
-        "stale": true
+        "time_label": "12/16(수) 08:42"
       }
     }
   ],
   "recent": {
     "hand": [
+      {
+        "title": "커피타임 - 크리스마스엔 노래방에 가볼까요",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "01:23:58",
+        "date": "2026-12-25",
+        "time": "20:00",
+        "published_iso": "2026-12-25T20:00:00+09:00",
+        "time_label": "오늘 20:00"
+      },
       {
         "title": "[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261225.mp3",
@@ -186,22 +196,51 @@
         "time": "08:30",
         "published_iso": "2026-12-23T08:30:00+09:00",
         "time_label": "12/23(수) 08:30"
-      },
-      {
-        "title": "[플러스] 12/22(화) 고금리 시대의 투자전략 - 이선엽 AFW파트너스 대표",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261222.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:06",
-        "date": "2026-12-22",
-        "time": "22:00",
-        "published_iso": "2026-12-22T22:00:00+09:00",
-        "time_label": "12/22(화) 22:00"
       }
     ],
     "3protv": [
+      {
+        "title": "예수님은 왜 부활하기 전 저승에 내려가셨을까? 고대근동에서 시작된 사후 세계 이야기 | 주원준 한님성서연구소 수석연구원 [에인션트]",
+        "url": "https://www.youtube.com/watch?v=B1Yk5f4lnm8",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "B1Yk5f4lnm8",
+        "thumb": "https://i.ytimg.com/vi/B1Yk5f4lnm8/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-25",
+        "time": "15:00",
+        "published_iso": "2026-12-25T15:00:03+09:00",
+        "time_label": "오늘 15:00"
+      },
+      {
+        "title": "러시아는 손 내미는데… 한국 이제 움직여야 한다 | 이문영 서울대학교 통일평화연구원 교수 2부 [신과대화]",
+        "url": "https://www.youtube.com/watch?v=VBn3A1S0Dxs",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "VBn3A1S0Dxs",
+        "thumb": "https://i.ytimg.com/vi/VBn3A1S0Dxs/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-25",
+        "time": "13:00",
+        "published_iso": "2026-12-25T13:00:30+09:00",
+        "time_label": "오늘 13:00"
+      },
+      {
+        "title": "\"여기 건드리면 핵 쏜다\" 최악의 상황...코앞입니다 | 이문영 서울대학교 통일평화연구원 교수 1부 [신과대화]",
+        "url": "https://www.youtube.com/watch?v=ySAI_xjHUyk",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "ySAI_xjHUyk",
+        "thumb": "https://i.ytimg.com/vi/ySAI_xjHUyk/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-25",
+        "time": "11:00",
+        "published_iso": "2026-12-25T11:00:35+09:00",
+        "time_label": "오늘 11:00"
+      },
       {
         "title": "“지금 가격엔 파는 것 아니다” 코스피 7,000 가려면...! | 박병창 MP파트너스 대표 [주말인터뷰]",
         "url": "https://www.youtube.com/watch?v=g9JVfiyqeBE",
@@ -214,8 +253,7 @@
         "date": "2026-12-25",
         "time": "08:00",
         "published_iso": "2026-12-25T08:00:15+09:00",
-        "time_label": "오늘 08:00",
-        "stale": true
+        "time_label": "오늘 08:00"
       },
       {
         "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
@@ -229,8 +267,7 @@
         "date": "2026-12-24",
         "time": "21:00",
         "published_iso": "2026-12-24T21:00:22+09:00",
-        "time_label": "어제 21:00",
-        "stale": true
+        "time_label": "어제 21:00"
       },
       {
         "title": "코스피·코스닥·대형주 가릴 것 없다! 시장 대비 센 종목엔 무조건 이유가 있다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
@@ -244,53 +281,7 @@
         "date": "2026-12-24",
         "time": "20:00",
         "published_iso": "2026-12-24T20:00:11+09:00",
-        "time_label": "어제 20:00",
-        "stale": true
-      },
-      {
-        "title": "[26.12.24 오후 방송 전체보기] 크리스마스 가고 연말 배당 온다…기대감 빠진 코스피 다시 살릴 수 있을까?",
-        "url": "https://www.youtube.com/watch?v=AnGCD34-6ik",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "AnGCD34-6ik",
-        "thumb": "https://i.ytimg.com/vi/AnGCD34-6ik/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "19:15",
-        "published_iso": "2026-12-24T19:15:34+09:00",
-        "time_label": "어제 19:15",
-        "stale": true
-      },
-      {
-        "title": "미국 금리 인상, 어떤 신호가 나오면 멈출까? | 이선엽 AFW파트너스 대표 [더블업]",
-        "url": "https://www.youtube.com/shorts/d1NJIs_VY5M",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "d1NJIs_VY5M",
-        "thumb": "https://i.ytimg.com/vi/d1NJIs_VY5M/mqdefault.jpg",
-        "is_short": true,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "18:28",
-        "published_iso": "2026-12-24T18:28:17+09:00",
-        "time_label": "어제 18:28",
-        "stale": true
-      },
-      {
-        "title": "기회와 위기가 공존하는 2027년 증시…'시대의 주식'을 고르는 세 가지 조건ㅣ홍선애, 빈센트 하나증권 애널리스트 [여의도 인사이트]",
-        "url": "https://www.youtube.com/watch?v=PxZddiN3zF0",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "PxZddiN3zF0",
-        "thumb": "https://i.ytimg.com/vi/PxZddiN3zF0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "18:10",
-        "published_iso": "2026-12-24T18:10:13+09:00",
-        "time_label": "어제 18:10",
-        "stale": true
+        "time_label": "어제 20:00"
       }
     ],
     "syuka": [
@@ -306,8 +297,7 @@
         "date": "2026-12-24",
         "time": "19:46",
         "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "어제 19:46",
-        "stale": true
+        "time_label": "어제 19:46"
       },
       {
         "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
@@ -321,8 +311,7 @@
         "date": "2026-12-23",
         "time": "19:08",
         "published_iso": "2026-12-23T19:08:50+09:00",
-        "time_label": "12/23(수) 19:08",
-        "stale": true
+        "time_label": "12/23(수) 19:08"
       },
       {
         "title": "?? 누가 미국의 동맹인건가요?",
@@ -336,8 +325,7 @@
         "date": "2026-12-22",
         "time": "18:50",
         "published_iso": "2026-12-22T18:50:05+09:00",
-        "time_label": "12/22(화) 18:50",
-        "stale": true
+        "time_label": "12/22(화) 18:50"
       },
       {
         "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
@@ -351,8 +339,7 @@
         "date": "2026-12-21",
         "time": "20:50",
         "published_iso": "2026-12-21T20:50:06+09:00",
-        "time_label": "12/21(월) 20:50",
-        "stale": true
+        "time_label": "12/21(월) 20:50"
       },
       {
         "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
@@ -366,8 +353,7 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17",
-        "stale": true
+        "time_label": "12/18(금) 19:17"
       },
       {
         "title": "AI 안경은 돌파구가 될 수 있을까?",
@@ -381,8 +367,7 @@
         "date": "2026-12-17",
         "time": "19:26",
         "published_iso": "2026-12-17T19:26:51+09:00",
-        "time_label": "12/17(목) 19:26",
-        "stale": true
+        "time_label": "12/17(목) 19:26"
       }
     ],
     "hankyung": [
@@ -398,8 +383,7 @@
         "date": "2026-12-24",
         "time": "19:30",
         "published_iso": "2026-12-24T19:30:22+09:00",
-        "time_label": "어제 19:30",
-        "stale": true
+        "time_label": "어제 19:30"
       },
       {
         "title": "한경 경제부 기자들이 짚어본 '2027 경제정책방향'",
@@ -413,8 +397,7 @@
         "date": "2026-12-23",
         "time": "08:17",
         "published_iso": "2026-12-23T08:17:39+09:00",
-        "time_label": "12/23(수) 08:17",
-        "stale": true
+        "time_label": "12/23(수) 08:17"
       },
       {
         "title": "경제신문 기자도 투자는 어렵다..",
@@ -428,8 +411,7 @@
         "date": "2026-12-22",
         "time": "21:00",
         "published_iso": "2026-12-22T21:00:06+09:00",
-        "time_label": "12/22(화) 21:00",
-        "stale": true
+        "time_label": "12/22(화) 21:00"
       },
       {
         "title": "AI가 칩까지 설계한다? 삼전닉스 장기계약, 믿어도 될까 | 월가가 본 2028년 메모리 | 빈난새의 빈틈없이마켓",
@@ -443,8 +425,7 @@
         "date": "2026-12-22",
         "time": "19:26",
         "published_iso": "2026-12-22T19:26:51+09:00",
-        "time_label": "12/22(화) 19:26",
-        "stale": true
+        "time_label": "12/22(화) 19:26"
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
@@ -458,8 +439,7 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42",
-        "stale": true
+        "time_label": "12/16(수) 08:42"
       },
       {
         "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
@@ -473,8 +453,7 @@
         "date": "2026-12-15",
         "time": "19:12",
         "published_iso": "2026-12-15T19:12:38+09:00",
-        "time_label": "12/15(화) 19:12",
-        "stale": true
+        "time_label": "12/15(화) 19:12"
       }
     ]
   },
@@ -502,13 +481,9 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "failed",
-    "syuka": "failed",
-    "hankyung": "failed"
+    "3protv": "ok",
+    "syuka": "ok",
+    "hankyung": "ok"
   },
-  "errors": {
-    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
-    "syuka": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg 요청 실패: HTTP Error 503: Service Unavailable",
-    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
-  }
+  "errors": {}
 }
