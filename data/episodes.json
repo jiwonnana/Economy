@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T13:31:57+00:00",
-  "generated_at_kst": "2026-12-24 22:31 KST",
-  "today_kst": "2026-12-24",
+  "generated_at": "2026-12-25T00:11:54+00:00",
+  "generated_at_kst": "2026-12-25 09:11 KST",
+  "today_kst": "2026-12-25",
   "slots": [
     {
       "id": "hand_today",
@@ -12,17 +12,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
+        "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:46",
+        "duration": "00:47:49",
         "date": "2026-12-24",
-        "time": "08:30",
-        "published_iso": "2026-12-24T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time": "22:00",
+        "published_iso": "2026-12-24T22:00:00+09:00",
+        "time_label": "어제 22:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-23",
         "time": "22:00",
         "published_iso": "2026-12-23T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/23(수) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=BTHD4Cxg1RE",
+        "title": "“지금 가격엔 파는 것 아니다” 코스피 7,000 가려면...! | 박병창 MP파트너스 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=g9JVfiyqeBE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "BTHD4Cxg1RE",
-        "thumb": "https://i.ytimg.com/vi/BTHD4Cxg1RE/mqdefault.jpg",
+        "video_id": "g9JVfiyqeBE",
+        "thumb": "https://i.ytimg.com/vi/g9JVfiyqeBE/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "21:00",
-        "published_iso": "2026-12-24T21:00:22+09:00",
-        "time_label": "오늘 21:00"
+        "date": "2026-12-25",
+        "time": "08:00",
+        "published_iso": "2026-12-25T08:00:15+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-24",
         "time": "19:46",
         "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "오늘 19:46"
+        "time_label": "어제 19:46"
       }
     },
     {
@@ -120,6 +120,19 @@
   "recent": {
     "hand": [
       {
+        "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:47:49",
+        "date": "2026-12-24",
+        "time": "22:00",
+        "published_iso": "2026-12-24T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
+      {
         "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
         "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
@@ -130,7 +143,7 @@
         "date": "2026-12-24",
         "time": "08:30",
         "published_iso": "2026-12-24T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/23(수) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
@@ -143,7 +156,7 @@
         "date": "2026-12-23",
         "time": "22:00",
         "published_iso": "2026-12-23T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/23(수) 22:00"
       },
       {
         "title": "[손경제] 12/23(수) 50조 민생 대책｜'GPT-에이다' 공개",
@@ -156,7 +169,7 @@
         "date": "2026-12-23",
         "time": "08:30",
         "published_iso": "2026-12-23T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/23(수) 08:30"
       },
       {
         "title": "[플러스] 12/22(화) 고금리 시대의 투자전략 - 이선엽 AFW파트너스 대표",
@@ -183,22 +196,23 @@
         "time": "08:30",
         "published_iso": "2026-12-22T08:30:00+09:00",
         "time_label": "12/22(화) 08:30"
-      },
-      {
-        "title": "[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261221.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:25",
-        "date": "2026-12-21",
-        "time": "22:00",
-        "published_iso": "2026-12-21T22:00:00+09:00",
-        "time_label": "12/21(월) 22:00"
       }
     ],
     "3protv": [
+      {
+        "title": "“지금 가격엔 파는 것 아니다” 코스피 7,000 가려면...! | 박병창 MP파트너스 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=g9JVfiyqeBE",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "g9JVfiyqeBE",
+        "thumb": "https://i.ytimg.com/vi/g9JVfiyqeBE/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-25",
+        "time": "08:00",
+        "published_iso": "2026-12-25T08:00:15+09:00",
+        "time_label": "오늘 08:00"
+      },
       {
         "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
         "url": "https://www.youtube.com/watch?v=BTHD4Cxg1RE",
@@ -211,7 +225,7 @@
         "date": "2026-12-24",
         "time": "21:00",
         "published_iso": "2026-12-24T21:00:22+09:00",
-        "time_label": "오늘 21:00"
+        "time_label": "어제 21:00"
       },
       {
         "title": "코스피·코스닥·대형주 가릴 것 없다! 시장 대비 센 종목엔 무조건 이유가 있다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
@@ -225,7 +239,7 @@
         "date": "2026-12-24",
         "time": "20:00",
         "published_iso": "2026-12-24T20:00:11+09:00",
-        "time_label": "오늘 20:00"
+        "time_label": "어제 20:00"
       },
       {
         "title": "[26.12.24 오후 방송 전체보기] 크리스마스 가고 연말 배당 온다…기대감 빠진 코스피 다시 살릴 수 있을까?",
@@ -239,7 +253,7 @@
         "date": "2026-12-24",
         "time": "19:15",
         "published_iso": "2026-12-24T19:15:34+09:00",
-        "time_label": "오늘 19:15"
+        "time_label": "어제 19:15"
       },
       {
         "title": "미국 금리 인상, 어떤 신호가 나오면 멈출까? | 이선엽 AFW파트너스 대표 [더블업]",
@@ -253,7 +267,7 @@
         "date": "2026-12-24",
         "time": "18:28",
         "published_iso": "2026-12-24T18:28:17+09:00",
-        "time_label": "오늘 18:28"
+        "time_label": "어제 18:28"
       },
       {
         "title": "기회와 위기가 공존하는 2027년 증시…'시대의 주식'을 고르는 세 가지 조건ㅣ홍선애, 빈센트 하나증권 애널리스트 [여의도 인사이트]",
@@ -267,21 +281,7 @@
         "date": "2026-12-24",
         "time": "18:10",
         "published_iso": "2026-12-24T18:10:13+09:00",
-        "time_label": "오늘 18:10"
-      },
-      {
-        "title": "[12월 24일 마감시황] 연말 무리한 매수는 금물! 대형주로 이동하는 수급과 2027년 투자 기회ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-        "url": "https://www.youtube.com/watch?v=d1YP7z6X1iE",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "d1YP7z6X1iE",
-        "thumb": "https://i.ytimg.com/vi/d1YP7z6X1iE/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "17:13",
-        "published_iso": "2026-12-24T17:13:49+09:00",
-        "time_label": "오늘 17:13"
+        "time_label": "어제 18:10"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-24",
         "time": "19:46",
         "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "오늘 19:46"
+        "time_label": "어제 19:46"
       },
       {
         "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
@@ -311,7 +311,7 @@
         "date": "2026-12-23",
         "time": "19:08",
         "published_iso": "2026-12-23T19:08:50+09:00",
-        "time_label": "어제 19:08"
+        "time_label": "12/23(수) 19:08"
       },
       {
         "title": "?? 누가 미국의 동맹인건가요?",
@@ -372,7 +372,7 @@
     ],
     "hankyung": [
       {
-        "title": "AI 전망이 맞아도 내 투자는 실패할 수 있다 | 투자자가 알아야 할 투자 공식의 변화 | 빈난새의 빈틈없이마켓",
+        "title": "AI 전망이 맞아도 내 투자는 실패할 수 있다 | 꼭 알아야 할 투자 공식의 변화 | 빈난새의 빈틈없이마켓",
         "url": "https://www.youtube.com/watch?v=sdCcRU9sDho",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
         "video_id": "sdCcRU9sDho",
@@ -383,7 +383,7 @@
         "date": "2026-12-24",
         "time": "19:30",
         "published_iso": "2026-12-24T19:30:22+09:00",
-        "time_label": "오늘 19:30"
+        "time_label": "어제 19:30"
       },
       {
         "title": "한경 경제부 기자들이 짚어본 '2027 경제정책방향'",
@@ -397,7 +397,7 @@
         "date": "2026-12-23",
         "time": "08:17",
         "published_iso": "2026-12-23T08:17:39+09:00",
-        "time_label": "어제 08:17"
+        "time_label": "12/23(수) 08:17"
       },
       {
         "title": "경제신문 기자도 투자는 어렵다..",
