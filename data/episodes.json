@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T09:59:30+00:00",
-  "generated_at_kst": "2026-12-26 18:59 KST",
+  "generated_at": "2026-12-26T13:21:25+00:00",
+  "generated_at_kst": "2026-12-26 22:21 KST",
   "today_kst": "2026-12-26",
   "slots": [
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
-        "url": "https://www.youtube.com/watch?v=4RY29ef9bwM",
+        "title": "일본에서 11조원 몰린 세액공제  아이디어",
+        "url": "https://www.youtube.com/watch?v=iCSG7jMit88",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "4RY29ef9bwM",
-        "thumb": "https://i.ytimg.com/vi/4RY29ef9bwM/mqdefault.jpg",
+        "video_id": "iCSG7jMit88",
+        "thumb": "https://i.ytimg.com/vi/iCSG7jMit88/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-25",
-        "time": "19:17",
-        "published_iso": "2026-12-25T19:17:30+09:00",
-        "time_label": "어제 19:17"
+        "date": "2026-12-26",
+        "time": "19:30",
+        "published_iso": "2026-12-26T19:30:48+09:00",
+        "time_label": "오늘 19:30"
       }
     },
     {
@@ -286,6 +286,20 @@
     ],
     "syuka": [
       {
+        "title": "일본에서 11조원 몰린 세액공제  아이디어",
+        "url": "https://www.youtube.com/watch?v=iCSG7jMit88",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "iCSG7jMit88",
+        "thumb": "https://i.ytimg.com/vi/iCSG7jMit88/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-26",
+        "time": "19:30",
+        "published_iso": "2026-12-26T19:30:48+09:00",
+        "time_label": "오늘 19:30"
+      },
+      {
         "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
         "url": "https://www.youtube.com/watch?v=4RY29ef9bwM",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
@@ -354,20 +368,6 @@
         "time": "20:50",
         "published_iso": "2026-12-21T20:50:06+09:00",
         "time_label": "12/21(월) 20:50"
-      },
-      {
-        "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
-        "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "WEfJhskBwx0",
-        "thumb": "https://i.ytimg.com/vi/WEfJhskBwx0/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-18",
-        "time": "19:17",
-        "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17"
       }
     ],
     "hankyung": [
