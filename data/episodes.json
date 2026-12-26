@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:09:11+00:00",
-  "generated_at_kst": "2026-12-26 09:09 KST",
+  "generated_at": "2026-12-26T04:10:51+00:00",
+  "generated_at_kst": "2026-12-26 13:10 KST",
   "today_kst": "2026-12-26",
   "slots": [
     {
@@ -67,7 +67,8 @@
         "date": "2026-12-26",
         "time": "08:00",
         "published_iso": "2026-12-26T08:00:34+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "오늘 08:00",
+        "stale": true
       }
     },
     {
@@ -90,7 +91,8 @@
         "date": "2026-12-25",
         "time": "19:17",
         "published_iso": "2026-12-25T19:17:30+09:00",
-        "time_label": "어제 19:17"
+        "time_label": "어제 19:17",
+        "stale": true
       }
     },
     {
@@ -113,7 +115,8 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "time_label": "12/16(수) 08:42",
+        "stale": true
       }
     }
   ],
@@ -211,7 +214,8 @@
         "date": "2026-12-26",
         "time": "08:00",
         "published_iso": "2026-12-26T08:00:34+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "오늘 08:00",
+        "stale": true
       },
       {
         "title": "예수님은 왜 부활하기 전 저승에 내려가셨을까? 고대근동에서 시작된 사후 세계 이야기 | 주원준 한님성서연구소 수석연구원 [에인션트]",
@@ -225,7 +229,8 @@
         "date": "2026-12-25",
         "time": "15:00",
         "published_iso": "2026-12-25T15:00:03+09:00",
-        "time_label": "어제 15:00"
+        "time_label": "어제 15:00",
+        "stale": true
       },
       {
         "title": "러시아는 손 내미는데… 한국 이제 움직여야 한다 | 이문영 서울대학교 통일평화연구원 교수 2부 [신과대화]",
@@ -239,7 +244,8 @@
         "date": "2026-12-25",
         "time": "13:00",
         "published_iso": "2026-12-25T13:00:30+09:00",
-        "time_label": "어제 13:00"
+        "time_label": "어제 13:00",
+        "stale": true
       },
       {
         "title": "\"여기 건드리면 핵 쏜다\" 최악의 상황...코앞입니다 | 이문영 서울대학교 통일평화연구원 교수 1부 [신과대화]",
@@ -253,7 +259,8 @@
         "date": "2026-12-25",
         "time": "11:00",
         "published_iso": "2026-12-25T11:00:35+09:00",
-        "time_label": "어제 11:00"
+        "time_label": "어제 11:00",
+        "stale": true
       },
       {
         "title": "“지금 가격엔 파는 것 아니다” 코스피 7,000 가려면...! | 박병창 MP파트너스 대표 [주말인터뷰]",
@@ -267,7 +274,8 @@
         "date": "2026-12-25",
         "time": "08:00",
         "published_iso": "2026-12-25T08:00:15+09:00",
-        "time_label": "어제 08:00"
+        "time_label": "어제 08:00",
+        "stale": true
       },
       {
         "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
@@ -281,7 +289,8 @@
         "date": "2026-12-24",
         "time": "21:00",
         "published_iso": "2026-12-24T21:00:22+09:00",
-        "time_label": "12/24(목) 21:00"
+        "time_label": "12/24(목) 21:00",
+        "stale": true
       }
     ],
     "syuka": [
@@ -297,7 +306,8 @@
         "date": "2026-12-25",
         "time": "19:17",
         "published_iso": "2026-12-25T19:17:30+09:00",
-        "time_label": "어제 19:17"
+        "time_label": "어제 19:17",
+        "stale": true
       },
       {
         "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
@@ -311,7 +321,8 @@
         "date": "2026-12-24",
         "time": "19:46",
         "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "12/24(목) 19:46"
+        "time_label": "12/24(목) 19:46",
+        "stale": true
       },
       {
         "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
@@ -325,7 +336,8 @@
         "date": "2026-12-23",
         "time": "19:08",
         "published_iso": "2026-12-23T19:08:50+09:00",
-        "time_label": "12/23(수) 19:08"
+        "time_label": "12/23(수) 19:08",
+        "stale": true
       },
       {
         "title": "?? 누가 미국의 동맹인건가요?",
@@ -339,7 +351,8 @@
         "date": "2026-12-22",
         "time": "18:50",
         "published_iso": "2026-12-22T18:50:05+09:00",
-        "time_label": "12/22(화) 18:50"
+        "time_label": "12/22(화) 18:50",
+        "stale": true
       },
       {
         "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
@@ -353,7 +366,8 @@
         "date": "2026-12-21",
         "time": "20:50",
         "published_iso": "2026-12-21T20:50:06+09:00",
-        "time_label": "12/21(월) 20:50"
+        "time_label": "12/21(월) 20:50",
+        "stale": true
       },
       {
         "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
@@ -367,7 +381,8 @@
         "date": "2026-12-18",
         "time": "19:17",
         "published_iso": "2026-12-18T19:17:24+09:00",
-        "time_label": "12/18(금) 19:17"
+        "time_label": "12/18(금) 19:17",
+        "stale": true
       }
     ],
     "hankyung": [
@@ -383,7 +398,8 @@
         "date": "2026-12-24",
         "time": "19:30",
         "published_iso": "2026-12-24T19:30:22+09:00",
-        "time_label": "12/24(목) 19:30"
+        "time_label": "12/24(목) 19:30",
+        "stale": true
       },
       {
         "title": "한경 경제부 기자들이 짚어본 '2027 경제정책방향'",
@@ -397,7 +413,8 @@
         "date": "2026-12-23",
         "time": "08:17",
         "published_iso": "2026-12-23T08:17:39+09:00",
-        "time_label": "12/23(수) 08:17"
+        "time_label": "12/23(수) 08:17",
+        "stale": true
       },
       {
         "title": "경제신문 기자도 투자는 어렵다..",
@@ -411,7 +428,8 @@
         "date": "2026-12-22",
         "time": "21:00",
         "published_iso": "2026-12-22T21:00:06+09:00",
-        "time_label": "12/22(화) 21:00"
+        "time_label": "12/22(화) 21:00",
+        "stale": true
       },
       {
         "title": "AI가 칩까지 설계한다? 삼전닉스 장기계약, 믿어도 될까 | 월가가 본 2028년 메모리 | 빈난새의 빈틈없이마켓",
@@ -425,7 +443,8 @@
         "date": "2026-12-22",
         "time": "19:26",
         "published_iso": "2026-12-22T19:26:51+09:00",
-        "time_label": "12/22(화) 19:26"
+        "time_label": "12/22(화) 19:26",
+        "stale": true
       },
       {
         "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
@@ -439,7 +458,8 @@
         "date": "2026-12-16",
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "time_label": "12/16(수) 08:42",
+        "stale": true
       },
       {
         "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
@@ -453,7 +473,8 @@
         "date": "2026-12-15",
         "time": "19:12",
         "published_iso": "2026-12-15T19:12:38+09:00",
-        "time_label": "12/15(화) 19:12"
+        "time_label": "12/15(화) 19:12",
+        "stale": true
       }
     ]
   },
@@ -481,9 +502,13 @@
   },
   "status": {
     "hand": "ok",
-    "3protv": "ok",
-    "syuka": "ok",
-    "hankyung": "ok"
+    "3protv": "failed",
+    "syuka": "failed",
+    "hankyung": "failed"
   },
-  "errors": {}
+  "errors": {
+    "3protv": "https://www.youtube.com/feeds/videos.xml?channel_id=UChlv4GSd7OQl3js-jkLOnFA 요청 실패: HTTP Error 503: Service Unavailable",
+    "syuka": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg 요청 실패: HTTP Error 503: Service Unavailable",
+    "hankyung": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGCGxsbmG_9nincyI7xypow 요청 실패: HTTP Error 503: Service Unavailable"
+  }
 }
