@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T13:27:20+00:00",
-  "generated_at_kst": "2026-12-25 22:27 KST",
-  "today_kst": "2026-12-25",
+  "generated_at": "2026-12-26T00:09:11+00:00",
+  "generated_at_kst": "2026-12-26 09:09 KST",
+  "today_kst": "2026-12-26",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2026-12-25",
         "time": "20:00",
         "published_iso": "2026-12-25T20:00:00+09:00",
-        "time_label": "오늘 20:00"
+        "time_label": "어제 20:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-24",
         "time": "22:00",
         "published_iso": "2026-12-24T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/24(목) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "예수님은 왜 부활하기 전 저승에 내려가셨을까? 고대근동에서 시작된 사후 세계 이야기 | 주원준 한님성서연구소 수석연구원 [에인션트]",
-        "url": "https://www.youtube.com/watch?v=B1Yk5f4lnm8",
+        "title": "코스피 다시 9,300 갈 수 있을까? 내년 1분기 ‘이 업종들’ 주목하세요 | 이권희 위즈웨이브 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=4TPTIfp9UNo",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "B1Yk5f4lnm8",
-        "thumb": "https://i.ytimg.com/vi/B1Yk5f4lnm8/mqdefault.jpg",
+        "video_id": "4TPTIfp9UNo",
+        "thumb": "https://i.ytimg.com/vi/4TPTIfp9UNo/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-25",
-        "time": "15:00",
-        "published_iso": "2026-12-25T15:00:03+09:00",
-        "time_label": "오늘 15:00"
+        "date": "2026-12-26",
+        "time": "08:00",
+        "published_iso": "2026-12-26T08:00:34+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-25",
         "time": "19:17",
         "published_iso": "2026-12-25T19:17:30+09:00",
-        "time_label": "오늘 19:17"
+        "time_label": "어제 19:17"
       }
     },
     {
@@ -130,7 +130,7 @@
         "date": "2026-12-25",
         "time": "20:00",
         "published_iso": "2026-12-25T20:00:00+09:00",
-        "time_label": "오늘 20:00"
+        "time_label": "어제 20:00"
       },
       {
         "title": "[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수",
@@ -143,7 +143,7 @@
         "date": "2026-12-25",
         "time": "08:30",
         "published_iso": "2026-12-25T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
@@ -156,7 +156,7 @@
         "date": "2026-12-24",
         "time": "22:00",
         "published_iso": "2026-12-24T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/24(목) 22:00"
       },
       {
         "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
@@ -169,7 +169,7 @@
         "date": "2026-12-24",
         "time": "08:30",
         "published_iso": "2026-12-24T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/24(목) 08:30"
       },
       {
         "title": "[플러스] 12/23(수) 프랑스 실물경제 위기 (하수정 기자)｜제 5차 철도망 계획 (최진석 철도경제연구소장)",
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "코스피 다시 9,300 갈 수 있을까? 내년 1분기 ‘이 업종들’ 주목하세요 | 이권희 위즈웨이브 대표 [주말인터뷰]",
+        "url": "https://www.youtube.com/watch?v=4TPTIfp9UNo",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "4TPTIfp9UNo",
+        "thumb": "https://i.ytimg.com/vi/4TPTIfp9UNo/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-26",
+        "time": "08:00",
+        "published_iso": "2026-12-26T08:00:34+09:00",
+        "time_label": "오늘 08:00"
+      },
+      {
         "title": "예수님은 왜 부활하기 전 저승에 내려가셨을까? 고대근동에서 시작된 사후 세계 이야기 | 주원준 한님성서연구소 수석연구원 [에인션트]",
         "url": "https://www.youtube.com/watch?v=B1Yk5f4lnm8",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -211,7 +225,7 @@
         "date": "2026-12-25",
         "time": "15:00",
         "published_iso": "2026-12-25T15:00:03+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       },
       {
         "title": "러시아는 손 내미는데… 한국 이제 움직여야 한다 | 이문영 서울대학교 통일평화연구원 교수 2부 [신과대화]",
@@ -225,7 +239,7 @@
         "date": "2026-12-25",
         "time": "13:00",
         "published_iso": "2026-12-25T13:00:30+09:00",
-        "time_label": "오늘 13:00"
+        "time_label": "어제 13:00"
       },
       {
         "title": "\"여기 건드리면 핵 쏜다\" 최악의 상황...코앞입니다 | 이문영 서울대학교 통일평화연구원 교수 1부 [신과대화]",
@@ -239,7 +253,7 @@
         "date": "2026-12-25",
         "time": "11:00",
         "published_iso": "2026-12-25T11:00:35+09:00",
-        "time_label": "오늘 11:00"
+        "time_label": "어제 11:00"
       },
       {
         "title": "“지금 가격엔 파는 것 아니다” 코스피 7,000 가려면...! | 박병창 MP파트너스 대표 [주말인터뷰]",
@@ -253,7 +267,7 @@
         "date": "2026-12-25",
         "time": "08:00",
         "published_iso": "2026-12-25T08:00:15+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "어제 08:00"
       },
       {
         "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
@@ -267,21 +281,7 @@
         "date": "2026-12-24",
         "time": "21:00",
         "published_iso": "2026-12-24T21:00:22+09:00",
-        "time_label": "어제 21:00"
-      },
-      {
-        "title": "코스피·코스닥·대형주 가릴 것 없다! 시장 대비 센 종목엔 무조건 이유가 있다ㅣ명민준, 박가영, 황유현 [주린이 구조대]",
-        "url": "https://www.youtube.com/watch?v=jA2DZNawesw",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "jA2DZNawesw",
-        "thumb": "https://i.ytimg.com/vi/jA2DZNawesw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-24",
-        "time": "20:00",
-        "published_iso": "2026-12-24T20:00:11+09:00",
-        "time_label": "어제 20:00"
+        "time_label": "12/24(목) 21:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-25",
         "time": "19:17",
         "published_iso": "2026-12-25T19:17:30+09:00",
-        "time_label": "오늘 19:17"
+        "time_label": "어제 19:17"
       },
       {
         "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
@@ -311,7 +311,7 @@
         "date": "2026-12-24",
         "time": "19:46",
         "published_iso": "2026-12-24T19:46:20+09:00",
-        "time_label": "어제 19:46"
+        "time_label": "12/24(목) 19:46"
       },
       {
         "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
@@ -383,7 +383,7 @@
         "date": "2026-12-24",
         "time": "19:30",
         "published_iso": "2026-12-24T19:30:22+09:00",
-        "time_label": "어제 19:30"
+        "time_label": "12/24(목) 19:30"
       },
       {
         "title": "한경 경제부 기자들이 짚어본 '2027 경제정책방향'",
