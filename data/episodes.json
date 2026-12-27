@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T13:21:25+00:00",
-  "generated_at_kst": "2026-12-26 22:21 KST",
-  "today_kst": "2026-12-26",
+  "generated_at": "2026-12-27T00:04:47+00:00",
+  "generated_at_kst": "2026-12-27 09:04 KST",
+  "today_kst": "2026-12-27",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2026-12-25",
         "time": "22:00",
         "published_iso": "2026-12-25T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/25(금) 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "중국은 역시... 투자 한다더니 아프리카에 한 짓 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
-        "url": "https://www.youtube.com/watch?v=Y2iChhLOoI0",
+        "title": "20년 새 4배 넘게 늘어난 통화량, 돈이 풀릴수록 자산 격차가 벌어지는 진짜 이유 | 손진석 조선일보 기자 [신과대화]",
+        "url": "https://www.youtube.com/watch?v=lo95Vsar-08",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Y2iChhLOoI0",
-        "thumb": "https://i.ytimg.com/vi/Y2iChhLOoI0/mqdefault.jpg",
+        "video_id": "lo95Vsar-08",
+        "thumb": "https://i.ytimg.com/vi/lo95Vsar-08/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-26",
-        "time": "15:00",
-        "published_iso": "2026-12-26T15:00:35+09:00",
-        "time_label": "오늘 15:00"
+        "date": "2026-12-27",
+        "time": "08:00",
+        "published_iso": "2026-12-27T08:00:21+09:00",
+        "time_label": "오늘 08:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2026-12-26",
         "time": "19:30",
         "published_iso": "2026-12-26T19:30:48+09:00",
-        "time_label": "오늘 19:30"
+        "time_label": "어제 19:30"
       }
     },
     {
@@ -130,7 +130,7 @@
         "date": "2026-12-25",
         "time": "22:00",
         "published_iso": "2026-12-25T22:00:00+09:00",
-        "time_label": "어제 22:00"
+        "time_label": "12/25(금) 22:00"
       },
       {
         "title": "커피타임 - 크리스마스엔 노래방에 가볼까요",
@@ -143,7 +143,7 @@
         "date": "2026-12-25",
         "time": "20:00",
         "published_iso": "2026-12-25T20:00:00+09:00",
-        "time_label": "어제 20:00"
+        "time_label": "12/25(금) 20:00"
       },
       {
         "title": "[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수",
@@ -156,7 +156,7 @@
         "date": "2026-12-25",
         "time": "08:30",
         "published_iso": "2026-12-25T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/25(금) 08:30"
       },
       {
         "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
@@ -200,6 +200,20 @@
     ],
     "3protv": [
       {
+        "title": "20년 새 4배 넘게 늘어난 통화량, 돈이 풀릴수록 자산 격차가 벌어지는 진짜 이유 | 손진석 조선일보 기자 [신과대화]",
+        "url": "https://www.youtube.com/watch?v=lo95Vsar-08",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "lo95Vsar-08",
+        "thumb": "https://i.ytimg.com/vi/lo95Vsar-08/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-27",
+        "time": "08:00",
+        "published_iso": "2026-12-27T08:00:21+09:00",
+        "time_label": "오늘 08:00"
+      },
+      {
         "title": "중국은 역시... 투자 한다더니 아프리카에 한 짓 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
         "url": "https://www.youtube.com/watch?v=Y2iChhLOoI0",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -211,7 +225,7 @@
         "date": "2026-12-26",
         "time": "15:00",
         "published_iso": "2026-12-26T15:00:35+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       },
       {
         "title": "\"테러단체를 더 믿는다\" 지금 아프리카에서 벌어지는 충격적인 일 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
@@ -225,7 +239,7 @@
         "date": "2026-12-26",
         "time": "13:00",
         "published_iso": "2026-12-26T13:00:15+09:00",
-        "time_label": "오늘 13:00"
+        "time_label": "어제 13:00"
       },
       {
         "title": "“그건 종교가 아니라 비즈니스죠” 교인들의 정치 성향에 맞춰 설교하는 목사들  | 김학철 연세대학교 학부대학 교수 [더 릴리전]",
@@ -239,7 +253,7 @@
         "date": "2026-12-26",
         "time": "11:00",
         "published_iso": "2026-12-26T11:00:20+09:00",
-        "time_label": "오늘 11:00"
+        "time_label": "어제 11:00"
       },
       {
         "title": "코스피 다시 9,300 갈 수 있을까? 내년 1분기 ‘이 업종들’ 주목하세요 | 이권희 위즈웨이브 대표 [주말인터뷰]",
@@ -253,7 +267,7 @@
         "date": "2026-12-26",
         "time": "08:00",
         "published_iso": "2026-12-26T08:00:34+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "어제 08:00"
       },
       {
         "title": "예수님은 왜 부활하기 전 저승에 내려가셨을까? 고대근동에서 시작된 사후 세계 이야기 | 주원준 한님성서연구소 수석연구원 [에인션트]",
@@ -267,21 +281,7 @@
         "date": "2026-12-25",
         "time": "15:00",
         "published_iso": "2026-12-25T15:00:03+09:00",
-        "time_label": "어제 15:00"
-      },
-      {
-        "title": "러시아는 손 내미는데… 한국 이제 움직여야 한다 | 이문영 서울대학교 통일평화연구원 교수 2부 [신과대화]",
-        "url": "https://www.youtube.com/watch?v=VBn3A1S0Dxs",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "VBn3A1S0Dxs",
-        "thumb": "https://i.ytimg.com/vi/VBn3A1S0Dxs/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-25",
-        "time": "13:00",
-        "published_iso": "2026-12-25T13:00:30+09:00",
-        "time_label": "어제 13:00"
+        "time_label": "12/25(금) 15:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2026-12-26",
         "time": "19:30",
         "published_iso": "2026-12-26T19:30:48+09:00",
-        "time_label": "오늘 19:30"
+        "time_label": "어제 19:30"
       },
       {
         "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
@@ -311,7 +311,7 @@
         "date": "2026-12-25",
         "time": "19:17",
         "published_iso": "2026-12-25T19:17:30+09:00",
-        "time_label": "어제 19:17"
+        "time_label": "12/25(금) 19:17"
       },
       {
         "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
