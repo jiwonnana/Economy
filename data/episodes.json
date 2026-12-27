@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T10:02:52+00:00",
-  "generated_at_kst": "2026-12-27 19:02 KST",
+  "generated_at": "2026-12-27T13:23:54+00:00",
+  "generated_at_kst": "2026-12-27 22:23 KST",
   "today_kst": "2026-12-27",
   "slots": [
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "일본에서 11조원 몰린 세액공제  아이디어",
-        "url": "https://www.youtube.com/watch?v=iCSG7jMit88",
+        "title": "[슈카월드] 공공기관 지방이전 확정 발표/ 최악을 맞고 있는 자영업 현황/ 스페이스X 2주주를 모두에게 드립니다/ 일본아 너희 국채 이제 누가 사냐/ 니들이 군사비를 늘리면 어떡해",
+        "url": "https://www.youtube.com/watch?v=TD_9tySn0JQ",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "iCSG7jMit88",
-        "thumb": "https://i.ytimg.com/vi/iCSG7jMit88/mqdefault.jpg",
+        "video_id": "TD_9tySn0JQ",
+        "thumb": "https://i.ytimg.com/vi/TD_9tySn0JQ/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-26",
-        "time": "19:30",
-        "published_iso": "2026-12-26T19:30:48+09:00",
-        "time_label": "어제 19:30"
+        "date": "2026-12-27",
+        "time": "20:21",
+        "published_iso": "2026-12-27T20:21:32+09:00",
+        "time_label": "오늘 20:21"
       }
     },
     {
@@ -286,6 +286,20 @@
     ],
     "syuka": [
       {
+        "title": "[슈카월드] 공공기관 지방이전 확정 발표/ 최악을 맞고 있는 자영업 현황/ 스페이스X 2주주를 모두에게 드립니다/ 일본아 너희 국채 이제 누가 사냐/ 니들이 군사비를 늘리면 어떡해",
+        "url": "https://www.youtube.com/watch?v=TD_9tySn0JQ",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "TD_9tySn0JQ",
+        "thumb": "https://i.ytimg.com/vi/TD_9tySn0JQ/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-27",
+        "time": "20:21",
+        "published_iso": "2026-12-27T20:21:32+09:00",
+        "time_label": "오늘 20:21"
+      },
+      {
         "title": "일본에서 11조원 몰린 세액공제  아이디어",
         "url": "https://www.youtube.com/watch?v=iCSG7jMit88",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
@@ -354,20 +368,6 @@
         "time": "18:50",
         "published_iso": "2026-12-22T18:50:05+09:00",
         "time_label": "12/22(화) 18:50"
-      },
-      {
-        "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
-        "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "o_G3QC34UQw",
-        "thumb": "https://i.ytimg.com/vi/o_G3QC34UQw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-21",
-        "time": "20:50",
-        "published_iso": "2026-12-21T20:50:06+09:00",
-        "time_label": "12/21(월) 20:50"
       }
     ],
     "hankyung": [
