@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T13:23:54+00:00",
-  "generated_at_kst": "2026-12-27 22:23 KST",
-  "today_kst": "2026-12-27",
+  "generated_at": "2026-12-28T00:10:20+00:00",
+  "generated_at_kst": "2026-12-28 09:10 KST",
+  "today_kst": "2026-12-28",
   "slots": [
     {
       "id": "hand_today",
@@ -12,17 +12,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[플러스] 12/26(토) 미국의 달라진 안보 전략",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261226.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261226.mp3",
+        "title": "[손경제] 12/28(월) 국민연금 국장 한도 축소｜AI 해킹｜AI 슈링크플레이션",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261228.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261228.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:36",
-        "date": "2026-12-26",
-        "time": "22:05",
-        "published_iso": "2026-12-26T22:05:00+09:00",
-        "time_label": "어제 22:05"
+        "duration": "00:22:21",
+        "date": "2026-12-28",
+        "time": "08:30",
+        "published_iso": "2026-12-28T08:30:00+09:00",
+        "time_label": "오늘 08:30"
       }
     },
     {
@@ -34,17 +34,17 @@
       "home_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
       "media": "audio",
       "episode": {
-        "title": "[플러스] 12/25(금) 산타클로스의 경제학",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261225.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261225.mp3",
+        "title": "[플러스] 12/27(일) 대한항공·아시아나 통합의 의미 - 양성진 작가",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:35",
-        "date": "2026-12-25",
+        "duration": "00:47:22",
+        "date": "2026-12-27",
         "time": "22:00",
-        "published_iso": "2026-12-25T22:00:00+09:00",
-        "time_label": "12/25(금) 22:00"
+        "published_iso": "2026-12-27T22:00:00+09:00",
+        "time_label": "어제 22:00"
       }
     },
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "'공부 잘하면 끝'...부끄러운줄 알아야 합니다 | 김누리 중앙대학교 독어독문학과 교수 [더 피플]",
-        "url": "https://www.youtube.com/watch?v=E8hhVlUoYDU",
+        "title": "7세대 경쟁 본격화...하이닉스, HBM4E 개발 완료·8단 조기 양산 | 중국, 내년 태양광·리튬배터리 생산 능력 조정 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=yGMqNA59jYA",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "E8hhVlUoYDU",
-        "thumb": "https://i.ytimg.com/vi/E8hhVlUoYDU/mqdefault.jpg",
+        "video_id": "yGMqNA59jYA",
+        "thumb": "https://i.ytimg.com/vi/yGMqNA59jYA/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
-        "date": "2026-12-27",
-        "time": "16:02",
-        "published_iso": "2026-12-27T16:02:53+09:00",
-        "time_label": "오늘 16:02"
+        "date": "2026-12-28",
+        "time": "08:47",
+        "published_iso": "2026-12-28T08:47:02+09:00",
+        "time_label": "오늘 08:47"
       }
     },
     {
@@ -79,18 +79,18 @@
       "home_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
       "media": "video",
       "episode": {
-        "title": "[슈카월드] 공공기관 지방이전 확정 발표/ 최악을 맞고 있는 자영업 현황/ 스페이스X 2주주를 모두에게 드립니다/ 일본아 너희 국채 이제 누가 사냐/ 니들이 군사비를 늘리면 어떡해",
-        "url": "https://www.youtube.com/watch?v=TD_9tySn0JQ",
+        "title": "일본에서 11조원 몰린 세액공제  아이디어",
+        "url": "https://www.youtube.com/watch?v=iCSG7jMit88",
         "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "TD_9tySn0JQ",
-        "thumb": "https://i.ytimg.com/vi/TD_9tySn0JQ/mqdefault.jpg",
+        "video_id": "iCSG7jMit88",
+        "thumb": "https://i.ytimg.com/vi/iCSG7jMit88/mqdefault.jpg",
         "is_short": false,
         "channel": "syuka",
         "channel_name": "슈카월드",
-        "date": "2026-12-27",
-        "time": "20:21",
-        "published_iso": "2026-12-27T20:21:32+09:00",
-        "time_label": "오늘 20:21"
+        "date": "2026-12-26",
+        "time": "19:30",
+        "published_iso": "2026-12-26T19:30:48+09:00",
+        "time_label": "12/26(토) 19:30"
       }
     },
     {
@@ -120,6 +120,32 @@
   "recent": {
     "hand": [
       {
+        "title": "[손경제] 12/28(월) 국민연금 국장 한도 축소｜AI 해킹｜AI 슈링크플레이션",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261228.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261228.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:22:21",
+        "date": "2026-12-28",
+        "time": "08:30",
+        "published_iso": "2026-12-28T08:30:00+09:00",
+        "time_label": "오늘 08:30"
+      },
+      {
+        "title": "[플러스] 12/27(일) 대한항공·아시아나 통합의 의미 - 양성진 작가",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261227.mp3",
+        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
+        "channel": "hand",
+        "channel_name": "손에 잡히는 경제",
+        "duration": "00:47:22",
+        "date": "2026-12-27",
+        "time": "22:00",
+        "published_iso": "2026-12-27T22:00:00+09:00",
+        "time_label": "어제 22:00"
+      },
+      {
         "title": "[플러스] 12/26(토) 미국의 달라진 안보 전략",
         "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261226.mp3",
         "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261226.mp3",
@@ -130,7 +156,7 @@
         "date": "2026-12-26",
         "time": "22:05",
         "published_iso": "2026-12-26T22:05:00+09:00",
-        "time_label": "어제 22:05"
+        "time_label": "12/26(토) 22:05"
       },
       {
         "title": "[플러스] 12/25(금) 산타클로스의 경제학",
@@ -147,8 +173,8 @@
       },
       {
         "title": "커피타임 - 크리스마스엔 노래방에 가볼까요",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/1226커피타임.mp3",
+        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1226.mp3",
+        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/coffee_1226.mp3",
         "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
         "channel": "hand",
         "channel_name": "손에 잡히는 경제",
@@ -170,35 +196,65 @@
         "time": "08:30",
         "published_iso": "2026-12-25T08:30:00+09:00",
         "time_label": "12/25(금) 08:30"
-      },
-      {
-        "title": "[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMYPLUS_20261224.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:47:49",
-        "date": "2026-12-24",
-        "time": "22:00",
-        "published_iso": "2026-12-24T22:00:00+09:00",
-        "time_label": "12/24(목) 22:00"
-      },
-      {
-        "title": "[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원",
-        "url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
-        "audio_url": "https://podcastfile.imbc.com/cgi-bin/podcast.fcgi/podcast/economy/ECONOMY_20261224.mp3",
-        "page_url": "https://www.imbc.com/broad/radio/fm/economy/podcast/index.html",
-        "channel": "hand",
-        "channel_name": "손에 잡히는 경제",
-        "duration": "00:22:46",
-        "date": "2026-12-24",
-        "time": "08:30",
-        "published_iso": "2026-12-24T08:30:00+09:00",
-        "time_label": "12/24(목) 08:30"
       }
     ],
     "3protv": [
+      {
+        "title": "7세대 경쟁 본격화...하이닉스, HBM4E 개발 완료·8단 조기 양산 | 중국, 내년 태양광·리튬배터리 생산 능력 조정 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+        "url": "https://www.youtube.com/watch?v=yGMqNA59jYA",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "yGMqNA59jYA",
+        "thumb": "https://i.ytimg.com/vi/yGMqNA59jYA/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-28",
+        "time": "08:47",
+        "published_iso": "2026-12-28T08:47:02+09:00",
+        "time_label": "오늘 08:47"
+      },
+      {
+        "title": "[특집] 코스피 7,000 가능할까? 상반기 코스피·하반기 코스닥을 주목하는 이유! | 여도은, 성상현 ABP자산운용 전무 [글로벌 인터뷰]",
+        "url": "https://www.youtube.com/watch?v=tJ0MK6nwooo",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "tJ0MK6nwooo",
+        "thumb": "https://i.ytimg.com/vi/tJ0MK6nwooo/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-28",
+        "time": "07:59",
+        "published_iso": "2026-12-28T07:59:02+09:00",
+        "time_label": "오늘 07:59"
+      },
+      {
+        "title": "산타랠리가 시작된 뉴욕증시?...앤트로픽, 스페이스X 꺾고 시가총액 6위 등극 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+        "url": "https://www.youtube.com/watch?v=s1Caoa0lxbc",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "s1Caoa0lxbc",
+        "thumb": "https://i.ytimg.com/vi/s1Caoa0lxbc/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-28",
+        "time": "07:14",
+        "published_iso": "2026-12-28T07:14:36+09:00",
+        "time_label": "오늘 07:14"
+      },
+      {
+        "title": "[12월 28일 개장시황] 빈센트, 정프로, 문서진, 김열매, 편다송, 진성민 [더블 밸류업]",
+        "url": "https://www.youtube.com/watch?v=G4q8l0-1m88",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "G4q8l0-1m88",
+        "thumb": "https://i.ytimg.com/vi/G4q8l0-1m88/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2026-12-28",
+        "time": "05:29",
+        "published_iso": "2026-12-28T05:29:27+09:00",
+        "time_label": "오늘 05:29"
+      },
       {
         "title": "'공부 잘하면 끝'...부끄러운줄 알아야 합니다 | 김누리 중앙대학교 독어독문학과 교수 [더 피플]",
         "url": "https://www.youtube.com/watch?v=E8hhVlUoYDU",
@@ -211,7 +267,7 @@
         "date": "2026-12-27",
         "time": "16:02",
         "published_iso": "2026-12-27T16:02:53+09:00",
-        "time_label": "오늘 16:02"
+        "time_label": "어제 16:02"
       },
       {
         "title": "“AI 버블 확률 30%에서 70%로” 월가 석학이 1년 만에 생각을 바꾼 이유 | 오웬 라몬트 아카디안자산운용 수석부사장 [주말인터뷰]",
@@ -225,80 +281,10 @@
         "date": "2026-12-27",
         "time": "15:00",
         "published_iso": "2026-12-27T15:00:17+09:00",
-        "time_label": "오늘 15:00"
-      },
-      {
-        "title": "지금 대한민국이 내달리는, '끔찍한 고속도로' | 김누리 중앙대학교 독어독문학과 교수 [더 피플]",
-        "url": "https://www.youtube.com/watch?v=jTRDfXsmx9Q",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "jTRDfXsmx9Q",
-        "thumb": "https://i.ytimg.com/vi/jTRDfXsmx9Q/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-27",
-        "time": "14:00",
-        "published_iso": "2026-12-27T14:00:33+09:00",
-        "time_label": "오늘 14:00"
-      },
-      {
-        "title": "암세포만 골라 공격한다더니… 우리가 몰랐던 차세대 항암제 ADC의 진실 | 허남구 에임드바이오 대표, 한정현 베링거인겔하임 전무 [더 바이오]",
-        "url": "https://www.youtube.com/watch?v=ralki68pxgw",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "ralki68pxgw",
-        "thumb": "https://i.ytimg.com/vi/ralki68pxgw/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-27",
-        "time": "13:00",
-        "published_iso": "2026-12-27T13:00:10+09:00",
-        "time_label": "오늘 13:00"
-      },
-      {
-        "title": "30년 월가 베테랑이 2027년 상반기 변동성을 경계하는 이유｜박명석, 박지원, 타이 웡 [Global Money Talk]",
-        "url": "https://www.youtube.com/watch?v=OsW74dgPOl4",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "OsW74dgPOl4",
-        "thumb": "https://i.ytimg.com/vi/OsW74dgPOl4/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-27",
-        "time": "11:00",
-        "published_iso": "2026-12-27T11:00:17+09:00",
-        "time_label": "오늘 11:00"
-      },
-      {
-        "title": "20년 새 4배 넘게 늘어난 통화량, 돈이 풀릴수록 자산 격차가 벌어지는 진짜 이유 | 손진석 조선일보 기자 [신과대화]",
-        "url": "https://www.youtube.com/watch?v=lo95Vsar-08",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "lo95Vsar-08",
-        "thumb": "https://i.ytimg.com/vi/lo95Vsar-08/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2026-12-27",
-        "time": "08:00",
-        "published_iso": "2026-12-27T08:00:21+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "어제 15:00"
       }
     ],
     "syuka": [
-      {
-        "title": "[슈카월드] 공공기관 지방이전 확정 발표/ 최악을 맞고 있는 자영업 현황/ 스페이스X 2주주를 모두에게 드립니다/ 일본아 너희 국채 이제 누가 사냐/ 니들이 군사비를 늘리면 어떡해",
-        "url": "https://www.youtube.com/watch?v=TD_9tySn0JQ",
-        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
-        "video_id": "TD_9tySn0JQ",
-        "thumb": "https://i.ytimg.com/vi/TD_9tySn0JQ/mqdefault.jpg",
-        "is_short": false,
-        "channel": "syuka",
-        "channel_name": "슈카월드",
-        "date": "2026-12-27",
-        "time": "20:21",
-        "published_iso": "2026-12-27T20:21:32+09:00",
-        "time_label": "오늘 20:21"
-      },
       {
         "title": "일본에서 11조원 몰린 세액공제  아이디어",
         "url": "https://www.youtube.com/watch?v=iCSG7jMit88",
@@ -311,7 +297,7 @@
         "date": "2026-12-26",
         "time": "19:30",
         "published_iso": "2026-12-26T19:30:48+09:00",
-        "time_label": "어제 19:30"
+        "time_label": "12/26(토) 19:30"
       },
       {
         "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
@@ -368,6 +354,20 @@
         "time": "18:50",
         "published_iso": "2026-12-22T18:50:05+09:00",
         "time_label": "12/22(화) 18:50"
+      },
+      {
+        "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+        "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+        "page_url": "https://www.youtube.com/channel/UCsJ6RuBiTVWRX156FVbeaGg",
+        "video_id": "o_G3QC34UQw",
+        "thumb": "https://i.ytimg.com/vi/o_G3QC34UQw/mqdefault.jpg",
+        "is_short": false,
+        "channel": "syuka",
+        "channel_name": "슈카월드",
+        "date": "2026-12-21",
+        "time": "20:50",
+        "published_iso": "2026-12-21T20:50:06+09:00",
+        "time_label": "12/21(월) 20:50"
       }
     ],
     "hankyung": [
