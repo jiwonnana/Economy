@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T04:21:15+00:00",
-  "generated_at_kst": "2026-12-30 13:21 KST",
+  "generated_at": "2026-12-30T10:12:02+00:00",
+  "generated_at_kst": "2026-12-30 19:12 KST",
   "today_kst": "2026-12-30",
   "slots": [
     {
@@ -56,7 +56,7 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 이지환, 김태성 [2시 마켓워치]",
+        "title": "[26.12.30 오후 방송 전체보기] 코스피는 울고, 코스닥은 웃었다...폐장일까지 반도체 약세에 시장 흔들",
         "url": "https://www.youtube.com/watch?v=xPqFJYy6ICw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "xPqFJYy6ICw",
@@ -200,7 +200,7 @@
     ],
     "3protv": [
       {
-        "title": "⏱️2시 마켓워치 시작합니다!⏱️ㅣ권다영, 이지환, 김태성 [2시 마켓워치]",
+        "title": "[26.12.30 오후 방송 전체보기] 코스피는 울고, 코스닥은 웃었다...폐장일까지 반도체 약세에 시장 흔들",
         "url": "https://www.youtube.com/watch?v=xPqFJYy6ICw",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
         "video_id": "xPqFJYy6ICw",
@@ -214,74 +214,74 @@
         "time_label": "오늘 13:03"
       },
       {
-        "title": "2027년 1월, 미국 새 의회 출범...코인 시장에 미칠 영향 | 서동주, 김동환, 인 호 고려대학교 교수 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=bVQFczmpVOU",
+        "title": "이익 전망 추가 하향 가능성에도 2027년 삼전닉스의 반등을 기대하는 이유ㅣ홍선애, 손인준 유진투자증권 연구위원 [여의도 인사이트]",
+        "url": "https://www.youtube.com/watch?v=t-hOECqL_lM",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "bVQFczmpVOU",
-        "thumb": "https://i.ytimg.com/vi/bVQFczmpVOU/mqdefault.jpg",
+        "video_id": "t-hOECqL_lM",
+        "thumb": "https://i.ytimg.com/vi/t-hOECqL_lM/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-30",
-        "time": "12:25",
-        "published_iso": "2026-12-30T12:25:37+09:00",
-        "time_label": "오늘 12:25"
+        "time": "19:00",
+        "published_iso": "2026-12-30T19:00:33+09:00",
+        "time_label": "오늘 19:00"
       },
       {
-        "title": "[26.12.30 오전 방송 전체보기] 10년물 금리 5% 돌파 속 뉴욕증시 기술주 약세...구글도 해킹에 뚫렸다!",
-        "url": "https://www.youtube.com/watch?v=3A3hb9wtLno",
+        "title": "[12월 30일 마감시황] 바이오·2차전지 순환매 연초에도 이어질까…보안 ETF 경계와 삼성전자 실적보다 중요한 '2월 9일'ㅣ홍선애, 장우진, 김장열 [클로징벨 라이브]",
+        "url": "https://www.youtube.com/watch?v=MNEuPLE47c4",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "3A3hb9wtLno",
-        "thumb": "https://i.ytimg.com/vi/3A3hb9wtLno/mqdefault.jpg",
+        "video_id": "MNEuPLE47c4",
+        "thumb": "https://i.ytimg.com/vi/MNEuPLE47c4/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-30",
-        "time": "12:15",
-        "published_iso": "2026-12-30T12:15:46+09:00",
-        "time_label": "오늘 12:15"
+        "time": "17:16",
+        "published_iso": "2026-12-30T17:16:57+09:00",
+        "time_label": "오늘 17:16"
       },
       {
-        "title": "2027년 디지털자산 가격을 좌우할 핵심 키워드 5가지 | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
-        "url": "https://www.youtube.com/watch?v=BIQteRNG-NY",
+        "title": "보안주 투심 연초까지 이어질까? | 박지훈 NH투자증권 부장 [아침N투자]",
+        "url": "https://www.youtube.com/shorts/iVUR6BPLoBg",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "BIQteRNG-NY",
-        "thumb": "https://i.ytimg.com/vi/BIQteRNG-NY/mqdefault.jpg",
-        "is_short": false,
+        "video_id": "iVUR6BPLoBg",
+        "thumb": "https://i.ytimg.com/vi/iVUR6BPLoBg/mqdefault.jpg",
+        "is_short": true,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-30",
-        "time": "12:00",
-        "published_iso": "2026-12-30T12:00:37+09:00",
-        "time_label": "오늘 12:00"
+        "time": "16:20",
+        "published_iso": "2026-12-30T16:20:54+09:00",
+        "time_label": "오늘 16:20"
       },
       {
-        "title": "외국인 260조 던진 2026년 끝...2027년 삼전·하닉 반등할 진짜 변곡점은? | 박지훈 NH투자증권 부장, 전병하 NH투자증권 연구위원 [아침N투자]",
-        "url": "https://www.youtube.com/watch?v=IyzxkNN73rc",
+        "title": "순환매 장세에서 마음 편히 살아남는 법? 잦은 매매 줄이고 포트폴리오를 압축하세요ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=aQljSuQWoeI",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "IyzxkNN73rc",
-        "thumb": "https://i.ytimg.com/vi/IyzxkNN73rc/mqdefault.jpg",
+        "video_id": "aQljSuQWoeI",
+        "thumb": "https://i.ytimg.com/vi/aQljSuQWoeI/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-30",
-        "time": "11:47",
-        "published_iso": "2026-12-30T11:47:26+09:00",
-        "time_label": "오늘 11:47"
+        "time": "15:45",
+        "published_iso": "2026-12-30T15:45:11+09:00",
+        "time_label": "오늘 15:45"
       },
       {
-        "title": "“현금도 종목이다” 2027년, 기회를 잡으려면 남겨둘 것 | 황승택 하나증권 리서치센터장 [더블업]",
-        "url": "https://www.youtube.com/watch?v=Z-cCO1Z9uro",
+        "title": "\"7월부터 들고 있던 현금, 이때 씁니다\" 2027년 주식을 가장 싸게 살 수 있는 기회ㅣ권다영, 이지환 오로라투자자문 대표 [2시 마켓워치]",
+        "url": "https://www.youtube.com/watch?v=Z-5aTMpvt3k",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "Z-cCO1Z9uro",
-        "thumb": "https://i.ytimg.com/vi/Z-cCO1Z9uro/mqdefault.jpg",
+        "video_id": "Z-5aTMpvt3k",
+        "thumb": "https://i.ytimg.com/vi/Z-5aTMpvt3k/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2026-12-30",
-        "time": "11:26",
-        "published_iso": "2026-12-30T11:26:58+09:00",
-        "time_label": "오늘 11:26"
+        "time": "15:13",
+        "published_iso": "2026-12-30T15:13:51+09:00",
+        "time_label": "오늘 15:13"
       }
     ],
     "syuka": [
@@ -372,6 +372,20 @@
     ],
     "hankyung": [
       {
+        "title": "말씀드릴 게 있습니다 | 임현우×빈난새 '더 루틴'의 시작",
+        "url": "https://www.youtube.com/watch?v=WTUs4Y__dv4",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "WTUs4Y__dv4",
+        "thumb": "https://i.ytimg.com/vi/WTUs4Y__dv4/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2026-12-29",
+        "time": "20:24",
+        "published_iso": "2026-12-29T20:24:09+09:00",
+        "time_label": "어제 20:24"
+      },
+      {
         "title": "AI 전망이 맞아도 내 투자는 실패할 수 있다 | 꼭 알아야 할 투자 공식의 변화 | 빈난새의 빈틈없이마켓",
         "url": "https://www.youtube.com/watch?v=sdCcRU9sDho",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
@@ -440,20 +454,6 @@
         "time": "08:42",
         "published_iso": "2026-12-16T08:42:21+09:00",
         "time_label": "12/16(수) 08:42"
-      },
-      {
-        "title": "11번 중 11번 빠졌다...산타랠리 전에 올것 | 반도체 말고 쓰레기차? 골드만이 고른 AI 다음 종목 | 빈난새의 빈틈없이 마켓",
-        "url": "https://www.youtube.com/watch?v=9mJslFpS5-s",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "9mJslFpS5-s",
-        "thumb": "https://i.ytimg.com/vi/9mJslFpS5-s/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-15",
-        "time": "19:12",
-        "published_iso": "2026-12-15T19:12:38+09:00",
-        "time_label": "12/15(화) 19:12"
       }
     ]
   },
