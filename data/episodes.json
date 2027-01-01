@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T11:33:48+00:00",
-  "generated_at_kst": "2027-01-01 20:33 KST",
-  "today_kst": "2027-01-01",
+  "generated_at": "2027-01-01T17:38:01+00:00",
+  "generated_at_kst": "2027-01-02 02:38 KST",
+  "today_kst": "2027-01-02",
   "slots": [
     {
       "id": "hand_today",
@@ -22,7 +22,7 @@
         "date": "2027-01-01",
         "time": "19:00",
         "published_iso": "2027-01-01T19:00:00+09:00",
-        "time_label": "오늘 19:00"
+        "time_label": "어제 19:00"
       }
     },
     {
@@ -44,7 +44,7 @@
         "date": "2026-12-31",
         "time": "22:05",
         "published_iso": "2026-12-31T22:05:00+09:00",
-        "time_label": "어제 22:05"
+        "time_label": "12/31(목) 22:05"
       }
     },
     {
@@ -67,7 +67,7 @@
         "date": "2027-01-01",
         "time": "15:00",
         "published_iso": "2027-01-01T15:00:26+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       }
     },
     {
@@ -90,7 +90,7 @@
         "date": "2027-01-01",
         "time": "18:37",
         "published_iso": "2027-01-01T18:37:15+09:00",
-        "time_label": "오늘 18:37"
+        "time_label": "어제 18:37"
       }
     },
     {
@@ -102,18 +102,18 @@
       "home_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
       "media": "video",
       "episode": {
-        "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=B3o1CxqXdls",
+        "title": "한국경제신문 30분 만에 읽기 | 20270104🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=Vz8pQbalp7k",
         "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "B3o1CxqXdls",
-        "thumb": "https://i.ytimg.com/vi/B3o1CxqXdls/mqdefault.jpg",
+        "video_id": "Vz8pQbalp7k",
+        "thumb": "https://i.ytimg.com/vi/Vz8pQbalp7k/mqdefault.jpg",
         "is_short": false,
         "channel": "hankyung",
         "channel_name": "한경 코리아마켓",
-        "date": "2026-12-16",
-        "time": "08:42",
-        "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
+        "date": "2027-01-01",
+        "time": "21:57",
+        "published_iso": "2027-01-01T21:57:54+09:00",
+        "time_label": "어제 21:57"
       }
     }
   ],
@@ -130,7 +130,7 @@
         "date": "2027-01-01",
         "time": "19:00",
         "published_iso": "2027-01-01T19:00:00+09:00",
-        "time_label": "오늘 19:00"
+        "time_label": "어제 19:00"
       },
       {
         "title": "[손경제] 1/1(금)",
@@ -143,7 +143,7 @@
         "date": "2027-01-01",
         "time": "08:30",
         "published_iso": "2027-01-01T08:30:00+09:00",
-        "time_label": "오늘 08:30"
+        "time_label": "어제 08:30"
       },
       {
         "title": "[플러스] 12/31(목)",
@@ -156,7 +156,7 @@
         "date": "2026-12-31",
         "time": "22:05",
         "published_iso": "2026-12-31T22:05:00+09:00",
-        "time_label": "어제 22:05"
+        "time_label": "12/31(목) 22:05"
       },
       {
         "title": "[손경제] 12/31(목) 네이버·두나무 합병 무산｜美 AI 규제｜탈석탄｜친환경 항공유",
@@ -169,7 +169,7 @@
         "date": "2026-12-31",
         "time": "08:30",
         "published_iso": "2026-12-31T08:30:00+09:00",
-        "time_label": "어제 08:30"
+        "time_label": "12/31(목) 08:30"
       },
       {
         "title": "[플러스] 12/30(수) 미국 반품 대란 (하수정 경제 전문 기자)｜위기의 자영업 (이장원 세무사)",
@@ -211,7 +211,7 @@
         "date": "2027-01-01",
         "time": "15:00",
         "published_iso": "2027-01-01T15:00:26+09:00",
-        "time_label": "오늘 15:00"
+        "time_label": "어제 15:00"
       },
       {
         "title": "그의 한마디에, 총성이 멈췄다...아프리카는 왜 축구에 열광할까 | 김성수 한양대학교 정치외교학과 교수 3부 [아프리카 익스프레스]",
@@ -225,7 +225,7 @@
         "date": "2027-01-01",
         "time": "13:00",
         "published_iso": "2027-01-01T13:00:30+09:00",
-        "time_label": "오늘 13:00"
+        "time_label": "어제 13:00"
       },
       {
         "title": "외국인 정말 떠났을까? 역대급 매도 뒤에 숨겨진 뜻밖의 반전 | 노현복 더블유자산운용 부대표 [2027 프로들의 선택]",
@@ -239,7 +239,7 @@
         "date": "2027-01-01",
         "time": "11:00",
         "published_iso": "2027-01-01T11:00:36+09:00",
-        "time_label": "오늘 11:00"
+        "time_label": "어제 11:00"
       },
       {
         "title": "코스피 9,000 복귀까지 2년? 그럼에도 미국보다 한국 주식에 더 투자하는 이유 | 김태홍 그로쓰힐자산운용 대표 [2027 프로들의 선택]",
@@ -253,7 +253,7 @@
         "date": "2027-01-01",
         "time": "08:00",
         "published_iso": "2027-01-01T08:00:05+09:00",
-        "time_label": "오늘 08:00"
+        "time_label": "어제 08:00"
       },
       {
         "title": "노아의 방주 이야기, 성경보다 먼저 기록된 대홍수 신화가 있다? | 신년특집 몰아보기 1편 [주원준의 에인션트]",
@@ -267,7 +267,7 @@
         "date": "2026-12-31",
         "time": "17:00",
         "published_iso": "2026-12-31T17:00:18+09:00",
-        "time_label": "어제 17:00"
+        "time_label": "12/31(목) 17:00"
       },
       {
         "title": "삼성전자·SK하이닉스·마이크론, 딱 하나만 고른다면? | 빈센트 하나증권 애널리스트 2부 [빈센트의 체크포인트]",
@@ -281,7 +281,7 @@
         "date": "2026-12-31",
         "time": "15:00",
         "published_iso": "2026-12-31T15:00:22+09:00",
-        "time_label": "어제 15:00"
+        "time_label": "12/31(목) 15:00"
       }
     ],
     "syuka": [
@@ -297,7 +297,7 @@
         "date": "2027-01-01",
         "time": "18:37",
         "published_iso": "2027-01-01T18:37:15+09:00",
-        "time_label": "오늘 18:37"
+        "time_label": "어제 18:37"
       },
       {
         "title": "미국 모든 어린이들에게 스페이스X 주식 2주를 기부한 머스크",
@@ -311,7 +311,7 @@
         "date": "2026-12-31",
         "time": "19:36",
         "published_iso": "2026-12-31T19:36:34+09:00",
-        "time_label": "어제 19:36"
+        "time_label": "12/31(목) 19:36"
       },
       {
         "title": "너희 돈 그렇게 써서 감당 가능하냐?",
@@ -371,6 +371,20 @@
       }
     ],
     "hankyung": [
+      {
+        "title": "한국경제신문 30분 만에 읽기 | 20270104🌞#모닝루틴",
+        "url": "https://www.youtube.com/watch?v=Vz8pQbalp7k",
+        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
+        "video_id": "Vz8pQbalp7k",
+        "thumb": "https://i.ytimg.com/vi/Vz8pQbalp7k/mqdefault.jpg",
+        "is_short": false,
+        "channel": "hankyung",
+        "channel_name": "한경 코리아마켓",
+        "date": "2027-01-01",
+        "time": "21:57",
+        "published_iso": "2027-01-01T21:57:54+09:00",
+        "time_label": "어제 21:57"
+      },
       {
         "title": "한경코리아마켓이 '더 루틴'으로 채널 이름을 바꿨습니다 | 임현우×빈난새 기자 라이브 하이라이트",
         "url": "https://www.youtube.com/watch?v=WTUs4Y__dv4",
@@ -440,20 +454,6 @@
         "time": "19:26",
         "published_iso": "2026-12-22T19:26:51+09:00",
         "time_label": "12/22(화) 19:26"
-      },
-      {
-        "title": "한국경제신문 30분 만에 읽기 | 20261216🌞#모닝루틴",
-        "url": "https://www.youtube.com/watch?v=B3o1CxqXdls",
-        "page_url": "https://www.youtube.com/channel/UCGCGxsbmG_9nincyI7xypow",
-        "video_id": "B3o1CxqXdls",
-        "thumb": "https://i.ytimg.com/vi/B3o1CxqXdls/mqdefault.jpg",
-        "is_short": false,
-        "channel": "hankyung",
-        "channel_name": "한경 코리아마켓",
-        "date": "2026-12-16",
-        "time": "08:42",
-        "published_iso": "2026-12-16T08:42:21+09:00",
-        "time_label": "12/16(수) 08:42"
       }
     ]
   },
