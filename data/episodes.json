@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T03:41:23+00:00",
-  "generated_at_kst": "2027-01-02 12:41 KST",
+  "generated_at": "2027-01-02T10:39:29+00:00",
+  "generated_at_kst": "2027-01-02 19:39 KST",
   "today_kst": "2027-01-02",
   "slots": [
     {
@@ -56,18 +56,18 @@
       "home_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
       "media": "video",
       "episode": {
-        "title": "암부터 치매까지, 글로벌 제약사들이 항체 치료제에 뛰어드는 이유 | 인제니아 테라퓨틱스 한상열 대표, 지놈앤컴퍼니 홍유석 대표 [더바이오]",
-        "url": "https://www.youtube.com/watch?v=CLh6F3XZGeE",
+        "title": "신은 하나인데, 성경에 등장하는 ‘다른 신들’은 누구일까? | 신년특집 몰아보기 2편 [주원준의 에인션트]",
+        "url": "https://www.youtube.com/watch?v=sodSIu6uTpU",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "CLh6F3XZGeE",
-        "thumb": "https://i.ytimg.com/vi/CLh6F3XZGeE/mqdefault.jpg",
+        "video_id": "sodSIu6uTpU",
+        "thumb": "https://i.ytimg.com/vi/sodSIu6uTpU/mqdefault.jpg",
         "is_short": false,
         "channel": "3protv",
         "channel_name": "삼프로TV",
         "date": "2027-01-02",
-        "time": "11:00",
-        "published_iso": "2027-01-02T11:00:17+09:00",
-        "time_label": "오늘 11:00"
+        "time": "15:00",
+        "published_iso": "2027-01-02T15:00:20+09:00",
+        "time_label": "오늘 15:00"
       }
     },
     {
@@ -200,6 +200,34 @@
     ],
     "3protv": [
       {
+        "title": "신은 하나인데, 성경에 등장하는 ‘다른 신들’은 누구일까? | 신년특집 몰아보기 2편 [주원준의 에인션트]",
+        "url": "https://www.youtube.com/watch?v=sodSIu6uTpU",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "sodSIu6uTpU",
+        "thumb": "https://i.ytimg.com/vi/sodSIu6uTpU/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2027-01-02",
+        "time": "15:00",
+        "published_iso": "2027-01-02T15:00:20+09:00",
+        "time_label": "오늘 15:00"
+      },
+      {
+        "title": "현대차는 왜 새만금을 선택했을까? 9조 원 투자의 의미 | 안호영 의원 [더 피플]",
+        "url": "https://www.youtube.com/watch?v=MChrabUNV-A",
+        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
+        "video_id": "MChrabUNV-A",
+        "thumb": "https://i.ytimg.com/vi/MChrabUNV-A/mqdefault.jpg",
+        "is_short": false,
+        "channel": "3protv",
+        "channel_name": "삼프로TV",
+        "date": "2027-01-02",
+        "time": "13:00",
+        "published_iso": "2027-01-02T13:00:18+09:00",
+        "time_label": "오늘 13:00"
+      },
+      {
         "title": "암부터 치매까지, 글로벌 제약사들이 항체 치료제에 뛰어드는 이유 | 인제니아 테라퓨틱스 한상열 대표, 지놈앤컴퍼니 홍유석 대표 [더바이오]",
         "url": "https://www.youtube.com/watch?v=CLh6F3XZGeE",
         "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
@@ -254,34 +282,6 @@
         "time": "13:00",
         "published_iso": "2027-01-01T13:00:30+09:00",
         "time_label": "어제 13:00"
-      },
-      {
-        "title": "외국인 정말 떠났을까? 역대급 매도 뒤에 숨겨진 뜻밖의 반전 | 노현복 더블유자산운용 부대표 [2027 프로들의 선택]",
-        "url": "https://www.youtube.com/watch?v=_yJbjTQoT7k",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "_yJbjTQoT7k",
-        "thumb": "https://i.ytimg.com/vi/_yJbjTQoT7k/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2027-01-01",
-        "time": "11:00",
-        "published_iso": "2027-01-01T11:00:36+09:00",
-        "time_label": "어제 11:00"
-      },
-      {
-        "title": "코스피 9,000 복귀까지 2년? 그럼에도 미국보다 한국 주식에 더 투자하는 이유 | 김태홍 그로쓰힐자산운용 대표 [2027 프로들의 선택]",
-        "url": "https://www.youtube.com/watch?v=oQwekGykqzY",
-        "page_url": "https://www.youtube.com/channel/UChlv4GSd7OQl3js-jkLOnFA",
-        "video_id": "oQwekGykqzY",
-        "thumb": "https://i.ytimg.com/vi/oQwekGykqzY/mqdefault.jpg",
-        "is_short": false,
-        "channel": "3protv",
-        "channel_name": "삼프로TV",
-        "date": "2027-01-01",
-        "time": "08:00",
-        "published_iso": "2027-01-01T08:00:05+09:00",
-        "time_label": "어제 08:00"
       }
     ],
     "syuka": [
